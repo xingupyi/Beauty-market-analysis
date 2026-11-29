@@ -1948,3 +1948,89 @@ date,brand,variant_id,product_title,variant_title,change,price_old,price_new,com
 2026-11-28,Fenty Beauty,44357189566509,"Fenty Fam Faves 3-Piece Eye, Lip + Highlighter Set",Default Title,changed,22.8,22.8,38.0,38.0,True,False
 2026-11-28,Fenty Beauty,67326447681581,Fenty Beauty x CASETiFY Custom Charm Hook,Default Title,changed,9.8,9.8,14.0,14.0,True,False
 2026-11-28,Glossier,43781987565813,Deodorant Refill Stick,Glossier You,changed,18.0,18.0,,,True,False
+2026-11-29,ColourPop,21114679033938,Later Hater Spot Treatment,Default Title,removed,12.0,,0.0,,False,
+2026-11-29,ColourPop,22553049530450,Blue Moon,Default Title,changed,14.0,14.0,0.0,0.0,True,False
+2026-11-29,ColourPop,31124729102418,Fair 07 C,Default Title,changed,9.0,9.0,0.0,0.0,True,False
+2026-11-29,ColourPop,31143565099090,Soak It Up Hydrating Mask,Default Title,removed,16.0,,0.0,,False,
+2026-11-29,ColourPop,39975629684818,Love Life,Default Title,changed,8.0,8.0,0.0,0.0,True,False
+2026-11-29,ColourPop,39975686930514,Trust Me,Default Title,changed,8.0,8.0,0.0,0.0,True,False
+2026-11-29,ColourPop,40375207657554,See U Later,Default Title,changed,12.0,12.0,0.0,0.0,True,False
+2026-11-29,ColourPop,40450607906898,Tulum,Default Title,changed,6.3,6.3,9.0,9.0,True,False
+2026-11-29,ColourPop,40899133538386,Type Advantage,Default Title,removed,37.0,,0.0,,False,
+2026-11-29,ColourPop,41239433314386,Blush n' Pout,Default Title,removed,18.0,,0.0,,False,
+2026-11-29,ColourPop,41239443931218,Feelin’ Bold,Default Title,changed,34.0,34.0,0.0,0.0,True,False
+2026-11-29,ColourPop,41239452024914,Mood 24/7,Default Title,removed,18.0,,0.0,,False,
+2026-11-29,ColourPop,41342124294226,Kiss Me,Default Title,new,,63.0,,,,True
+2026-11-29,ColourPop,42080789233746,Rainbow Rush,Default Title,changed,78.0,78.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42170076823634,Cuter than Cupid,Default Title,changed,12.0,12.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42213079875666,Game Over,Default Title,changed,12.0,12.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42255125348434,Sorry Not Sorry,Default Title,changed,18.0,18.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42282037411922,Glow Thru It,Default Title,changed,10.0,10.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42282059759698,Positive Pout,Default Title,changed,26.0,26.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42317382484050,Love That For Me,Default Title,changed,79.0,79.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42459504738386,Eevee,Default Title,changed,12.0,12.0,0.0,0.0,False,True
+2026-11-29,ColourPop,42459506409554,Espeon,Default Title,changed,12.0,12.0,0.0,0.0,False,True
+2026-11-29,ColourPop,42459507163218,Umbreon,Default Title,changed,12.0,12.0,0.0,0.0,False,True
+2026-11-29,ColourPop,42459557658706,Daybreak and Moonlight,Default Title,changed,32.0,32.0,0.0,0.0,False,True
+2026-11-29,ColourPop,42459571060818,Touch of Sparkle,Default Title,changed,29.0,29.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42739731824722,Wrapped with a Bow,Default Title,changed,22.0,22.0,,,True,False
+2026-11-29,ColourPop,42754995748946,Thing 1 Lip Kit,Default Title,new,,14.0,,,,True
+2026-11-29,ColourPop,42754997911634,Thing 2 Lip Kit,Default Title,new,,14.0,,,,True
+2026-11-29,ColourPop,42754999255122,Swirl Lip & Cheek Tint,Default Title,new,,14.0,,0.0,,True
+2026-11-29,ColourPop,42770616713298,Bring It On,Default Title,changed,6.0,6.0,0.0,0.0,True,False
+2026-11-29,ColourPop,42793828974674,Cat In The Hat x ColourPop Collection,Default Title,new,,39.0,,0.0,,True
+2026-11-29,ColourPop,42808435572818,Blush Pop Full Collection,Default Title,changed,42.0,42.0,,,True,False
+2026-11-29,ColourPop,42808436326482,Bare Necessity,Default Title,changed,15.0,15.0,,,True,False
+2026-11-29,ColourPop,42831198453842,Nude Behavior,Default Title,changed,10.0,10.0,,,True,False
+2026-11-29,ColourPop,42913489682514,Rainbow All the Way,Default Title,changed,77.0,77.0,,,True,False
+2026-11-29,Morphe,40486710935624,M204 Rounded Cream & Liquid Blush Brush,Default Title,changed,9.75,9.75,13.0,13.0,True,False
+2026-11-29,Morphe,40554224975944,Soulmatte Velvet Lip Mousse,Bella,changed,10.5,10.5,14.0,14.0,True,False
+2026-11-29,Morphe,40554733011016,Filter Effect Soft Radiance Concealer,Filter Light 8,changed,9.75,9.75,13.0,13.0,False,True
+2026-11-29,Morphe,40554733502536,Filter Effect Soft Radiance Concealer,Filter Deep 36,changed,9.75,9.75,13.0,13.0,True,False
+2026-11-29,Morphe,40636061614152,Signature Lip Pencil,Junior Suite,changed,5.25,5.25,7.0,7.0,False,True
+2026-11-29,Morphe,41051644952648,Lip Filter & Signature Lip  Bundle,Ballet / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051645476936,Lip Filter & Signature Lip  Bundle,Teddy / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051646001224,Lip Filter & Signature Lip  Bundle,Petal / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051646525512,Lip Filter & Signature Lip  Bundle,Honey / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051647049800,Lip Filter & Signature Lip  Bundle,Dearest / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051647574088,Lip Filter & Signature Lip  Bundle,Whipped / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051648098376,Lip Filter & Signature Lip  Bundle,Souffle / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051648622664,Lip Filter & Signature Lip  Bundle,Suede / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051649146952,Lip Filter & Signature Lip  Bundle,Plush / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051649671240,Lip Filter & Signature Lip  Bundle,Beret / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051650195528,Lip Filter & Signature Lip  Bundle,Haze / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051650719816,Lip Filter & Signature Lip  Bundle,Velvet / Junior Suite,changed,16.5,16.5,22.0,22.0,False,True
+2026-11-29,Morphe,41051702427720,Fully Covered Lip Bundle,Queen Bee / Ballet / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051702952008,Fully Covered Lip Bundle,Queen Bee / Teddy / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051703476296,Fully Covered Lip Bundle,Queen Bee / Petal / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051704000584,Fully Covered Lip Bundle,Queen Bee / Honey / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051704524872,Fully Covered Lip Bundle,Queen Bee / Dearest / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051705049160,Fully Covered Lip Bundle,Queen Bee / Whipped / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051705573448,Fully Covered Lip Bundle,Queen Bee / Souffle / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051706097736,Fully Covered Lip Bundle,Queen Bee / Suede / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051706622024,Fully Covered Lip Bundle,Queen Bee / Plush / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051707146312,Fully Covered Lip Bundle,Queen Bee / Beret / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051707670600,Fully Covered Lip Bundle,Queen Bee / Haze / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051708194888,Fully Covered Lip Bundle,Queen Bee / Velvet / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051708719176,Fully Covered Lip Bundle,Heat Swarm / Ballet / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051709243464,Fully Covered Lip Bundle,Heat Swarm / Teddy / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051709767752,Fully Covered Lip Bundle,Heat Swarm / Petal / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41051710292040,Fully Covered Lip Bundle,Heat Swarm / Honey / Junior Suite,changed,27.0,27.0,36.0,36.0,False,True
+2026-11-29,Morphe,41056507428936,Liplock Glossy Lipstick,Clutched Pearls,changed,11.25,11.25,15.0,15.0,True,False
+2026-11-29,Morphe,41096997568584,Liplock Glossy Lipstick Collection,Default Title,changed,101.25,101.25,135.0,135.0,True,False
+2026-11-29,Morphe,41242057277512,Signature Lip Pencil,Date Night,changed,5.25,5.25,7.0,7.0,False,True
+2026-11-29,Morphe,41243370160200,Signature Lip Pencil & Dripglass Crystal Super Shine Lip Gloss Bundle,Junior Suite,changed,15.0,15.0,20.0,20.0,False,True
+2026-11-29,Morphe,41243370487880,Signature Lip Pencil & Dripglass Crystal Super Shine Lip Gloss Bundle,Date Night,changed,15.0,15.0,20.0,20.0,False,True
+2026-11-29,Morphe,41244815720520,Signature Lip Pencil Fresh Favorites Bundle,Default Title,changed,52.5,52.5,70.0,70.0,False,True
+2026-11-29,Frank Body,50542389428399,Three-Way Kit,Default Title,removed,36.0,,,,True,
+2026-11-29,Kylie Cosmetics,47020015517938,Power Plush Longwear Foundation Sample,Default Title,changed,2.0,2.0,,,True,False
+2026-11-29,Kylie Cosmetics,47484620046578,Hybrid Blush,slow jam,changed,15.4,15.4,22.0,22.0,True,False
+2026-11-29,Rhode,46054384435438,peptide lip shape bend,Default Title,changed,24.0,24.0,,,True,False
+2026-11-29,Rhode,46054384795886,peptide lip shape lunge,Default Title,changed,24.0,24.0,,,True,False
+2026-11-29,Rhode,47010535899374,peptide eye prep r icon,Default Title,changed,25.0,25.0,,,True,False
+2026-11-29,Fenty Beauty,35178863951917,Pro Filt'r Soft Matte Longwear Foundation — #330,#330 / Standard,changed,20.0,20.0,40.0,40.0,True,False
+2026-11-29,Fenty Beauty,35178864508973,Pro Filt'r Soft Matte Longwear Foundation — #420,#420 / Standard,changed,20.0,20.0,40.0,40.0,True,False
+2026-11-29,Fenty Beauty,35178865000493,Pro Filt'r Soft Matte Longwear Foundation — #445,#445 / Standard,changed,20.0,20.0,40.0,40.0,True,False
+2026-11-29,Fenty Beauty,43269264670765,Stunna Lip Paint Longwear Fluid Lip Color — Unveil,Unveil / Standard,changed,18.85,18.85,29.0,29.0,True,False
+2026-11-29,Fenty Beauty,43269267914797,Stunna Lip Paint Longwear Fluid Lip Color — Uncuffed,Uncuffed / Standard,changed,18.85,18.85,29.0,29.0,True,False
+2026-11-29,Fenty Beauty,43451834630189,Pro Filt'r Soft Matte Longwear Foundation — #490,#490 / Mini,changed,9.0,9.0,18.0,18.0,True,False
