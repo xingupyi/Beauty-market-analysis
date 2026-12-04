@@ -8857,3 +8857,12 @@ date,brand,variant_id,product_title,variant_title,change,price_old,price_new,com
 2026-12-03,Glossier,67779785621749,All of You Set,Default Title,changed,125.0,134.0,179.0,179.0,True,True
 2026-12-03,Glossier,67783454851317,The Holiday Look Set,Default Title,changed,58.0,70.0,84.0,84.0,True,True
 2026-12-03,Glossier,67991139647733,Every Single Balm Set,Default Title,new,,150.0,,224.0,,True
+2026-12-04,Kylie Cosmetics,47270575210738,Mini Cosmic Kylie Jenner,Default Title,changed,25.0,25.0,,,True,False
+2026-12-04,Kylie Cosmetics,69760299237618,Lip Butter,cold brew,new,,21.0,,,,True
+2026-12-04,Kylie Cosmetics,69760299270386,Lip Butter,pancake,new,,21.0,,,,False
+2026-12-04,Kylie Cosmetics,69763506077938,Precision Pout Lip Liner,kylie,new,,19.0,,,,True
+2026-12-04,Kylie Cosmetics,69763506110706,Precision Pout Lip Liner,siren,new,,19.0,,,,True
+2026-12-04,Rhode,43098463240430,peptide lip treatment salted caramel,Default Title,changed,20.0,20.0,,,True,False
+2026-12-04,Rhode,46054382239982,peptide lip shape press,Default Title,changed,24.0,24.0,,,True,False
+2026-12-04,Rhode,47010531082478,peptide eye prep rhode logo,Default Title,changed,25.0,25.0,,,False,True
+2026-12-04,Rhode,47165887152366,lip case,iphone 14 pro / black,changed,38.0,38.0,,,False,True

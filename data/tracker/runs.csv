@@ -83,3 +83,10 @@ date,brand,compared_with,rows_found,new,changed,removed,status
 2026-12-03,Rhode,2026-12-02,201,0,5,0,ok
 2026-12-03,Fenty Beauty,2026-12-02,1198,382,41,0,ok
 2026-12-03,Glossier,2026-12-02,385,55,21,0,ok
+2026-12-04,ColourPop,2026-12-03,249,0,0,0,fail
+2026-12-04,Morphe,2026-12-03,0,0,0,0,fail
+2026-12-04,Frank Body,2026-12-03,0,0,0,0,fail
+2026-12-04,Kylie Cosmetics,2026-12-03,674,4,1,0,ok
+2026-12-04,Rhode,2026-12-03,201,0,4,0,ok
+2026-12-04,Fenty Beauty,2026-12-03,0,0,0,0,fail
+2026-12-04,Glossier,2026-12-03,0,0,0,0,fail
