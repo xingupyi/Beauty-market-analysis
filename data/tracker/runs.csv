@@ -90,10 +90,10 @@ date,brand,compared_with,rows_found,new,changed,removed,status
 2026-12-04,Rhode,2026-12-03,201,0,4,0,ok
 2026-12-04,Fenty Beauty,2026-12-03,0,0,0,0,fail
 2026-12-04,Glossier,2026-12-03,0,0,0,0,fail
-2026-12-05,ColourPop,2026-12-03,0,0,0,0,fail
-2026-12-05,Morphe,2026-12-03,1493,1,55,0,ok
-2026-12-05,Frank Body,2026-12-03,108,6,0,0,ok
-2026-12-05,Kylie Cosmetics,2026-12-04,674,0,0,0,ok
-2026-12-05,Rhode,2026-12-04,0,0,0,0,fail
-2026-12-05,Fenty Beauty,2026-12-03,0,0,0,0,fail
-2026-12-05,Glossier,2026-12-03,385,0,1,0,ok
+2026-12-05,ColourPop,,0,0,0,0,parse_error
+2026-12-05,Morphe,,0,0,0,0,parse_error
+2026-12-05,Frank Body,,0,0,0,0,parse_error
+2026-12-05,Kylie Cosmetics,,0,0,0,0,parse_error
+2026-12-05,Rhode,,0,0,0,0,parse_error
+2026-12-05,Fenty Beauty,,0,0,0,0,parse_error
+2026-12-05,Glossier,,0,0,0,0,parse_error

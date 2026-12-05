@@ -4,35 +4,14 @@
 
 | Brand | Compared with | Rows found | New | Changed | Removed | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| ColourPop | 2026-12-03 | 0 | 0 | 0 | 0 | ❌ fail |
-| Morphe | 2026-12-03 | 1493 | 1 | 55 | 0 | ✅ ok |
-| Frank Body | 2026-12-03 | 108 | 6 | 0 | 0 | ✅ ok |
-| Kylie Cosmetics | 2026-12-04 | 674 | 0 | 0 | 0 | ✅ ok |
-| Rhode | 2026-12-04 | 0 | 0 | 0 | 0 | ❌ fail |
-| Fenty Beauty | 2026-12-03 | 0 | 0 | 0 | 0 | ❌ fail |
-| Glossier | 2026-12-03 | 385 | 0 | 1 | 0 | ✅ ok |
+| ColourPop |  | 0 | 0 | 0 | 0 | ❌ parse_error |
+| Morphe |  | 0 | 0 | 0 | 0 | ❌ parse_error |
+| Frank Body |  | 0 | 0 | 0 | 0 | ❌ parse_error |
+| Kylie Cosmetics |  | 0 | 0 | 0 | 0 | ❌ parse_error |
+| Rhode |  | 0 | 0 | 0 | 0 | ❌ parse_error |
+| Fenty Beauty |  | 0 | 0 | 0 | 0 | ❌ parse_error |
+| Glossier |  | 0 | 0 | 0 | 0 | ❌ parse_error |
 
 ## Problems
 
-- ColourPop: 0 rows. Feed empty, blocked or removed.
-- Rhode: 0 rows. Feed empty, blocked or removed.
-- Fenty Beauty: 0 rows. Feed empty, blocked or removed.
-
-## Price changes
-
-No price changes.
-
-## Stock
-
-- Back in stock: 53
-- Went out of stock: 3
-
-## New variants (7)
-
-- Morphe: M107 Paddle Cream & Liquid Foundation Brush (Default Title)
-- Frank Body: The 'AHA' Moment Kit (Default Title)
-- Frank Body: Greatest (Acid) Hits Kit (Default Title)
-- Frank Body: Kiss From A Rose(hip) Kit (Default Title)
-- Frank Body: Ceramide Squad Kit (Default Title)
-- Frank Body: Antioxidant Angels Kit (Default Title)
-- Frank Body: Full Body Buzz Kit (Default Title)
+- Cleaning failed: SystemExit('No raw pages found in data/raw/2026-12-05T215910Z; did the scrape fail?'). The site's data format may have changed.
