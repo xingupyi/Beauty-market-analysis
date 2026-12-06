@@ -8929,5 +8929,58 @@ date,brand,variant_id,product_title,variant_title,change,price_old,price_new,com
 2026-12-05,Frank Body,50580533641391,Antioxidant Angels Kit,Default Title,new,,105.0,,152.0,,True
 2026-12-05,Frank Body,50583363518639,Full Body Buzz Kit,Default Title,new,,90.0,,132.0,,True
 2026-12-05,Glossier,43810069872885,Scrunchie Duo,Default Title,changed,8.0,8.0,,,True,False
+2026-12-06,ColourPop,21429836873810,Good Mood Gel Moisturizer,Default Title,removed,14.0,,0.0,,False,
+2026-12-06,ColourPop,30322215878738,Medium Dark 13 W,Default Title,removed,15.0,,0.0,,False,
+2026-12-06,ColourPop,31607627448402,Mint 4 U,Default Title,removed,7.0,,0.0,,False,
+2026-12-06,ColourPop,31937158643794,So Quiche,Default Title,removed,7.0,,0.0,,False,
+2026-12-06,ColourPop,32643141861458,Deep Dark 205 N,Default Title,changed,16.0,16.0,0.0,0.0,True,False
+2026-12-06,ColourPop,32862563827794,Coconut,Default Title,removed,10.0,,0.0,,False,
+2026-12-06,ColourPop,39487942787154,Coconut,Default Title,removed,8.0,,0.0,,False,
+2026-12-06,ColourPop,39643766521938,Vanilla,Default Title,removed,8.0,,0.0,,False,
+2026-12-06,ColourPop,39740800237650,Pug Life,Default Title,changed,7.0,7.0,0.0,0.0,True,False
+2026-12-06,ColourPop,39976259059794,Oh Sis,Default Title,removed,7.0,,0.0,,False,
+2026-12-06,ColourPop,40375207657554,See U Later,Default Title,removed,12.0,,0.0,,False,
+2026-12-06,ColourPop,40450607382610,Panther,Default Title,removed,6.3,,9.0,,False,
+2026-12-06,ColourPop,40450607906898,Tulum,Default Title,removed,6.3,,9.0,,False,
+2026-12-06,ColourPop,41319697809490,Love Triangle,Default Title,changed,32.0,32.0,0.0,0.0,False,True
+2026-12-06,ColourPop,42014433050706,Super Sweet,Default Title,changed,12.0,12.0,0.0,0.0,True,False
+2026-12-06,ColourPop,42037352562770,Disney Lilo and Stitch Collection,Default Title,changed,95.0,95.0,0.0,0.0,True,False
+2026-12-06,ColourPop,42380632948818,Golden Coast,Default Title,changed,10.0,10.0,0.0,0.0,True,False
+2026-12-06,ColourPop,42380655460434,Golden Glitz,Default Title,changed,26.0,26.0,0.0,0.0,True,False
+2026-12-06,ColourPop,42390866755666,Wine Glass,Default Title,removed,10.0,,0.0,,False,
+2026-12-06,ColourPop,42439102857298,Sparkling Peach,Default Title,changed,30.0,30.0,,,True,False
+2026-12-06,ColourPop,42459560083538,"Cinder, Surge, and Tide",Default Title,changed,32.0,32.0,0.0,0.0,False,True
+2026-12-06,ColourPop,42938854113362,New Years 2027 Mystery Box,Default Title,new,,49.0,,,,True
+2026-12-06,Morphe,40554222256200,Brow Tease Fiber-Infused Volumizing Mousse,Cold Brew,changed,11.0,11.0,,,True,False
+2026-12-06,Morphe,41056507691080,M100 Dual-Ended Foundation & Concealer Brush,Default,changed,21.0,21.0,,,True,False
+2026-12-06,Morphe,41074717556808,Dual-Ended Brush Bundle,Default Title,changed,100.0,100.0,,,True,False
+2026-12-06,Morphe,41317390221384,Complexion Boost Bronze & Glow Bundle,Wave / Glaze,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390254152,Complexion Boost Bronze & Glow Bundle,Wave / Pulse,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390286920,Complexion Boost Bronze & Glow Bundle,Wave / Ray,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390319688,Complexion Boost Bronze & Glow Bundle,Coast / Glaze,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390352456,Complexion Boost Bronze & Glow Bundle,Coast / Pulse,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390385224,Complexion Boost Bronze & Glow Bundle,Coast / Ray,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390417992,Complexion Boost Bronze & Glow Bundle,Surge / Glaze,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390450760,Complexion Boost Bronze & Glow Bundle,Surge / Pulse,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390483528,Complexion Boost Bronze & Glow Bundle,Surge / Ray,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390516296,Complexion Boost Bronze & Glow Bundle,Burst / Glaze,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390549064,Complexion Boost Bronze & Glow Bundle,Burst / Pulse,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390581832,Complexion Boost Bronze & Glow Bundle,Burst / Ray,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390614600,Complexion Boost Bronze & Glow Bundle,Tide / Glaze,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390647368,Complexion Boost Bronze & Glow Bundle,Tide / Pulse,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390680136,Complexion Boost Bronze & Glow Bundle,Tide / Ray,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390712904,Complexion Boost Bronze & Glow Bundle,Flux / Glaze,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390745672,Complexion Boost Bronze & Glow Bundle,Flux / Pulse,changed,38.0,38.0,,,True,False
+2026-12-06,Morphe,41317390778440,Complexion Boost Bronze & Glow Bundle,Flux / Ray,changed,38.0,38.0,,,True,False
 2026-12-06,Kylie Cosmetics,43927625695474,Setting Powder,soft pink,changed,28.0,28.0,,,True,False
+2026-12-06,Kylie Cosmetics,47858184716530,Cosmic Kylie Jenner Mini & Pen Spray Gift Set,Default Title,changed,29.0,29.0,,,True,False
 2026-12-06,Kylie Cosmetics,68259569434866,Santa Claus Gift Wrapping Paper,Default Title,changed,25.0,25.0,,,True,False
+2026-12-06,Rhode,44768110182638,the rhode kit,Default Title,changed,117.0,117.0,,,True,False
+2026-12-06,Rhode,47010531082478,peptide eye prep rhode logo,Default Title,changed,25.0,25.0,,,True,False
+2026-12-06,Fenty Beauty,35110472646701,Stunna Lip Paint Longwear Fluid Lip Color — Unveil,Unveil / Mini,changed,18.0,18.0,,,True,False
+2026-12-06,Fenty Beauty,35110478905389,Killawatt Freestyle Highlighter — Girl Next Door/Chic Phreak,Girl Next Door/Chic Phreak,changed,40.0,40.0,,,False,True
+2026-12-06,Fenty Beauty,35178863951917,Pro Filt'r Soft Matte Longwear Foundation — #330,#330 / Standard,changed,40.0,40.0,,,False,True
+2026-12-06,Fenty Beauty,35178864508973,Pro Filt'r Soft Matte Longwear Foundation — #420,#420 / Standard,changed,40.0,40.0,,,True,False
+2026-12-06,Fenty Beauty,35178864705581,Pro Filt'r Soft Matte Longwear Foundation — #430,#430 / Standard,changed,40.0,40.0,,,False,True
+2026-12-06,Fenty Beauty,43052725993517,Fenty Eau de Parfum Small + Travel Spray Gift Set,10ml + 6ml,changed,29.4,29.4,42.0,42.0,True,False
+2026-12-06,Fenty Beauty,43329772224557,Set it Down Superfine Blurring Setting Powder — Banana,Banana,changed,39.0,39.0,,,False,True

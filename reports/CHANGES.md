@@ -1,25 +1,16 @@
 # What changed since the last run
 
-**Run date (UTC):** 2026-12-06 · **Status:** ❌ fail
+**Run date (UTC):** 2026-12-06 · **Status:** ✅ ok
 
 | Brand | Compared with | Rows found | New | Changed | Removed | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| ColourPop | 2026-12-03 | 0 | 0 | 0 | 0 | ❌ fail |
-| Morphe | 2026-12-05 | 0 | 0 | 0 | 0 | ❌ fail |
-| Frank Body | 2026-12-05 | 0 | 0 | 0 | 0 | ❌ fail |
-| Kylie Cosmetics | 2026-12-05 | 674 | 0 | 2 | 0 | ✅ ok |
-| Rhode | 2026-12-04 | 0 | 0 | 0 | 0 | ❌ fail |
-| Fenty Beauty | 2026-12-03 | 0 | 0 | 0 | 0 | ❌ fail |
-| Glossier | 2026-12-05 | 0 | 0 | 0 | 0 | ❌ fail |
-
-## Problems
-
-- ColourPop: 0 rows. Feed empty, blocked or removed.
-- Morphe: 0 rows. Feed empty, blocked or removed.
-- Frank Body: 0 rows. Feed empty, blocked or removed.
-- Rhode: 0 rows. Feed empty, blocked or removed.
-- Fenty Beauty: 0 rows. Feed empty, blocked or removed.
-- Glossier: 0 rows. Feed empty, blocked or removed.
+| ColourPop | 2026-12-03 | 1101 | 1 | 9 | 12 | ✅ ok |
+| Morphe | 2026-12-05 | 1493 | 0 | 21 | 0 | ✅ ok |
+| Frank Body | 2026-12-05 | 108 | 0 | 0 | 0 | ✅ ok |
+| Kylie Cosmetics | 2026-12-05 | 674 | 0 | 3 | 0 | ✅ ok |
+| Rhode | 2026-12-04 | 201 | 0 | 2 | 0 | ✅ ok |
+| Fenty Beauty | 2026-12-03 | 1198 | 0 | 7 | 0 | ✅ ok |
+| Glossier | 2026-12-05 | 385 | 0 | 0 | 0 | ✅ ok |
 
 ## Price changes
 
@@ -27,5 +18,9 @@ No price changes.
 
 ## Stock
 
-- Back in stock: 0
-- Went out of stock: 2
+- Back in stock: 6
+- Went out of stock: 36
+
+## New variants (1)
+
+- ColourPop: New Years 2027 Mystery Box (Default Title)
