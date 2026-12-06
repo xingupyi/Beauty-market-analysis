@@ -1,17 +1,31 @@
 # What changed since the last run
 
-**Run date (UTC):** 2026-12-05 · **Status:** ❌ fail
+**Run date (UTC):** 2026-12-06 · **Status:** ❌ fail
 
 | Brand | Compared with | Rows found | New | Changed | Removed | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| ColourPop |  | 0 | 0 | 0 | 0 | ❌ parse_error |
-| Morphe |  | 0 | 0 | 0 | 0 | ❌ parse_error |
-| Frank Body |  | 0 | 0 | 0 | 0 | ❌ parse_error |
-| Kylie Cosmetics |  | 0 | 0 | 0 | 0 | ❌ parse_error |
-| Rhode |  | 0 | 0 | 0 | 0 | ❌ parse_error |
-| Fenty Beauty |  | 0 | 0 | 0 | 0 | ❌ parse_error |
-| Glossier |  | 0 | 0 | 0 | 0 | ❌ parse_error |
+| ColourPop | 2026-12-03 | 0 | 0 | 0 | 0 | ❌ fail |
+| Morphe | 2026-12-05 | 0 | 0 | 0 | 0 | ❌ fail |
+| Frank Body | 2026-12-05 | 0 | 0 | 0 | 0 | ❌ fail |
+| Kylie Cosmetics | 2026-12-05 | 674 | 0 | 2 | 0 | ✅ ok |
+| Rhode | 2026-12-04 | 0 | 0 | 0 | 0 | ❌ fail |
+| Fenty Beauty | 2026-12-03 | 0 | 0 | 0 | 0 | ❌ fail |
+| Glossier | 2026-12-05 | 0 | 0 | 0 | 0 | ❌ fail |
 
 ## Problems
 
-- Cleaning failed: SystemExit('No raw pages found in data/raw/2026-12-05T215910Z; did the scrape fail?'). The site's data format may have changed.
+- ColourPop: 0 rows. Feed empty, blocked or removed.
+- Morphe: 0 rows. Feed empty, blocked or removed.
+- Frank Body: 0 rows. Feed empty, blocked or removed.
+- Rhode: 0 rows. Feed empty, blocked or removed.
+- Fenty Beauty: 0 rows. Feed empty, blocked or removed.
+- Glossier: 0 rows. Feed empty, blocked or removed.
+
+## Price changes
+
+No price changes.
+
+## Stock
+
+- Back in stock: 0
+- Went out of stock: 2
