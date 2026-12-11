@@ -10626,3 +10626,334 @@ date,brand,variant_id,product_title,variant_title,change,price_old,price_new,com
 2026-12-10,Fenty Beauty,44060251193389,Invisimatte Instant Setting + Blotting Powder,Mini,new,,20.0,,,,True
 2026-12-10,Fenty Beauty,66931615367213,Invisimatte Instant Setting + Blotting Powder,Refill,new,,27.0,,,,True
 2026-12-10,Fenty Beauty,66965965373485,Pro Filt'r Fluid Flex Foundation Shade Sample —176C,176C,changed,4.0,4.0,,,True,False
+2026-12-11,ColourPop,21294974730322,Pink Inc.,Default Title,removed,10.0,,0.0,,True,
+2026-12-11,ColourPop,41241615663186,Mango Sorbet,Default Title,changed,10.0,10.0,0.0,0.0,True,False
+2026-12-11,ColourPop,41290487988306,Pretty in Pastels,Default Title,changed,27.0,27.0,0.0,0.0,True,False
+2026-12-11,ColourPop,41290502111314,Gloss Goals,Default Title,changed,72.0,72.0,0.0,0.0,True,False
+2026-12-11,ColourPop,42169508954194,Peach Mochi,Default Title,new,,10.0,,0.0,,True
+2026-12-11,ColourPop,42746031472722,The Valley,Default Title,changed,15.0,15.0,0.0,0.0,False,True
+2026-12-11,ColourPop,42755019243602,Super Stain Full Collection,Default Title,changed,84.0,84.0,,,False,True
+2026-12-11,ColourPop,42755090808914,Stuck on U,Default Title,changed,42.0,42.0,,,False,True
+2026-12-11,ColourPop,42770620252242,Llama,Default Title,changed,6.0,6.0,0.0,0.0,True,False
+2026-12-11,ColourPop,42808435572818,Blush Pop Full Collection,Default Title,changed,42.0,42.0,,,True,False
+2026-12-11,ColourPop,42808436326482,Bare Necessity,Default Title,changed,15.0,15.0,,,True,False
+2026-12-11,ColourPop,42831198224466,Mauve Magic,Default Title,changed,10.0,10.0,,,True,False
+2026-12-11,Kylie Cosmetics,43927612391666,Velvet Lip Kit,Bare,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927613767922,Coconut Body Lotion,Default Title,changed,26.0,15.6,,26.0,True,True
+2026-12-11,Kylie Cosmetics,43927613997298,Detangling Hair Brush,Default Title,changed,12.0,7.2,,12.0,True,True
+2026-12-11,Kylie Cosmetics,43927614357746,Gloss Drip,underestimated,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927614390514,Gloss Drip,besitos,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927614423282,Gloss Drip,stop staring,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927614456050,Gloss Drip,match my energy,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927614750962,High Gloss,yesss girl,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927614783730,High Gloss,posie k,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927614816498,High Gloss,slept on,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927614849266,High Gloss,crystal,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927614882034,High Gloss,always shining,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927614914802,High Gloss,sugar plum,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927614947570,High Gloss,glamour,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927614980338,High Gloss,sweet,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927615013106,High Gloss,you are the sun,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,43927615045874,High Gloss,cupid,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,43927615078642,High Gloss,so cute,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,43927615111410,High Gloss,daddys girl,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927615144178,High Gloss,one in a billion,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,43927615176946,High Gloss,partner in crime,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,43927615209714,High Gloss,literally,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927615242482,High Gloss,lost angel,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927615275250,High Gloss,i'm the catch,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927615308018,High Gloss,damn gina,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927615340786,High Gloss,like,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927615373554,High Gloss,23,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927615406322,High Gloss,klear,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927615439090,High Gloss,poppin,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927615471858,High Gloss,story of us,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927615504626,High Gloss,oh you fancy,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927615537394,High Gloss,candy k,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927615570162,High Gloss,my moon and stars,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,43927615602930,High Gloss,diva,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927615635698,High Gloss,koko k,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,43927615668466,High Gloss,snatched,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,43927615701234,High Gloss,glitz,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927616487666,Hooded Bath Towel,White,changed,30.0,18.0,,30.0,False,False
+2026-12-11,Kylie Cosmetics,43927616520434,Hooded Bath Towel,Pink,changed,30.0,18.0,,30.0,True,True
+2026-12-11,Kylie Cosmetics,43927616553202,Hooded Bath Towel,Blue,changed,30.0,18.0,,30.0,False,False
+2026-12-11,Kylie Cosmetics,43927617339634,Kybrow Brush,Default Title,changed,16.0,12.8,,16.0,True,True
+2026-12-11,Kylie Cosmetics,43927617405170,Kybrow Gel,Default Title,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,43927619240178,Gel Eyeliner Pencil,shimmery grey,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619272946,Gel Eyeliner Pencil,matte grey,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619305714,Gel Eyeliner Pencil,shimmery blue,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619338482,Gel Eyeliner Pencil,matte plum,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619371250,Gel Eyeliner Pencil,shimmery purple,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619404018,Gel Eyeliner Pencil,matte green,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619436786,Gel Eyeliner Pencil,shimmery brown,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619469554,Gel Eyeliner Pencil,matte dark brown,changed,18.0,14.4,,18.0,True,True
+2026-12-11,Kylie Cosmetics,43927619502322,Gel Eyeliner Pencil,matte blue,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619535090,Gel Eyeliner Pencil,matte nude,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619567858,Gel Eyeliner Pencil,shimmery bronze,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619600626,Gel Eyeliner Pencil,shimmery black,changed,18.0,14.4,,18.0,True,True
+2026-12-11,Kylie Cosmetics,43927619666162,Gel Eyeliner Pencil,shimmery gold,changed,18.0,14.4,,18.0,False,False
+2026-12-11,Kylie Cosmetics,43927619698930,Gel Eyeliner Pencil,matte brown,changed,18.0,14.4,,18.0,True,True
+2026-12-11,Kylie Cosmetics,43927619797234,Kyliner Brush Tip Liquid Eyeliner Pen,Default Title,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,43927620190450,Lip & Cheek Glow Balm,doin the most,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927620223218,Lip & Cheek Glow Balm,feelings neutral,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927620255986,Lip & Cheek Glow Balm,off the clock,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927620288754,Lip & Cheek Glow Balm,pink me up,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927620714738,Lip Liner,forever and always,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927620747506,Lip Liner,iced latte,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927620780274,Lip Liner,handbag ho,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927620813042,Lip Liner,beau,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927620845810,Lip Liner,hot chai,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927620878578,Lip Liner,coconut,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,43927620911346,Lip Liner,caramel,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,43927620944114,Lip Liner,give me a kiss,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927620976882,Lip Liner,souffle,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,43927621435634,Loofah,Default Title,changed,4.0,2.4,,4.0,True,True
+2026-12-11,Kylie Cosmetics,43927621566706,Makeup Sponge,Default Title,changed,15.0,12.0,,15.0,True,True
+2026-12-11,Kylie Cosmetics,43927621730546,Matte Lip Kit,posie k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927621763314,Matte Lip Kit,dolce k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927621828850,Matte Lip Kit,bad lil thing,changed,24.5,35.0,35.0,,False,False
+2026-12-11,Kylie Cosmetics,43927621861618,Matte Lip Kit,boss,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927621894386,Matte Lip Kit,snow way bae,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927621927154,Matte Lip Kit,head over heels,changed,24.5,35.0,35.0,,False,False
+2026-12-11,Kylie Cosmetics,43927621959922,Matte Lip Kit,hollyberry,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927621992690,Matte Lip Kit,one wish,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622025458,Matte Lip Kit,exposed,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622058226,Matte Lip Kit,queen,changed,24.5,35.0,35.0,,False,False
+2026-12-11,Kylie Cosmetics,43927622090994,Matte Lip Kit,kristen,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622189298,Matte Lip Kit,candy k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622254834,Matte Lip Kit,valentine,changed,24.5,35.0,35.0,,False,False
+2026-12-11,Kylie Cosmetics,43927622287602,Matte Lip Kit,angel,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622320370,Matte Lip Kit,autumn,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622353138,Matte Lip Kit,sweater weather,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622385906,Matte Lip Kit,bite me,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622516978,Matte Lip Kit,mary jo k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622582514,Matte Lip Kit,twenty,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622615282,Matte Lip Kit,extraordinary,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622648050,Matte Lip Kit,victoria,changed,24.5,35.0,35.0,,False,False
+2026-12-11,Kylie Cosmetics,43927622746354,Matte Lip Kit,kylie,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,43927622844658,Matte Liquid Lipstick,built to last,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927622877426,Matte Liquid Lipstick,candy k,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927622910194,Matte Liquid Lipstick,not in the mood,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927622942962,Matte Liquid Lipstick,kristen,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927622975730,Matte Liquid Lipstick,bunny,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927623008498,Matte Liquid Lipstick,queen,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623041266,Matte Liquid Lipstick,koko k,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623074034,Matte Liquid Lipstick,ginger,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927623106802,Matte Liquid Lipstick,allergic to bullsh*t,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623139570,Matte Liquid Lipstick,22,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623172338,Matte Liquid Lipstick,a moment,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623205106,Matte Liquid Lipstick,on brand,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623237874,Matte Liquid Lipstick,clove,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623303410,Matte Liquid Lipstick,commando,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623336178,Matte Liquid Lipstick,maliboo,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623368946,Matte Liquid Lipstick,clap back,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927623401714,Matte Liquid Lipstick,twenty,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623434482,Matte Liquid Lipstick,bare,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623467250,Matte Liquid Lipstick,high maintenance,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623500018,Matte Liquid Lipstick,dolce k,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623532786,Matte Liquid Lipstick,autumn,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623565554,Matte Liquid Lipstick,apricot,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623598322,Matte Liquid Lipstick,head over heels,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623631090,Matte Liquid Lipstick,brown sugar,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623663858,Matte Liquid Lipstick,baby girl,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623696626,Matte Liquid Lipstick,call me,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623729394,Matte Liquid Lipstick,khlo$,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927623762162,Matte Liquid Lipstick,angel,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927623794930,Matte Liquid Lipstick,dirty peach,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623827698,Matte Liquid Lipstick,posie k,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927623860466,Matte Liquid Lipstick,almost ready,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,43927623893234,Matte Liquid Lipstick,another day another nude,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623926002,Matte Liquid Lipstick,love bite,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623958770,Matte Liquid Lipstick,hazel,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927623991538,Matte Liquid Lipstick,boujee,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927624024306,Matte Liquid Lipstick,one wish,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927624057074,Matte Liquid Lipstick,wish you were here,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,43927624548594,Pencil Sharpener,Default Title,changed,6.0,4.8,,6.0,True,True
+2026-12-11,Kylie Cosmetics,43927624876274,Pressed Blush Powder,pink power,changed,22.0,22.0,,,True,False
+2026-12-11,Kylie Cosmetics,43927625695474,Setting Powder,soft pink,changed,28.0,19.6,,28.0,True,True
+2026-12-11,Kylie Cosmetics,43927625728242,Setting Powder,deep dark,changed,28.0,19.6,,28.0,True,True
+2026-12-11,Kylie Cosmetics,43927625761010,Setting Powder,dark,changed,28.0,19.6,,28.0,True,True
+2026-12-11,Kylie Cosmetics,43927625793778,Setting Powder,yellow,changed,28.0,19.6,,28.0,True,True
+2026-12-11,Kylie Cosmetics,43927625826546,Setting Powder,beige,changed,28.0,19.6,,28.0,False,False
+2026-12-11,Kylie Cosmetics,43927625859314,Setting Powder,translucent - old,changed,28.0,19.6,,28.0,False,False
+2026-12-11,Kylie Cosmetics,44103761133810,Velvet Lip Kit,Charm,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,44109877149938,Velvet Lip Kit,Party Girl,changed,24.5,35.0,35.0,,False,False
+2026-12-11,Kylie Cosmetics,44109902938354,Velvet Lip Kit,Red Velvet,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,44109903692018,Velvet Lip Kit,Posie K,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,44109989216498,Velvet Lip Kit,Say No More,changed,24.5,35.0,35.0,,False,False
+2026-12-11,Kylie Cosmetics,44110031651058,Velvet Lip Kit,Harmony,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,44379332051186,Mini Kylash Volume Mascara,Default Title,changed,13.0,10.4,,13.0,True,True
+2026-12-11,Kylie Cosmetics,44389244436722,Crème Lipstick,one for the books,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244469490,Crème Lipstick,not sorry,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244502258,Crème Lipstick,if looks could kill,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244535026,Crème Lipstick,better late than never,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244567794,Crème Lipstick,just livin' life,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244600562,Crème Lipstick,nowhere 2 go,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244633330,Crème Lipstick,cooler in person,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244698866,Crème Lipstick,talk is cheap,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244731634,Crème Lipstick,been a minute,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244764402,Crème Lipstick,in my bag,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244797170,Crème Lipstick,power move,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44389244829938,Crème Lipstick,the girl in red,changed,23.0,18.4,,23.0,False,False
+2026-12-11,Kylie Cosmetics,44493630865650,Tinted Butter Balm,Kylie,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44493630898418,Tinted Butter Balm,She's Lovely,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44493630931186,Tinted Butter Balm,Pink Me Up At 8,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44493630963954,Tinted Butter Balm,Moving On,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44493630996722,Tinted Butter Balm,Love That 4 U,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44493631029490,Tinted Butter Balm,That's Tea,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44515514351858,Plumping Gloss,Rosé and Chill,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44515514384626,Plumping Gloss,Not Your Bae,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44515514417394,Plumping Gloss,Bubbly,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44515514450162,Plumping Gloss,Curve Him,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44515514482930,Plumping Gloss,Moody Queen,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44515514515698,Plumping Gloss,On Neutral,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44577240088818,High Gloss,kylie,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44577388658930,High Gloss,gorgeous girls,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,44577389412594,High Gloss,dolce k,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44577394753778,High Gloss,been about u,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,44577395343602,High Gloss,mary jo k,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44577397801202,High Gloss,mauve mode,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,44607108022514,Gloss Drip,fall in love,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44607108055282,Gloss Drip,playfully pink,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,44607108088050,Gloss Drip,sweet like hunny,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,44629419000050,Lip Oil,strawberry,changed,25.0,20.0,,25.0,True,True
+2026-12-11,Kylie Cosmetics,44629419032818,Lip Oil,passion fruit,changed,25.0,20.0,,25.0,False,False
+2026-12-11,Kylie Cosmetics,44629419065586,Lip Oil,pomegranate,changed,25.0,20.0,,25.0,False,False
+2026-12-11,Kylie Cosmetics,44661615624434,Mini High Gloss Duo,Default Title,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,44661615689970,Mini Matte Lip Kit,Default Title,changed,20.0,16.0,,20.0,True,True
+2026-12-11,Kylie Cosmetics,44848583606514,Lip & Cheek Glow Balm,comes in cherry,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,44848583639282,Lip & Cheek Glow Balm,moody energy,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,44848583704818,Lip & Cheek Glow Balm,way to glow,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,44848583737586,Lip & Cheek Glow Balm,mellow berry,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,44848583770354,Lip & Cheek Glow Balm,haute pink,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,44851653509362,Precision Pout Lip Liner,smitten,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653542130,Precision Pout Lip Liner,coconut 2.0,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653574898,Precision Pout Lip Liner,lure,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653607666,Precision Pout Lip Liner,cappuccino,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653640434,Precision Pout Lip Liner,stone,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653673202,Precision Pout Lip Liner,comes naturally,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653705970,Precision Pout Lip Liner,cocoa,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653738738,Precision Pout Lip Liner,cinnamon,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653771506,Precision Pout Lip Liner,saturn,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44851653804274,Precision Pout Lip Liner,sultry,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,44854764110066,Lip Butter,vanilla caramel,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,45150566383858,Powder Blush Stick,never too much,changed,26.0,19.5,,26.0,True,True
+2026-12-11,Kylie Cosmetics,45150566416626,Powder Blush Stick,play for keeps,changed,26.0,19.5,,26.0,False,False
+2026-12-11,Kylie Cosmetics,45150566449394,Powder Blush Stick,make him blush,changed,26.0,19.5,,26.0,False,False
+2026-12-11,Kylie Cosmetics,45150566482162,Powder Blush Stick,meet there,changed,26.0,19.5,,26.0,True,True
+2026-12-11,Kylie Cosmetics,45150566514930,Powder Blush Stick,breakfast in bed,changed,26.0,19.5,,26.0,True,True
+2026-12-11,Kylie Cosmetics,45167939322098,Mini Wisp Lash Mascara,Default Title,changed,13.0,10.4,,13.0,True,True
+2026-12-11,Kylie Cosmetics,45209495372018,Supple Kiss Lip Glaze,lover girl,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,45209495404786,Supple Kiss Lip Glaze,rose bloom,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,45209495437554,Supple Kiss Lip Glaze,like magic,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,45209495470322,Supple Kiss Lip Glaze,lovable,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,45209495503090,Supple Kiss Lip Glaze,nude kiss,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,45209495535858,Supple Kiss Lip Glaze,all yours,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,45275805974770,Powder Blush Stick,hey sugar,changed,26.0,19.5,,26.0,True,True
+2026-12-11,Kylie Cosmetics,45948584460530,Kylie's 2024 Gala Look Bundle,Default Title,removed,133.2,,148.0,,True,
+2026-12-11,Kylie Cosmetics,46326964060402,Transformative Lip Tint,pretty plum,changed,26.0,19.5,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46326964093170,Transformative Lip Tint,always rosy,changed,26.0,19.5,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46601157050610,Lip & Cheek Blush Tint,all things pink,changed,26.0,20.8,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46601157083378,Lip & Cheek Blush Tint,summer feeling,changed,26.0,20.8,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46601157116146,Lip & Cheek Blush Tint,pretty in neutral,changed,26.0,20.8,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46601157148914,Lip & Cheek Blush Tint,glow away,changed,26.0,20.8,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46601157181682,Lip & Cheek Blush Tint,she's it,changed,26.0,20.8,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46601157214450,Lip & Cheek Blush Tint,dazed,changed,26.0,20.8,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46721447690482,Lip Oil,chocolate cookie,changed,25.0,20.0,,25.0,True,True
+2026-12-11,Kylie Cosmetics,46721447723250,Lip Oil,crème brûlée,changed,25.0,20.0,,25.0,True,True
+2026-12-11,Kylie Cosmetics,46721447756018,Lip Oil,hazelnut crème,changed,25.0,20.0,,25.0,True,True
+2026-12-11,Kylie Cosmetics,46793745891570,Plumping Powder Matte Lip,chocolate teddy,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,46793745924338,Plumping Powder Matte Lip,sweet talk,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,46793745957106,Plumping Powder Matte Lip,unexpected,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,46793745989874,Plumping Powder Matte Lip,nude mood,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,46793746022642,Plumping Powder Matte Lip,craving cherry,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,46793746055410,Plumping Powder Matte Lip,love letter,changed,22.0,17.6,,22.0,False,False
+2026-12-11,Kylie Cosmetics,46793746088178,Plumping Powder Matte Lip,special energy,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,46793746120946,Plumping Powder Matte Lip,girl's girl,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,46793752576242,Plumping Lip Liner,toffee,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,46793752609010,Plumping Lip Liner,coconut,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,46793752641778,Plumping Lip Liner,pecan,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,46793752674546,Plumping Lip Liner,iced latte,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,46793752707314,Plumping Lip Liner,risky rose,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,46793752740082,Plumping Lip Liner,kylie,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,46923087806706,Transformative Lip Tint,black cherry,changed,26.0,19.5,,26.0,True,True
+2026-12-11,Kylie Cosmetics,46923324260594,Gloss Drip,soft spoken,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,46923324293362,Gloss Drip,cranberry craze,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,46923324326130,Gloss Drip,wine kisses,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,46923336319218,Precision Pout Lip Liner,maple,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,46923336351986,Precision Pout Lip Liner,mauve muse,changed,19.0,15.2,,19.0,False,False
+2026-12-11,Kylie Cosmetics,47196127658226,Cosmic Kylie Jenner 30ml & Mini Kylash Gift Set,Default Title,changed,50.0,50.0,,,True,False
+2026-12-11,Kylie Cosmetics,47264276054258,Lip Butter,toasted marshmallow,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47402663706866,Tinted Butter Balm,Honey,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47402663739634,Tinted Butter Balm,Mocha Kiss,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47402663772402,Tinted Butter Balm,Angel Cake,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47402663805170,Tinted Butter Balm,Spiced,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47551460147442,Glossy Lip Kit,dolce k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,47551460180210,Glossy Lip Kit,coconut 2.0,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,47551460212978,Glossy Lip Kit,comes naturally,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,47551460245746,Glossy Lip Kit,espresso,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,47551460278514,Glossy Lip Kit,candy pink,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,47551460311282,Glossy Lip Kit,kylie,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,47627690639602,Supple Kiss Lip Glaze,sunburst,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47627690672370,Supple Kiss Lip Glaze,pink ice,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47627690705138,Supple Kiss Lip Glaze,moonstruck,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,47627690737906,Supple Kiss Lip Glaze,rosy ray,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47729141547250,Lip Butter,peach mango,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,47733706031346,Kylie's Peach Mango Look Bundle,Default Title,removed,81.9,,91.0,,True,
+2026-12-11,Kylie Cosmetics,47823905063154,Lip Oil,watermelon,changed,25.0,20.0,,25.0,True,True
+2026-12-11,Kylie Cosmetics,47856869507314,Eyeshadow Crease Blending Brush 08,Default Title,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,47856870686962,Eyeshadow Shader Brush 06,Default Title,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,47856871801074,Eyeshadow Packing Brush 09,Default Title,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,47856874815730,Eyeshadow All-Over Blending Brush 07,Default Title,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,47886120648946,Matte Lip Kit,koko k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,48003594092786,King Kylie Matte Lip Kit,kylie jenner lips,changed,25.2,36.0,36.0,,True,True
+2026-12-11,Kylie Cosmetics,48003594125554,King Kylie Matte Lip Kit,true brown k,changed,25.2,36.0,36.0,,True,True
+2026-12-11,Kylie Cosmetics,48003594158322,King Kylie Matte Lip Kit,dead of knight,changed,25.2,36.0,36.0,,True,True
+2026-12-11,Kylie Cosmetics,48003594191090,King Kylie Matte Lip Kit,a decade,changed,25.2,36.0,36.0,,False,False
+2026-12-11,Kylie Cosmetics,48134194364658,Kylie's Skin Tint Campaign Look Bundle,Default Title,removed,103.5,,115.0,,True,
+2026-12-11,Kylie Cosmetics,48134217105650,Kylie's Natural & Glowy Look Bundle,Default Title,removed,190.8,,212.0,,True,
+2026-12-11,Kylie Cosmetics,48134225527026,Kylie's Paris Glam Look Bundle,Default Title,removed,138.6,,154.0,,True,
+2026-12-11,Kylie Cosmetics,48134227198194,Kylie's Paris Fashion Week Look Bundle,Default Title,removed,106.2,,118.0,,True,
+2026-12-11,Kylie Cosmetics,48134257737970,Kylie's Paris Look Bundle,Default Title,removed,80.1,,89.0,,True,
+2026-12-11,Kylie Cosmetics,48161753268466,"Kylie's Natural, On-The-Go Look Bundle",Default Title,removed,99.9,,111.0,,True,
+2026-12-11,Kylie Cosmetics,48161789640946,Kylie's Finishing Touches Look Bundle,Default Title,removed,60.3,,67.0,,True,
+2026-12-11,Kylie Cosmetics,48161792721138,Kylie's Full Face Look Bundle,Default Title,removed,221.4,,246.0,,True,
+2026-12-11,Kylie Cosmetics,48161832141042,Kylie's Signature Glam Look Bundle,Default Title,removed,140.4,,156.0,,True,
+2026-12-11,Kylie Cosmetics,48161956659442,Kylie's Cosmic 2.0 Look Bundle,Default Title,removed,168.3,,187.0,,True,
+2026-12-11,Kylie Cosmetics,48165473157362,Cosmic-Inspired Glam Look Bundle,Default Title,removed,188.1,,209.0,,True,
+2026-12-11,Kylie Cosmetics,48165474402546,Kylie's British Vogue Look 2024 Bundle,Default Title,removed,131.4,,146.0,,True,
+2026-12-11,Kylie Cosmetics,48171282333938,Kylie's Peachy Glow Look Bundle,Default Title,removed,79.2,,88.0,,True,
+2026-12-11,Kylie Cosmetics,48399747481842,Matte Lip Kit,bare,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,48402678644978,Gel Eyeliner Pencil,matte black,changed,18.0,14.4,,18.0,True,True
+2026-12-11,Kylie Cosmetics,48469433319666,Kylie's Soft Glam Look Bundle,Default Title,removed,158.4,,176.0,,True,
+2026-12-11,Kylie Cosmetics,48679513751794,Matte Lip Kit,better not pout,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,48685504168178,Lip Oil,coconut,changed,25.0,20.0,,25.0,True,True
+2026-12-11,Kylie Cosmetics,48694627729650,Lip Butter,pomegranate,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,48741122834674,Precision Pout Lip Liner,moody nude,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,48741122867442,Precision Pout Lip Liner,cool nude,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,48741122900210,Precision Pout Lip Liner,chill brown,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,48741122932978,Precision Pout Lip Liner,something greige,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,48741204066546,Lip Butter,butter cake,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,48844296650994,Matte Liquid Lipstick,mary jo k,changed,22.0,17.6,,22.0,True,True
+2026-12-11,Kylie Cosmetics,49022050795762,Kylie's Spring Faves Look Bundle,Default Title,removed,151.2,,168.0,,True,
+2026-12-11,Kylie Cosmetics,49459113984242,Plumping Matte Lip Kit,dolce k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,49459114017010,Plumping Matte Lip Kit,candy k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,49459114049778,Plumping Matte Lip Kit,true brown k,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,49459114082546,Plumping Matte Lip Kit,kylie,changed,24.5,35.0,35.0,,True,True
+2026-12-11,Kylie Cosmetics,49617363534066,Lip Butter,watermelon,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,49629018226930,Kylie's Effortless Beach Look Bundle,Default Title,removed,89.1,,99.0,,True,
+2026-12-11,Kylie Cosmetics,50051776348402,Mood Stones Fold-Over Pouch,Default Title,new,,25.0,,,,True
+2026-12-11,Kylie Cosmetics,67601035690226,Setting Powder,translucent,changed,28.0,19.6,,28.0,True,True
+2026-12-11,Kylie Cosmetics,69760299237618,Lip Butter,cold brew,changed,21.0,16.8,,21.0,True,True
+2026-12-11,Kylie Cosmetics,69760299270386,Lip Butter,pancake,changed,21.0,16.8,,21.0,False,False
+2026-12-11,Kylie Cosmetics,69763506077938,Precision Pout Lip Liner,kylie,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Kylie Cosmetics,69763506110706,Precision Pout Lip Liner,siren,changed,19.0,15.2,,19.0,True,True
+2026-12-11,Rhode,45362753405166,pocket blush sleepy girl,Default Title,changed,25.0,25.0,,,False,True
+2026-12-11,Rhode,46054388072686,peptide lip shape twist,Default Title,changed,24.0,24.0,,,True,False
+2026-12-11,Rhode,47678614765806,peptide lip tint scented sweet pea,Default Title,changed,20.0,20.0,,,True,False
+2026-12-11,Fenty Beauty,35110455377965,Stunna Lip Paint Longwear Fluid Lip Color — Underdawg,Underdawg,changed,29.0,29.0,,,True,False
+2026-12-11,Fenty Beauty,42078267310125,Soft'lit Naturally Luminous Longwear Foundation — 125,125,changed,44.0,44.0,,,False,True
+2026-12-11,Fenty Beauty,42128109273133,Gloss Bomb Stix High-Shine Gloss Stick — High'Biscus,High'Biscus,changed,27.0,27.0,,,True,False
+2026-12-11,Fenty Beauty,67344624287789,Lil Butta Dropz Mini Rich Hydration Body Cream Duo,Default Title,removed,35.0,,,,True,
+2026-12-11,Glossier,48273454137589,Boy Brow Duo,Default Title,changed,37.0,35.0,44.0,44.0,True,True
