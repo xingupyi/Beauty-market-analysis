@@ -11836,3 +11836,156 @@ date,brand,variant_id,product_title,variant_title,change,price_old,price_new,com
 2026-12-16,Fenty Beauty,67719396655149,New Fenty Beauty Large Duffel Bag (3.9 in. x 2.4 in. x 2.4 in.) — Cocoa Nude,Default Title,new,,36.0,,,,True
 2026-12-16,Glossier,43781987598581,Deodorant Refill Stick,Orange Blossom Neroli,changed,18.0,18.0,,,False,True
 2026-12-16,Glossier,48273454137589,Boy Brow Duo,Default Title,changed,35.0,37.0,44.0,44.0,True,True
+2026-12-17,ColourPop,1304316346393,Frog,Default Title,changed,7.0,7.0,0.0,0.0,False,True
+2026-12-17,ColourPop,40797687545938,Group Chat,Default Title,removed,8.0,,0.0,,True,
+2026-12-17,ColourPop,41233133633618,Glazed Pout,Default Title,removed,16.0,,0.0,,True,
+2026-12-17,ColourPop,41233134551122,Lips Don’t Lie,Default Title,removed,18.0,,0.0,,True,
+2026-12-17,ColourPop,42213079875666,Game Over,Default Title,changed,12.0,12.0,0.0,0.0,False,True
+2026-12-17,ColourPop,42665061253202,Ballet Slipper,Default Title,changed,6.0,6.0,0.0,0.0,True,False
+2026-12-17,ColourPop,42808444944466,Lippie Gloss Collection,Default Title,changed,83.0,83.0,,,True,False
+2026-12-17,ColourPop,42808445370450,Tickled Pink,Default Title,changed,15.0,15.0,,,True,False
+2026-12-17,ColourPop,42831196029010,Playful Pink,Default Title,changed,10.0,10.0,,,True,False
+2026-12-17,ColourPop,42913489682514,Rainbow All the Way,Default Title,changed,77.0,77.0,,,False,True
+2026-12-17,Morphe,40486710116424,M401 Dual-Ended Angled Brow Brush & Spoolie,Default Title,changed,7.0,7.0,,,False,True
+2026-12-17,Morphe,40486710149192,M362 Pointed Eyeliner Brush,Default Title,changed,7.0,7.0,,,False,True
+2026-12-17,Morphe,40486710214728,M383 Pointed Detail Eye Brush,Default Title,changed,7.0,7.0,,,False,True
+2026-12-17,Morphe,40486710542408,M103 Angled Cream & Liquid Foundation Brush,Default Title,changed,15.0,15.0,,,False,True
+2026-12-17,Morphe,40486710706248,M161 Large Rounded Powder Brush,Default Title,changed,17.0,17.0,,,False,True
+2026-12-17,Morphe,40486710870088,M241 Angled Powder Bronzer Brush,Default Title,changed,15.0,15.0,,,False,True
+2026-12-17,Morphe,40486711099464,Portrait Mode 5-Piece Face Brush Set,Default Title,changed,33.0,33.0,,,False,True
+2026-12-17,Morphe,40486711263304,Best of Blends 8-Piece Face & Eye Brush Set,Default Title,changed,42.0,42.0,,,False,True
+2026-12-17,Morphe,40486711296072,Along for the Glide 6-Piece Travel Brush Set,Default Title,changed,30.0,30.0,,,False,True
+2026-12-17,Morphe,40486711427144,Conceal & Set Tool Trio,Default Title,changed,22.0,22.0,,,False,True
+2026-12-17,Morphe,40554224255048,Wakeup Artist Under Eye Correcting Concealer,Cashew 9w,changed,12.0,12.0,,,False,True
+2026-12-17,Morphe,40554224287816,Wakeup Artist Under Eye Correcting Concealer,Toffee 10c,changed,12.0,12.0,,,False,True
+2026-12-17,Morphe,40554224582728,Wakeup Artist Under Eye Correcting Concealer,Sandstone 7.5n,changed,12.0,12.0,,,False,True
+2026-12-17,Morphe,40554731569224,Bake & Set Setting Powder,Translucent Regular,changed,16.0,16.0,,,False,True
+2026-12-17,Morphe,40636061450312,Signature Lip Pencil,Wifey,changed,7.0,7.0,,,False,True
+2026-12-17,Morphe,40636061843528,Signature Lip Pencil,Trendsetter,changed,7.0,7.0,,,False,True
+2026-12-17,Morphe,40786513297480,Portrait Mode + Eye Want It All Bundle,Default Title,changed,48.8,48.8,,,False,True
+2026-12-17,Morphe,40790360064072,Ultimate Brush Set,Default Title,changed,83.0,83.0,,,False,True
+2026-12-17,Morphe,41019769978952,Lip Filter & Signature Lip Pencil Ultimate Bundle,Default Title,changed,212.0,212.0,,,False,True
+2026-12-17,Morphe,41019944665160,Best Selling Signature Lip Bundle - Deep,Default Title,changed,16.8,16.8,,,False,True
+2026-12-17,Morphe,41046060859464,M240 Dual-Ended Cream & Powder Sculpt Brush,Default,changed,22.0,22.0,,,False,True
+2026-12-17,Morphe,41051644788808,Lip Filter & Signature Lip  Bundle,Ballet / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051645182024,Lip Filter & Signature Lip  Bundle,Ballet / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051645313096,Lip Filter & Signature Lip  Bundle,Teddy / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051645706312,Lip Filter & Signature Lip  Bundle,Teddy / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051645837384,Lip Filter & Signature Lip  Bundle,Petal / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051646230600,Lip Filter & Signature Lip  Bundle,Petal / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051646361672,Lip Filter & Signature Lip  Bundle,Honey / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051646754888,Lip Filter & Signature Lip  Bundle,Honey / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051646885960,Lip Filter & Signature Lip  Bundle,Dearest / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051647279176,Lip Filter & Signature Lip  Bundle,Dearest / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051647410248,Lip Filter & Signature Lip  Bundle,Whipped / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051647803464,Lip Filter & Signature Lip  Bundle,Whipped / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051647934536,Lip Filter & Signature Lip  Bundle,Souffle / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051648327752,Lip Filter & Signature Lip  Bundle,Souffle / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051648458824,Lip Filter & Signature Lip  Bundle,Suede / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051648852040,Lip Filter & Signature Lip  Bundle,Suede / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051648983112,Lip Filter & Signature Lip  Bundle,Plush / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051649376328,Lip Filter & Signature Lip  Bundle,Plush / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051649507400,Lip Filter & Signature Lip  Bundle,Beret / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051649900616,Lip Filter & Signature Lip  Bundle,Beret / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051650031688,Lip Filter & Signature Lip  Bundle,Haze / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051650424904,Lip Filter & Signature Lip  Bundle,Haze / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051650555976,Lip Filter & Signature Lip  Bundle,Velvet / Wifey,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051650949192,Lip Filter & Signature Lip  Bundle,Velvet / Trendsetter,changed,17.6,17.6,,,False,True
+2026-12-17,Morphe,41051702263880,Fully Covered Lip Bundle,Queen Bee / Ballet / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051702657096,Fully Covered Lip Bundle,Queen Bee / Ballet / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051702788168,Fully Covered Lip Bundle,Queen Bee / Teddy / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051703181384,Fully Covered Lip Bundle,Queen Bee / Teddy / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051703312456,Fully Covered Lip Bundle,Queen Bee / Petal / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051703705672,Fully Covered Lip Bundle,Queen Bee / Petal / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051703836744,Fully Covered Lip Bundle,Queen Bee / Honey / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051704229960,Fully Covered Lip Bundle,Queen Bee / Honey / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051704361032,Fully Covered Lip Bundle,Queen Bee / Dearest / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051704754248,Fully Covered Lip Bundle,Queen Bee / Dearest / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051704885320,Fully Covered Lip Bundle,Queen Bee / Whipped / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051705278536,Fully Covered Lip Bundle,Queen Bee / Whipped / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051705409608,Fully Covered Lip Bundle,Queen Bee / Souffle / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051705802824,Fully Covered Lip Bundle,Queen Bee / Souffle / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051705933896,Fully Covered Lip Bundle,Queen Bee / Suede / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051706327112,Fully Covered Lip Bundle,Queen Bee / Suede / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051706458184,Fully Covered Lip Bundle,Queen Bee / Plush / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051706851400,Fully Covered Lip Bundle,Queen Bee / Plush / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051706982472,Fully Covered Lip Bundle,Queen Bee / Beret / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051707375688,Fully Covered Lip Bundle,Queen Bee / Beret / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051707506760,Fully Covered Lip Bundle,Queen Bee / Haze / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051707899976,Fully Covered Lip Bundle,Queen Bee / Haze / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051708031048,Fully Covered Lip Bundle,Queen Bee / Velvet / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051708424264,Fully Covered Lip Bundle,Queen Bee / Velvet / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051708555336,Fully Covered Lip Bundle,Heat Swarm / Ballet / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051708948552,Fully Covered Lip Bundle,Heat Swarm / Ballet / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051709079624,Fully Covered Lip Bundle,Heat Swarm / Teddy / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051709472840,Fully Covered Lip Bundle,Heat Swarm / Teddy / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051709603912,Fully Covered Lip Bundle,Heat Swarm / Petal / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051709997128,Fully Covered Lip Bundle,Heat Swarm / Petal / Trendsetter,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051710128200,Fully Covered Lip Bundle,Heat Swarm / Honey / Wifey,changed,28.8,28.8,,,False,True
+2026-12-17,Morphe,41051843231816,Ultimate Glow Trio,Blind Date / Dawn / Cashew 9w,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051843264584,Ultimate Glow Trio,Blind Date / Dawn / Toffee 10c,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051843559496,Ultimate Glow Trio,Blind Date / Dawn / Sandstone 7.5n,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051844018248,Ultimate Glow Trio,Blind Date / Sunrise / Cashew 9w,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051844051016,Ultimate Glow Trio,Blind Date / Sunrise / Toffee 10c,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051844345928,Ultimate Glow Trio,Blind Date / Sunrise / Sandstone 7.5n,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051844804680,Ultimate Glow Trio,Blind Date / Golden Hour / Cashew 9w,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051844837448,Ultimate Glow Trio,Blind Date / Golden Hour / Toffee 10c,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051845132360,Ultimate Glow Trio,Blind Date / Golden Hour / Sandstone 7.5n,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051845591112,Ultimate Glow Trio,Blind Date / Sunset / Cashew 9w,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051845623880,Ultimate Glow Trio,Blind Date / Sunset / Toffee 10c,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051845918792,Ultimate Glow Trio,Blind Date / Sunset / Sandstone 7.5n,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051846377544,Ultimate Glow Trio,Beach Bonfire / Dawn / Cashew 9w,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051846410312,Ultimate Glow Trio,Beach Bonfire / Dawn / Toffee 10c,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051846705224,Ultimate Glow Trio,Beach Bonfire / Dawn / Sandstone 7.5n,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051847163976,Ultimate Glow Trio,Beach Bonfire / Sunrise / Cashew 9w,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051847196744,Ultimate Glow Trio,Beach Bonfire / Sunrise / Toffee 10c,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051847491656,Ultimate Glow Trio,Beach Bonfire / Sunrise / Sandstone 7.5n,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051847950408,Ultimate Glow Trio,Beach Bonfire / Golden Hour / Cashew 9w,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051847983176,Ultimate Glow Trio,Beach Bonfire / Golden Hour / Toffee 10c,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051848278088,Ultimate Glow Trio,Beach Bonfire / Golden Hour / Sandstone 7.5n,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051848736840,Ultimate Glow Trio,Beach Bonfire / Sunset / Cashew 9w,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051848769608,Ultimate Glow Trio,Beach Bonfire / Sunset / Toffee 10c,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41051849064520,Ultimate Glow Trio,Beach Bonfire / Sunset / Sandstone 7.5n,changed,38.4,38.4,,,False,True
+2026-12-17,Morphe,41056507691080,M100 Dual-Ended Foundation & Concealer Brush,Default,changed,21.0,21.0,,,False,True
+2026-12-17,Morphe,41065426354248,Cheek Thrills Duos + Dual-Ended Sculpt Brush,Capri Cabana,changed,41.0,41.0,,,False,True
+2026-12-17,Morphe,41065426387016,Cheek Thrills Duos + Dual-Ended Sculpt Brush,Maui Surf,changed,41.0,41.0,,,False,True
+2026-12-17,Morphe,41065426452552,Cheek Thrills Duos + Dual-Ended Sculpt Brush,Tulum Trip,changed,41.0,41.0,,,False,True
+2026-12-17,Morphe,41065426485320,Cheek Thrills Duos + Dual-Ended Sculpt Brush,Malibu Villa,changed,41.0,41.0,,,False,True
+2026-12-17,Morphe,41065426518088,Cheek Thrills Duos + Dual-Ended Sculpt Brush,Fiji Beach,changed,41.0,41.0,,,False,True
+2026-12-17,Morphe,41065426550856,Cheek Thrills Duos + Dual-Ended Sculpt Brush,Rio Carnival,changed,41.0,41.0,,,False,True
+2026-12-17,Morphe,41074717556808,Dual-Ended Brush Bundle,Default Title,changed,100.0,100.0,,,False,True
+2026-12-17,Morphe,41085849141320,Cheek Thrills Duos + Dual-Ended Sculpt Brush,Amalfi Coast,changed,41.0,41.0,,,False,True
+2026-12-17,Morphe,41097030008904,Brown 7-Piece Lip Bundle,Default Title,changed,73.0,73.0,,,False,True
+2026-12-17,Morphe,41240375296072,Signature Lip Pencil Cult Classics Bundle,Default Title,changed,42.0,42.0,,,False,True
+2026-12-17,Morphe,41243369996360,Signature Lip Pencil & Dripglass Crystal Super Shine Lip Gloss Bundle,Wifey,changed,20.0,20.0,,,False,True
+2026-12-17,Morphe,41243370389576,Signature Lip Pencil & Dripglass Crystal Super Shine Lip Gloss Bundle,Trendsetter,changed,20.0,20.0,,,False,True
+2026-12-17,Morphe,41317390221384,Complexion Boost Bronze & Glow Bundle,Wave / Glaze,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390254152,Complexion Boost Bronze & Glow Bundle,Wave / Pulse,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390286920,Complexion Boost Bronze & Glow Bundle,Wave / Ray,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390319688,Complexion Boost Bronze & Glow Bundle,Coast / Glaze,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390352456,Complexion Boost Bronze & Glow Bundle,Coast / Pulse,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390385224,Complexion Boost Bronze & Glow Bundle,Coast / Ray,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390417992,Complexion Boost Bronze & Glow Bundle,Surge / Glaze,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390450760,Complexion Boost Bronze & Glow Bundle,Surge / Pulse,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390483528,Complexion Boost Bronze & Glow Bundle,Surge / Ray,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390516296,Complexion Boost Bronze & Glow Bundle,Burst / Glaze,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390549064,Complexion Boost Bronze & Glow Bundle,Burst / Pulse,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390581832,Complexion Boost Bronze & Glow Bundle,Burst / Ray,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390614600,Complexion Boost Bronze & Glow Bundle,Tide / Glaze,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390647368,Complexion Boost Bronze & Glow Bundle,Tide / Pulse,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390680136,Complexion Boost Bronze & Glow Bundle,Tide / Ray,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390712904,Complexion Boost Bronze & Glow Bundle,Flux / Glaze,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390745672,Complexion Boost Bronze & Glow Bundle,Flux / Pulse,changed,38.0,38.0,,,False,True
+2026-12-17,Morphe,41317390778440,Complexion Boost Bronze & Glow Bundle,Flux / Ray,changed,38.0,38.0,,,False,True
+2026-12-17,Kylie Cosmetics,47270369165554,Chrome Makeup Bag,Default Title,changed,25.0,25.0,,,True,False
+2026-12-17,Kylie Cosmetics,50020935106802,Cosmic Kylie Jenner Trio Gift Set,Default Title,changed,88.0,88.0,,,True,False
+2026-12-17,Rhode,46054388072686,peptide lip shape twist,Default Title,changed,24.0,24.0,,,True,False
+2026-12-17,Rhode,50124090507502,rhode wrap,little bag / grey,changed,5.0,5.0,,,True,False
+2026-12-17,Fenty Beauty,40840133214253,Pro Filt'r Soft Matte Longwear Foundation — #295,#295 / Standard,changed,40.0,40.0,,,False,True
+2026-12-17,Fenty Beauty,42128109207597,Gloss Bomb Stix High-Shine Gloss Stick — Fenty Glow,Fenty Glow,changed,27.0,27.0,,,True,False
+2026-12-17,Fenty Beauty,42128109502509,Trace'd Out Longwear Waterproof Pencil Lip Liner — The MVP,The MVP,changed,24.0,24.0,,,True,False
+2026-12-17,Fenty Beauty,42825795239981,Patch Ya Bags Reusable Under Eye Masks,Default Title,new,,15.0,,,,True
+2026-12-17,Fenty Beauty,43010327216173,Instant Reset Brightening Overnight Recovery Gel-Cream with Niacinamide + Kalahari Melon Oil,Refill,changed,41.0,41.0,,,False,True
+2026-12-17,Fenty Beauty,43269264670765,Stunna Lip Paint Longwear Fluid Lip Color — Unveil,Unveil / Standard,changed,29.0,29.0,,,False,True
+2026-12-17,Fenty Beauty,67575217750061,Fenty Beauty x CASETiFY Logo Snappy Cardholder Stand,Default Title,changed,38.0,38.0,,,True,False
+2026-12-17,Glossier,43781987598581,Deodorant Refill Stick,Orange Blossom Neroli,changed,18.0,18.0,,,True,False
