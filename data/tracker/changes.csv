@@ -14293,3 +14293,417 @@ date,brand,variant_id,product_title,variant_title,change,price_old,price_new,com
 2026-12-26,Kylie Cosmetics,45124251156722,Cosmic Kylie Jenner Eau de Parfum,100ml,changed,85.0,85.0,,,True,False
 2026-12-26,Fenty Beauty,44607297781805,Stunna Lip Paint Longwear Fluid Lip Color — Unbutton,Unbutton,changed,29.0,29.0,,,True,False
 2026-12-26,Glossier,43002862010613,Terrazzo Hoodie,S,changed,65.0,65.0,,,True,False
+2026-12-27,ColourPop,40357089607762,Just Cruisin',Default Title,removed,12.0,,0.0,,True,
+2026-12-27,ColourPop,40375206248530,Juicy Gossip,Default Title,changed,9.0,9.0,0.0,0.0,True,False
+2026-12-27,ColourPop,41239399759954,Cool Metallics,Default Title,changed,23.0,23.0,0.0,0.0,True,False
+2026-12-27,ColourPop,42808461721682,Rose Latte,Default Title,new,,35.0,,,,True
+2026-12-27,Kylie Cosmetics,43927613112562,The Bronze Palette,Default Title,changed,25.6,25.6,32.0,32.0,False,True
+2026-12-27,Kylie Cosmetics,43927617405170,Kybrow Gel,Default Title,changed,15.2,15.2,19.0,19.0,False,True
+2026-12-27,Kylie Cosmetics,44652995772658,Concealer Brush 02,Default Title,changed,18.4,18.4,23.0,23.0,False,True
+2026-12-27,Kylie Cosmetics,44817832902898,Rose Quartz Roller,Default Title,changed,25.0,25.0,,,True,False
+2026-12-27,Kylie Cosmetics,44854735700210,Foundation Brush 01,Default Title,changed,25.6,25.6,32.0,32.0,False,True
+2026-12-27,Kylie Cosmetics,45124251156722,Cosmic Kylie Jenner Eau de Parfum,100ml,changed,85.0,85.0,,,False,True
+2026-12-27,Kylie Cosmetics,45124251222258,Cosmic Kylie Jenner Eau de Parfum,refill,changed,84.0,84.0,,,False,True
+2026-12-27,Kylie Cosmetics,47857856512242,Lip Butter Duo Gift Set,Default Title,changed,25.6,25.6,32.0,32.0,False,True
+2026-12-27,Kylie Cosmetics,47980086395122,Blush Brush 04,Default Title,changed,20.0,20.0,25.0,25.0,False,True
+2026-12-27,Fenty Beauty,35110454493229,Hydra Vizor Refill Invisible Moisturizer SPF 30 with Niacinamide + Kalahari Melon — EU,EU,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,35110454755373,Hydra Vizor Invisible Moisturizer SPF 30 with Niacinamide + Kalahari Melon — EU,EU,removed,45.0,,,,True,
+2026-12-27,Fenty Beauty,40848524673069,Match Stix Contour Skinstick — Soft Amber,Soft Amber,removed,33.0,,,,True,
+2026-12-27,Fenty Beauty,41471054544941,Match Stix Shimmer Skinstick — I Scream,I Scream,removed,32.0,,,,True,
+2026-12-27,Fenty Beauty,41471065260077,Match Stix Shimmer Skinstick — Crown'd,Crown'd,removed,32.0,,,,True,
+2026-12-27,Fenty Beauty,41471067127853,Match Stix Shimmer Skinstick — Truffle Spark,Truffle Spark,removed,32.0,,,,True,
+2026-12-27,Fenty Beauty,41471068799021,Match Stix Contour Skinstick — Amber,Amber,removed,33.0,,,,True,
+2026-12-27,Fenty Beauty,41471081545773,Match Stix Contour Skinstick — Espresso,Espresso,removed,33.0,,,,True,
+2026-12-27,Fenty Beauty,41471088295981,Match Stix Contour Skinstick — Caviar,CAVIAR,removed,33.0,,,,True,
+2026-12-27,Fenty Beauty,41471194267693,Match Stix Correcting Skinstick — Rose Quartz,Rose Quartz,removed,32.0,,,,False,
+2026-12-27,Fenty Beauty,41475996942381,Match Stix Correcting Skinstick — Peach,Peach,removed,32.0,,,,False,
+2026-12-27,Fenty Beauty,41508071047213,Showstopp'r Football Sponge,Default Title,removed,16.0,,,,False,
+2026-12-27,Fenty Beauty,41508209557549,Showstopp'r Undereye Sticker,Default Title,removed,12.0,,,,True,
+2026-12-27,Fenty Beauty,41547351785517,Hydra Vizor Broad Spectrum Mineral SPF 30 Sunscreen Moisturizer Refill,US,changed,28.0,40.0,40.0,,True,True
+2026-12-27,Fenty Beauty,41547459559469,Hydra Vizor Mini Broad Spectrum Mineral SPF 30 Sunscreen Moisturizer,US,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,41547524735021,Hydra Vizor Mini Mineral SPF 30 Sunscreen Moisturizer - EU,EU,removed,18.2,,26.0,,True,
+2026-12-27,Fenty Beauty,41572595531821,Blemish Defeat'r BHA Spot-Targeting Gel,Default Title,removed,25.0,,,,True,
+2026-12-27,Fenty Beauty,41593197297709,Match Stix Color Adaptive Cheek + Lip Stick — Strawberry Pop,Regular,removed,32.0,,,,True,
+2026-12-27,Fenty Beauty,41602109374509,Gloss Bomb Universal Lip Luminizer — Hot Chocolit Fantasy,HOT CHOCOLIT FANTASY,removed,23.0,,,,True,
+2026-12-27,Fenty Beauty,41611735760941,Gloss Bomb Cream Silky-Color Peptide Gloss — Fruit Snackz,Fruit Snackz,removed,16.1,,23.0,,True,
+2026-12-27,Fenty Beauty,41611742347309,Gloss Bomb Cream Silky-Color Peptide Gloss — Cookie Jar,Cookie Jar,removed,16.1,,23.0,,True,
+2026-12-27,Fenty Beauty,41611744509997,Gloss Bomb Cream Silky-Color Peptide Gloss — Mauve Wive$,Mauve Wive$,removed,23.0,,,,True,
+2026-12-27,Fenty Beauty,41611745067053,Gloss Bomb Cream Silky-Color Peptide Gloss — Honey Waffles,Honey Waffles,removed,16.1,,23.0,,True,
+2026-12-27,Fenty Beauty,41630202855469,Eaze Drop Blur + Smooth Tint Stick — 10,10,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630299553837,Eaze Drop Blur + Smooth Tint Stick — 11,11,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630300373037,Eaze Drop Blur + Smooth Tint Stick — 12,12,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630306664493,Eaze Drop Blur + Smooth Tint Stick — 13,13,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630309580845,Eaze Drop Blur + Smooth Tint Stick — 14,14,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630310826029,Eaze Drop Blur + Smooth Tint Stick — 15,15,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630311874605,Eaze Drop Blur + Smooth Tint Stick — 16,16,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630312661037,Eaze Drop Blur + Smooth Tint Stick — 17,17,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630313742381,Eaze Drop Blur + Smooth Tint Stick — 18,18,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630321934381,Eaze Drop Blur + Smooth Tint Stick — 19,19,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630322393133,Eaze Drop Blur + Smooth Tint Stick — 20,20,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630326554669,Eaze Drop Blur + Smooth Tint Stick — 21,21,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630328324141,Eaze Drop Blur + Smooth Tint Stick — 22,22,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630329503789,Eaze Drop Blur + Smooth Tint Stick — 23,23,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630330159149,Eaze Drop Blur + Smooth Tint Stick — 24,24,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41630330683437,Eaze Drop Blur + Smooth Tint Stick — 25,25,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41650131107885,Shadowstix Longwear Eyeshadow Stick — Sip & Sparkle,Sip & Sparkle,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41650169249837,Shadowstix Longwear Eyeshadow Stick — Bellini Ba$h,Bellini Ba$h,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41650177146925,Shadowstix Longwear Eyeshadow Stick — Fizzy Frosé,Fizzy Frosé,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41650198511661,Shadowstix Longwear Eyeshadow Stick — Candy Rapper,Candy Rapper,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41650216665133,Shadowstix Longwear Eyeshadow Stick — Get On Taupe,Get On Taupe,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658894778413,Shadowstix Longwear Eyeshadow Stick — Gold Hoopz,Gold Hoopz,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658896187437,Shadowstix Longwear Eyeshadow Stick — Copp'd That,Copp'd That,removed,26.0,,,,False,
+2026-12-27,Fenty Beauty,41658906083373,Shadowstix Longwear Eyeshadow Stick — U Ain't Reddy,U Ain't Reddy,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658907164717,Shadowstix Longwear Eyeshadow Stick — Amber,Amber,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658907230253,Shadowstix Longwear Eyeshadow Stick — Tira'Miss You,Tira'Miss You,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658907721773,Shadowstix Longwear Eyeshadow Stick — Cumin Get It,Cumin Get It,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658909032493,Shadowstix Longwear Eyeshadow Stick — Shroom Mate,Shroom Mate,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658910015533,Shadowstix Longwear Eyeshadow Stick — Nut All Men,Nut All Men,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658910277677,Shadowstix Longwear Eyeshadow Stick — In Big Truffle,In Big Truffle,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658910375981,Shadowstix Longwear Eyeshadow Stick — Brownie Badd'r,Brownie Badd'r,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41658911195181,Shadowstix Longwear Eyeshadow Stick — Cuz I'm Black,Cuz I'm Black,removed,26.0,,,,True,
+2026-12-27,Fenty Beauty,41680730652717,Fenty Icon Velvet Liquid Lipstick — Noodz & Dudez,Noodz & Dudez,removed,29.0,,,,True,
+2026-12-27,Fenty Beauty,41680844718125,Fenty Icon Velvet Liquid Lipstick — Pow'r Thirsty,Pow'r Thirsty,removed,29.0,,,,True,
+2026-12-27,Fenty Beauty,41680845602861,Fenty Icon Velvet Liquid Lipstick — Truth Fairy,Truth Fairy,removed,29.0,,,,True,
+2026-12-27,Fenty Beauty,41680854417453,Fenty Icon Velvet Liquid Lipstick — Fiyaproof,Fiyaproof,removed,29.0,,,,True,
+2026-12-27,Fenty Beauty,41680856449069,Fenty Icon Velvet Liquid Lipstick — Wicked Whine,Wicked Whine,removed,29.0,,,,True,
+2026-12-27,Fenty Beauty,41697042137133,CLF Makeup Bag,Default Title,removed,40.0,,,,True,
+2026-12-27,Fenty Beauty,41711132409901,Gloss Bomb Universal Lip Luminizer — Champ Stamp Fantasy,Champ Stamp Fantasy,removed,23.0,,,,True,
+2026-12-27,Fenty Beauty,41739387240493,LED Compact Mirror,Default Title,removed,35.0,,,,False,
+2026-12-27,Fenty Beauty,41747890733101,LED Vanity Mirror,Default Title,removed,65.0,,,,True,
+2026-12-27,Fenty Beauty,41747898040365,Gloss Bomb Universal Lip Luminizer — CLF Candy Soda,Candy Soda,removed,23.0,,,,False,
+2026-12-27,Fenty Beauty,41959388348461,Gloss Bomb Universal Lip Luminizer — Fuchsia Flex,Fuschia Flex,removed,23.0,,,,True,
+2026-12-27,Fenty Beauty,41959388545069,We're Even Hydrating Longwear Concealer — 100C,100C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959391166509,We're Even Hydrating Longwear Concealer — 110W,110W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959392804909,We're Even Hydrating Longwear Concealer — 120N,120N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959393656877,We're Even Hydrating Longwear Concealer — 125C,125C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959393820717,We're Even Hydrating Longwear Concealer — 130W,130W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959393853485,We're Even Hydrating Longwear Concealer — 140N,140N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959393886253,We're Even Hydrating Longwear Concealer — 150N,150N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959393919021,We're Even Hydrating Longwear Concealer — 160W,160W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959393951789,We're Even Hydrating Longwear Concealer — 170C,170C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959393984557,We're Even Hydrating Longwear Concealer — 175W,175W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394017325,We're Even Hydrating Longwear Concealer — 185C,185C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394050093,We're Even Hydrating Longwear Concealer — 190W,190W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394082861,We're Even Hydrating Longwear Concealer — 200C,200C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394115629,We're Even Hydrating Longwear Concealer — 210W,210W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394148397,We're Even Hydrating Longwear Concealer — 220W,220W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394181165,We're Even Hydrating Longwear Concealer — 225N,225N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394213933,We're Even Hydrating Longwear Concealer — 230W,230W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394246701,We're Even Hydrating Longwear Concealer — 235W,235W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394279469,We're Even Hydrating Longwear Concealer — 240N,240N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394312237,We're Even Hydrating Longwear Concealer — 250W,250W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394377773,We're Even Hydrating Longwear Concealer — 260N,260N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394410541,We're Even Hydrating Longwear Concealer — 265W,265W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394541613,We're Even Hydrating Longwear Concealer — 280C,280C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394574381,We're Even Hydrating Longwear Concealer — 290W,290W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394607149,We're Even Hydrating Longwear Concealer — 295W,295W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394639917,We're Even Hydrating Longwear Concealer — 300N,300N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394672685,We're Even Hydrating Longwear Concealer — 310W,310W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394705453,We're Even Hydrating Longwear Concealer — 315W,315W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394738221,We're Even Hydrating Longwear Concealer — 330W,330W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394770989,We're Even Hydrating Longwear Concealer — 335W,335W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394803757,We're Even Hydrating Longwear Concealer — 345C,345C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394836525,We're Even Hydrating Longwear Concealer — 350C,350C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394869293,We're Even Hydrating Longwear Concealer — 360W,360W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394902061,We're Even Hydrating Longwear Concealer — 370N,370N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394934829,We're Even Hydrating Longwear Concealer — 385W,385W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959394967597,We're Even Hydrating Longwear Concealer — 390C,390C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395000365,We're Even Hydrating Longwear Concealer — 400N,400N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395033133,We're Even Hydrating Longwear Concealer — 410W,410W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395065901,We're Even Hydrating Longwear Concealer — 420W,420W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395098669,We're Even Hydrating Longwear Concealer — 425W,425W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395131437,We're Even Hydrating Longwear Concealer — 430W,430W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395262509,We're Even Hydrating Longwear Concealer — 440W,440W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395295277,We're Even Hydrating Longwear Concealer — 445N,445N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395328045,We're Even Hydrating Longwear Concealer — 450N,450N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959395688493,We're Even Hydrating Longwear Concealer — 470W,470W / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959398408237,We're Even Hydrating Longwear Concealer — 480N,480N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959400538157,We're Even Hydrating Longwear Concealer — 485C,485C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959400570925,We're Even Hydrating Longwear Concealer — 490N,490N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959400603693,We're Even Hydrating Longwear Concealer — 495C,495C / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,41959400636461,We're Even Hydrating Longwear Concealer — 498N,498N / Standard,removed,34.0,,34.0,,True,
+2026-12-27,Fenty Beauty,42012235464749,Fenty Treatz Hydrating + Strengthening Lip Oil — Kalahari Melon,Kalahari Melon,removed,25.0,,,,False,
+2026-12-27,Fenty Beauty,42015345606701,Plush Puddin' Intensive Recovery Lip Mask — Kalahari Melon,Kalahari Melon,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42078266556461,Cookies N Clean Whipped Clay Intensive Pore + Blackhead Face Scrub,Default Title,removed,36.0,,,,True,
+2026-12-27,Fenty Beauty,42078266654765,Demi'glow Light-Diffusing Highlighter — Pretty Purlz,Pretty Purlz,removed,20.0,,40.0,,True,
+2026-12-27,Fenty Beauty,42078266687533,Demi'glow Light-Diffusing Highlighter — Prosecco,Prosecco,removed,20.0,,40.0,,True,
+2026-12-27,Fenty Beauty,42078266785837,Demi'glow Light-Diffusing Highlighter — Tutu Much,Tutu Much,removed,20.0,,40.0,,False,
+2026-12-27,Fenty Beauty,42078266818605,Demi'glow Light-Diffusing Highlighter — Loo$e Change,Loo$e Change,removed,20.0,,40.0,,True,
+2026-12-27,Fenty Beauty,42078266949677,Demi'glow Light-Diffusing Highlighter — Rich Hunnie,Rich Hunnie,removed,20.0,,40.0,,False,
+2026-12-27,Fenty Beauty,42078267015213,Demi'glow Light-Diffusing Highlighter — Trophies in Truffle,Trophies in Truffle,removed,20.0,,40.0,,False,
+2026-12-27,Fenty Beauty,42078267047981,Demi'glow Light-Diffusing Highlighter — That'$ Rich,That'$ Rich,removed,20.0,,40.0,,True,
+2026-12-27,Fenty Beauty,42078267080749,Demi'glow Light-Diffusing Highlighter — Java Jitt'rs,Java Jitt'rs,removed,20.0,,40.0,,False,
+2026-12-27,Fenty Beauty,42078267146285,Foundation Brush 145,Default Title,removed,36.0,,,,True,
+2026-12-27,Fenty Beauty,42078267211821,Soft'lit Naturally Luminous Longwear Foundation — 100,100,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267244589,Soft'lit Naturally Luminous Longwear Foundation — 110,110,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267277357,Soft'lit Naturally Luminous Longwear Foundation — 120,120,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267310125,Soft'lit Naturally Luminous Longwear Foundation — 125,125,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267375661,Soft'lit Naturally Luminous Longwear Foundation — 130,130,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267408429,Soft'lit Naturally Luminous Longwear Foundation — 140,140,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267441197,Soft'lit Naturally Luminous Longwear Foundation — 150,150,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267473965,Soft'lit Naturally Luminous Longwear Foundation — 160,160,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267506733,Soft'lit Naturally Luminous Longwear Foundation — 170,170,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267539501,Soft'lit Naturally Luminous Longwear Foundation — 175,175,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267572269,Soft'lit Naturally Luminous Longwear Foundation — 185,185,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267605037,Soft'lit Naturally Luminous Longwear Foundation — 190,190,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267637805,Soft'lit Naturally Luminous Longwear Foundation — 200,200,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267703341,Soft'lit Naturally Luminous Longwear Foundation — 210,210,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267736109,Soft'lit Naturally Luminous Longwear Foundation — 220,220,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267801645,Soft'lit Naturally Luminous Longwear Foundation — 225,225,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267867181,Soft'lit Naturally Luminous Longwear Foundation — 230,230,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267899949,Soft'lit Naturally Luminous Longwear Foundation — 235,235,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267932717,Soft'lit Naturally Luminous Longwear Foundation — 240,240,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078267998253,Soft'lit Naturally Luminous Longwear Foundation — 250,250,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268063789,Soft'lit Naturally Luminous Longwear Foundation — 260,260,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268096557,Soft'lit Naturally Luminous Longwear Foundation — 265,265,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268129325,Soft'lit Naturally Luminous Longwear Foundation — 280,280,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268162093,Soft'lit Naturally Luminous Longwear Foundation — 290,290,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268194861,Soft'lit Naturally Luminous Longwear Foundation — 295,295,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268227629,Soft'lit Naturally Luminous Longwear Foundation — 300,300,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268293165,Soft'lit Naturally Luminous Longwear Foundation — 310,310,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268325933,Soft'lit Naturally Luminous Longwear Foundation — 315,315,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268358701,Soft'lit Naturally Luminous Longwear Foundation — 330,330,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268391469,Soft'lit Naturally Luminous Longwear Foundation — 335,335,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268424237,Soft'lit Naturally Luminous Longwear Foundation — 345,345,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268457005,Soft'lit Naturally Luminous Longwear Foundation — 350,350,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268489773,Soft'lit Naturally Luminous Longwear Foundation — 360,360,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268522541,Soft'lit Naturally Luminous Longwear Foundation — 370,370,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268555309,Soft'lit Naturally Luminous Longwear Foundation — 385,385,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268588077,Soft'lit Naturally Luminous Longwear Foundation — 390,390,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268620845,Soft'lit Naturally Luminous Longwear Foundation — 400,400,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268653613,Soft'lit Naturally Luminous Longwear Foundation — 410,410,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268719149,Soft'lit Naturally Luminous Longwear Foundation — 420,420,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268751917,Soft'lit Naturally Luminous Longwear Foundation — 425,425,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268784685,Soft'lit Naturally Luminous Longwear Foundation — 430,430,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268817453,Soft'lit Naturally Luminous Longwear Foundation — 440,440,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268850221,Soft'lit Naturally Luminous Longwear Foundation — 445,445,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268882989,Soft'lit Naturally Luminous Longwear Foundation — 450,450,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268915757,Soft'lit Naturally Luminous Longwear Foundation — 470,470,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268948525,Soft'lit Naturally Luminous Longwear Foundation — 480,480,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078268981293,Soft'lit Naturally Luminous Longwear Foundation — 485,485,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078269046829,Soft'lit Naturally Luminous Longwear Foundation — 490,490,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078269079597,Soft'lit Naturally Luminous Longwear Foundation — 495,495,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42078269145133,Soft'lit Naturally Luminous Longwear Foundation — 498,498,removed,44.0,,,,True,
+2026-12-27,Fenty Beauty,42102929686573,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Fenty Fresh Shimmering,Fenty Fresh Shimmering / Standard,removed,46.0,,,,True,
+2026-12-27,Fenty Beauty,42113726447661,The Richer One Moisture Repair Deep Conditioner,Default Title,removed,32.0,,,,True,
+2026-12-27,Fenty Beauty,42113727004717,The Gelly Type Strong Hold Gel,Default Title,removed,28.0,,,,True,
+2026-12-27,Fenty Beauty,42113727135789,The Controlling Type Hair-Thickening Edge Control Gel,Default Title,removed,19.0,,,,False,
+2026-12-27,Fenty Beauty,42113727332397,The Side Stick 3-in-1 Edge Styling Tool,Default Title,removed,19.0,,,,True,
+2026-12-27,Fenty Beauty,42113727430701,The Protection Posse Instant Damage Repair Treatment + Heat Protectant Set,Default Title,removed,25.0,,,,False,
+2026-12-27,Fenty Beauty,42113727561773,The Mini Maintenance Crew Universal Start'r Kit,Default Title,removed,34.3,,49.0,,True,
+2026-12-27,Fenty Beauty,42113727692845,Hydra Vizor Refillable Case,Default Title,removed,3.5,,5.0,,True,
+2026-12-27,Fenty Beauty,42113727823917,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 1,1,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113727954989,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 2,2,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113727987757,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 3,3,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728086061,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 4,4,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728249901,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 5,5,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728380973,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 6,6,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728446509,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 7,7,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728512045,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 8,8,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728610349,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 9,9,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728741421,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 10,10,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728806957,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 1,1,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113728872493,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 2,2,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113729134637,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 3,3,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113729298477,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 4,4,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113729364013,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 5,5,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113729560621,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 6,6,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113729626157,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 7,7,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113729658925,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 8,8,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113729691693,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 9,9,removed,30.8,,44.0,,True,
+2026-12-27,Fenty Beauty,42113729855533,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 10,10,removed,30.8,,44.0,,False,
+2026-12-27,Fenty Beauty,42128109142061,Gloss Bomb Stix High-Shine Gloss Stick — Blaz'd Donut,Blaz'd Donut,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109174829,Gloss Bomb Stix High-Shine Gloss Stick — Two'Lip Kiss,Two'Lip Kiss,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109207597,Gloss Bomb Stix High-Shine Gloss Stick — Fenty Glow,Fenty Glow,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109240365,Gloss Bomb Stix High-Shine Gloss Stick — Is it Fu$$y,Is it Fu$$y,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109273133,Gloss Bomb Stix High-Shine Gloss Stick — High'Biscus,High'Biscus,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109305901,Gloss Bomb Stix High-Shine Gloss Stick — RiRi,RiRi,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109338669,Gloss Bomb Stix High-Shine Gloss Stick — Sorta Selfi$h,Sorta Selfi$h,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109371437,Gloss Bomb Stix High-Shine Gloss Stick — Sp'ice Cold,Sp'ice cold,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109404205,Gloss Bomb Stix High-Shine Gloss Stick — Hot Chocolit,Hot Chocolit,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109436973,Gloss Bomb Stix High-Shine Gloss Stick — The MVP,The MVP,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109469741,Gloss Bomb Stix High-Shine Gloss Stick — Black'r Berry,Black'r Berry,removed,27.0,,,,True,
+2026-12-27,Fenty Beauty,42128109502509,Trace'd Out Longwear Waterproof Pencil Lip Liner — The MVP,The MVP,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109535277,Trace'd Out Longwear Waterproof Pencil Lip Liner — RiRi,RiRi,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109568045,Trace'd Out Longwear Waterproof Pencil Lip Liner — Rubbabandz,Rubbabandz,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109600813,Trace'd Out Longwear Waterproof Pencil Lip Liner — Satin Panty,Satin Panty,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109633581,Trace'd Out Longwear Waterproof Pencil Lip Liner — Brown'd Out,Brown'd Out,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109666349,Trace'd Out Longwear Waterproof Pencil Lip Liner — Coal Blooded,Coal Blooded,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109699117,Trace'd Out Longwear Waterproof Pencil Lip Liner — Thugz Blush Too,Thugz Blush Too,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109731885,Trace'd Out Longwear Waterproof Pencil Lip Liner — Extra Thigh,Extra Thigh,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109764653,Trace'd Out Longwear Waterproof Pencil Lip Liner — I Woodn't,I Woodn't,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42128109797421,Trace'd Out Longwear Waterproof Pencil Lip Liner — Pnut Butta,Pnut Butta,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42234864336941,Fenty Treatz Hydrating + Strengthening Lip Oil — Black Cherry,Black Cherry,removed,25.0,,,,False,
+2026-12-27,Fenty Beauty,42234865418285,Fenty Treatz Hydrating + Strengthening Lip Oil — Dragon Fruit,Dragon Fruit,removed,25.0,,,,True,
+2026-12-27,Fenty Beauty,42234865877037,Plush Puddin' Intensive Recovery Lip Mask — Barbados Cherry,Barbados Cherry,removed,24.0,,,,True,
+2026-12-27,Fenty Beauty,42234881179693,Glitty Lid Shimmer Liquid Eyeliner — Bronze All Ova Collection: Boozy Bronze,Boozy Bronze,removed,24.0,,,,False,
+2026-12-27,Fenty Beauty,42234881212461,Glitty Lid Shimmer Liquid Eyeliner — Bronze All Ova Collection: Ritzy Rose,Ritzy Rose,removed,24.0,,,,False,
+2026-12-27,Fenty Beauty,42396560326701,Hydra Vizor Huez SPF 30 Refillable Tinted Moisturizer Set,Default Title,removed,34.3,,49.0,,True,
+2026-12-27,Fenty Beauty,42657503969325,Moisture Repair the Maintenance Crew Full-Size Bundle,Default Title,changed,93.1,133.0,133.0,,True,True
+2026-12-27,Fenty Beauty,42825794125869,Fenty Cheeks Suede Powder Blush — Petal Poppin’,Petal Poppin’,removed,28.0,,,,True,
+2026-12-27,Fenty Beauty,42825794322477,Fenty Cheeks Suede Powder Blush — Sundress Szn,Sundress Szn,removed,28.0,,,,False,
+2026-12-27,Fenty Beauty,42825794486317,Fenty Cheeks Suede Powder Blush — Lolly Poppy,Lolly Poppy,removed,28.0,,,,True,
+2026-12-27,Fenty Beauty,42825794551853,Fenty Cheeks Suede Powder Blush — Summertime Wine,Summertime Wine,removed,28.0,,,,True,
+2026-12-27,Fenty Beauty,42825794617389,Fenty Cheeks Suede Powder Blush — Bakin’ Cakez,Bakin’ Cakez,removed,28.0,,,,True,
+2026-12-27,Fenty Beauty,42825794682925,Fenty Cheeks Suede Powder Blush — Daiquiri Dip,Daiquiri Dip,removed,28.0,,,,True,
+2026-12-27,Fenty Beauty,42825794748461,Fenty Cheeks Suede Powder Blush — Wattabrat,Wattabrat,removed,28.0,,,,False,
+2026-12-27,Fenty Beauty,42825794813997,Fenty Cheeks Suede Powder Blush — Drama Clas$$,Drama Clas$$,removed,28.0,,,,True,
+2026-12-27,Fenty Beauty,42825795043373,Blush Brush 155,Default Title,removed,34.0,,,,True,
+2026-12-27,Fenty Beauty,42825795141677,Fenty Parfum Solid Fragrance,Default Title,removed,68.0,,,,False,
+2026-12-27,Fenty Beauty,42855461290029,Fenty Eau De Parfum Travel Set + Refills,Full Set,removed,95.0,,,,True,
+2026-12-27,Fenty Beauty,42855461322797,Fenty Eau De Parfum Travel Set + Refills,Refill Set,removed,85.0,,,,True,
+2026-12-27,Fenty Beauty,42904345378861,Lil Butta Dropz Mini Shimmering Whipped Oil Body Cream Trio,Default Title,changed,41.3,59.0,59.0,,True,True
+2026-12-27,Fenty Beauty,42904345542701,Fenty Eau de Parfum 75ML + Scented Ceramic Gift Set,Default Title,removed,140.0,,,,False,
+2026-12-27,Fenty Beauty,42945672675373,We're Even Hydrating Longwear Concealer — 100C,100C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945700626477,We're Even Hydrating Longwear Concealer — 110W,110W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945724645421,We're Even Hydrating Longwear Concealer — 120N,120N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945737818157,We're Even Hydrating Longwear Concealer — 125C,125C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945751449645,We're Even Hydrating Longwear Concealer — 130W,130W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945762000941,We're Even Hydrating Longwear Concealer — 140N,140N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945764753453,We're Even Hydrating Longwear Concealer — 150N,150N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945769701421,We're Even Hydrating Longwear Concealer — 160W,160W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945789034541,We're Even Hydrating Longwear Concealer — 170C,170C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945796702253,We're Even Hydrating Longwear Concealer — 175W,175W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945798897709,We're Even Hydrating Longwear Concealer — 185C,185C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945802141741,We're Even Hydrating Longwear Concealer — 190W,190W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945806729261,We're Even Hydrating Longwear Concealer — 200C,200C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945822064685,We're Even Hydrating Longwear Concealer — 210W,210W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42945825833005,We're Even Hydrating Longwear Concealer — 220W,220W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946507604013,We're Even Hydrating Longwear Concealer — 225N,225N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946518843437,We're Even Hydrating Longwear Concealer — 230W,230W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946519171117,We're Even Hydrating Longwear Concealer — 235W,235W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946520514605,We're Even Hydrating Longwear Concealer — 240N,240N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946520907821,We're Even Hydrating Longwear Concealer — 250W,250W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946520973357,We're Even Hydrating Longwear Concealer — 260N,260N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946521202733,We're Even Hydrating Longwear Concealer — 265W,265W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946521301037,We're Even Hydrating Longwear Concealer — 280C,280C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946521825325,We're Even Hydrating Longwear Concealer — 290W,290W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946521989165,We're Even Hydrating Longwear Concealer — 295W,295W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946522873901,We're Even Hydrating Longwear Concealer — 300N,300N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946523103277,We're Even Hydrating Longwear Concealer — 310W,310W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946523168813,We're Even Hydrating Longwear Concealer — 315W,315W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946530672685,We're Even Hydrating Longwear Concealer — 330W,330W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946530705453,We're Even Hydrating Longwear Concealer — 335W,335W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946530869293,We're Even Hydrating Longwear Concealer — 345C,345C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946531131437,We're Even Hydrating Longwear Concealer — 350C,350C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946531229741,We're Even Hydrating Longwear Concealer — 360W,360W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946531328045,We're Even Hydrating Longwear Concealer — 370N,370N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946531524653,We're Even Hydrating Longwear Concealer — 385W,385W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946532048941,We're Even Hydrating Longwear Concealer — 390C,390C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946532311085,We're Even Hydrating Longwear Concealer — 400N,400N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946532933677,We're Even Hydrating Longwear Concealer — 410W,410W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946533425197,We're Even Hydrating Longwear Concealer — 420W,420W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946533818413,We're Even Hydrating Longwear Concealer — 425W,425W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946533883949,We're Even Hydrating Longwear Concealer — 430W,430W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946534408237,We're Even Hydrating Longwear Concealer — 440W,440W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946534735917,We're Even Hydrating Longwear Concealer — 445N,445N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946536144941,We're Even Hydrating Longwear Concealer — 450N,450N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946537652269,We're Even Hydrating Longwear Concealer — 470W,470W / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946537881645,We're Even Hydrating Longwear Concealer — 480N,480N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946537979949,We're Even Hydrating Longwear Concealer — 485C,485C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946538471469,We're Even Hydrating Longwear Concealer — 490N,490N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946538537005,We're Even Hydrating Longwear Concealer — 495C,495C / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42946538766381,We're Even Hydrating Longwear Concealer — 498N,498N / Mini,removed,16.0,,16.0,,True,
+2026-12-27,Fenty Beauty,42985090973741,The Homecurl Curl-Defining Cream,Standard,removed,34.0,,,,True,
+2026-12-27,Fenty Beauty,42985108045869,The Comeback Kid Instant Damage Repair Treatment Bond Builder,Standard,removed,38.0,,,,True,
+2026-12-27,Fenty Beauty,42985113288749,The Protective Type Frizz-Smoothing Heat Protectant Styling Cream,Standard,removed,21.7,,31.0,,True,
+2026-12-27,Fenty Beauty,43042385494061,The Homecurl Curl-Defining Cream,Mini,removed,18.0,,,,True,
+2026-12-27,Fenty Beauty,43042385559597,The Protective Type Frizz-Smoothing Heat Protectant Styling Cream,Mini,removed,11.9,,17.0,,True,
+2026-12-27,Fenty Beauty,43042385625133,The Comeback Kid Instant Damage Repair Treatment Bond Builder,Mini,removed,19.0,,,,True,
+2026-12-27,Fenty Beauty,43052725960749,Fenty Eau de Parfum Small + Travel Spray Gift Set,10ml + 30ml,changed,69.3,59.4,99.0,99.0,True,True
+2026-12-27,Fenty Beauty,43052725993517,Fenty Eau de Parfum Small + Travel Spray Gift Set,10ml + 6ml,changed,29.4,25.2,42.0,42.0,False,False
+2026-12-27,Fenty Beauty,43097736151085,Gloss Bomb Oil Luminizing Lip Oil 'N Gloss — Fu$$y,Fu$$y,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43097736216621,Gloss Bomb Oil Luminizing Lip Oil 'N Gloss — Fenty Glow,Fenty Glow,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43097737068589,Gloss Bomb Oil Luminizing Lip Oil 'N Gloss — Razzberry Jamz,Razzberry Jamz,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43097737134125,Gloss Bomb Oil Luminizing Lip Oil 'N Gloss — Miss Jellyfish,Miss Jellyfish,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43097737199661,Gloss Bomb Oil Luminizing Lip Oil 'N Gloss — Rose Amber,Rose Amber,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43097737560109,Cherry Dub BHA Toner with Salicylic Acid + Aloe Juice,Default Title,changed,25.2,36.0,36.0,,True,True
+2026-12-27,Fenty Beauty,43119435186221,Gloss Bomb Ice Cooling Lip Luminizer — Berry Jelly,Berry Jelly,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43119435251757,Gloss Bomb Ice Cooling Lip Luminizer —Melon Chillz,Melon Chillz,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43119435284525,Gloss Bomb Ice Cooling Lip Luminizer — Cucum'brrr,Cucum'brrr,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43119435317293,Gloss Bomb Ice Cooling Lip Luminizer — Ice'd Pineapple,Ice'd Pineapple,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43160415273005,Butta Drop Hydrating Body Milk — Fenty Fresh,Fenty Fresh / Standard,removed,36.0,,,,True,
+2026-12-27,Fenty Beauty,43160415305773,Butta Drop Hydrating Body Milk — Fenty Fresh,Fenty Fresh / Value Size Refill,removed,60.0,,,,True,
+2026-12-27,Fenty Beauty,43304040759341,Gloss Bomb Oil Luminizing Lip Oil 'N Gloss — Fro$ted Bunz,Fro$ted Bunz,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43304042364973,Gloss Bomb Oil Luminizing Lip Oil 'N Gloss — $uperfine $uga,$upafine $uga,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43329755086893,Set it Down Superfine Blurring Setting Powder — Lavender,Lavender,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43329772060717,Set it Down Superfine Blurring Setting Powder — Strawberry Milk,Strawberry Milk,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43329772126253,Set it Down Superfine Blurring Setting Powder — Butter,Butter,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43329772224557,Set it Down Superfine Blurring Setting Powder — Banana,Banana,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43329772257325,Set it Down Superfine Blurring Setting Powder — Cashew,Cashew,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43329772519469,Set it Down Superfine Blurring Setting Powder — Honey,Honey,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43329772683309,Set it Down Superfine Blurring Setting Powder — Cinnamon,Cinnamon,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43329772912685,Set it Down Superfine Blurring Setting Powder — Mocha,Mocha,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43329784512557,Plush Puddin' Intensive Recovery Lip Mask — Cacao,Cacao,changed,16.8,24.0,24.0,,True,True
+2026-12-27,Fenty Beauty,43357323296813,Gloss Bomb Stackz Layered Lip Luminizer — Unicorn Blizzard,Default Title,changed,16.8,24.0,24.0,,True,True
+2026-12-27,Fenty Beauty,43357324214317,Body Start'r Set Mini Body Trio,Default Title,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43439710306349,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Fenty Fresh Shimmering,Fenty Fresh Shimmering / Refill,removed,40.0,,,,False,
+2026-12-27,Fenty Beauty,43471176269869,Bright Fix Instant Brightening + Blurring Powder — Lavender,Lavender,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43471176892461,Bright Fix Instant Brightening + Blurring Powder — Rose Quartz,Rose Quartz,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43471177613357,Bright Fix Instant Brightening + Blurring Powder — Banana,Banana,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43471177777197,Bright Fix Instant Brightening + Blurring Powder — Peach,Peach,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43471177809965,Bright Fix Instant Brightening + Blurring Powder — Cinnamon,Cinnamon,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43471183478829,Bright Fix Instant Brightening + Blurring Powder — Pumpkin,Pumpkin,changed,27.3,39.0,39.0,,True,True
+2026-12-27,Fenty Beauty,43821523009581,Fine Linez Lash Line-Enhancing Eyeliner — Cuz I'm Black,Cuz I'm Black,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,43967657476141,The Clear Thinker Clarifying Shampoo,Standard,changed,22.4,32.0,32.0,,True,True
+2026-12-27,Fenty Beauty,43967657508909,The Clear Thinker Clarifying Shampoo,Mini,changed,11.2,16.0,16.0,,True,True
+2026-12-27,Fenty Beauty,43967667306541,The Rich One Moisture Repair Conditioner,Standard,removed,32.0,,,,True,
+2026-12-27,Fenty Beauty,43967667339309,The Rich One Moisture Repair Conditioner,Mini,removed,16.0,,,,True,
+2026-12-27,Fenty Beauty,43967668813869,The Rich One Moisture Repair Shampoo,Standard,removed,32.0,,,,True,
+2026-12-27,Fenty Beauty,43967668846637,The Rich One Moisture Repair Shampoo,Mini,removed,16.0,,,,True,
+2026-12-27,Fenty Beauty,43980295798829,Fenty Eau de Parfum 75ML + Decorative Logo Tray,Default Title,changed,98.0,84.0,140.0,140.0,True,True
+2026-12-27,Fenty Beauty,44235058151469,Fine Linez Lash Line-Enhancing Eyeliner — In Big Truffle,In Big Truffle,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44235059331117,Fine Linez Lash Line-Enhancing Eyeliner — Wet T-Shirt,Wet T-Shirt,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44235059789869,Fine Linez Lash Line-Enhancing Eyeliner — Don't Clay Me,Don't Clay Me,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44235059953709,Fine Linez Lash Line-Enhancing Eyeliner — The Navy,The Navy,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44235060019245,Fine Linez Lash Line-Enhancing Eyeliner — RiRi,RiRi,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44235060248621,Fine Linez Lash Line-Enhancing Eyeliner — Wink O' Pink,Wink O'Pink,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44235060281389,Fine Linez Lash Line-Enhancing Eyeliner — Naked Beach,Naked Beach,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44235060314157,Fine Linez Lash Line-Enhancing Eyeliner — Vanilla Killa,Vanilla Killa,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44235060379693,Fine Linez Lash Line-Enhancing Eyeliner — Ca$h You,Ca$h You,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44357189566509,"Fenty Fam Faves 3-Piece Eye, Lip + Highlighter Set",Default Title,changed,38.0,38.0,,,True,False
+2026-12-27,Fenty Beauty,44425244737581,Dew N Plump Hydrating Nectar Face Mist,Default Title,changed,23.8,34.0,34.0,,True,True
+2026-12-27,Fenty Beauty,44491111399469,The Comeback Kid Instant Damage Repair Treatment Bond Builder,Jumbo,removed,56.0,,,,True,
+2026-12-27,Fenty Beauty,44539512487981,Shake ’N Play Buildable Liquid Blush — Bow’peep,Bow’Peep,changed,19.6,28.0,28.0,,True,True
+2026-12-27,Fenty Beauty,44539513307181,Shake ’N Play Buildable Liquid Blush — Fiya Papaya,Fiya Papaya,changed,19.6,28.0,28.0,,True,True
+2026-12-27,Fenty Beauty,44539513503789,Shake ’N Play Buildable Liquid Blush — Wild’berry Whip,Wild’Berry Whip,changed,19.6,28.0,28.0,,True,True
+2026-12-27,Fenty Beauty,44539514093613,Shake ’N Play Buildable Liquid Blush — Quit Wine’in,Quit Wine'in,changed,19.6,28.0,28.0,,True,True
+2026-12-27,Fenty Beauty,44539514159149,Shake ’N Play Buildable Liquid Blush — Violet Vice$,Violet Vice$,changed,19.6,28.0,28.0,,True,True
+2026-12-27,Fenty Beauty,44539514585133,Extra Fu$$y Lip Liner + Mini Lip Luminizer Duo,Default Title,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44551010582573,The Imposter Invisi-Boost Volumizing Dry Shampoo Powder,Default Title,changed,22.4,32.0,32.0,,True,True
+2026-12-27,Fenty Beauty,44551037943853,Guava Goodiez Hydrating Lip + Body Duo,Default Title,changed,24.5,35.0,35.0,,True,True
+2026-12-27,Fenty Beauty,44565759918125,Cherry Dub Pore Purify'r Gel Cleanser with Niacinamide + Aloe Juice,Standard,changed,25.2,36.0,36.0,,True,True
+2026-12-27,Fenty Beauty,44565759950893,Cherry Dub Pore Purify'r Gel Cleanser with Niacinamide + Aloe Juice,Refill,changed,41.3,59.0,59.0,,True,True
+2026-12-27,Fenty Beauty,44786765299757,Brown'd Pout Lip Liner + Mini Lip Plumper Duo,Default Title,changed,18.2,26.0,26.0,,True,True
+2026-12-27,Fenty Beauty,44865322025005,Fenty Skin Travel-Size Start'r Set For Balanced Skin,US,changed,30.8,44.0,44.0,,True,True
+2026-12-27,Fenty Beauty,44865322057773,"Fenty Skin Travel-Size Start'r Set For Balanced Skin — EU, SPF 20",EU,changed,30.8,44.0,44.0,,True,True
+2026-12-27,Fenty Beauty,44865323499565,Fenty Skin Travel-Size Start'r Set For Combo + Oily Skin,US,changed,32.2,46.0,46.0,,True,True
+2026-12-27,Fenty Beauty,44865323728941,"Fenty Skin Travel-Size Start'r Set For Combo + Oily Skin — EU, SPF 20",EU,changed,32.2,46.0,46.0,,True,True
+2026-12-27,Fenty Beauty,66917226610733,A$AP Rocky Hydra Vizor Invisible Moisturizer Broad Spectrum SPF 30 Sunscreen + Collector’s Case,Standard / US,changed,31.5,45.0,45.0,,True,True
+2026-12-27,Fenty Beauty,66917249482797,A$AP Rocky Hydra Vizor Invisible Moisturizer Broad Spectrum SPF 20 Sunscreen + Collector's Case,Standard / EU,changed,31.5,45.0,45.0,,True,True
+2026-12-27,Fenty Beauty,66965978087469,A$AP Rocky x Fenty Skin Hair Roller Keychain,Default Title,changed,1.4,2.0,2.0,,True,True
+2026-12-27,Fenty Beauty,66965992407085,A$AP Rocky x Fenty Skin Hair Roller Case,Default Title,changed,2.1,3.0,3.0,,True,True
+2026-12-27,Fenty Beauty,67029458780205,Smoke ’N Diamonds Eye Trio,Default Title,changed,33.6,48.0,48.0,,True,True
+2026-12-27,Fenty Beauty,67172877434925,Pink Links Lip Care + Cheek Trip Set,Default Title,changed,38.5,55.0,55.0,,False,False
+2026-12-27,Fenty Beauty,67237665177645,Fenty Parfum Body Crème,Standard,removed,86.0,,,,False,
+2026-12-27,Fenty Beauty,67237665210413,Fenty Parfum Body Crème,Mini,removed,34.0,,,,True,
+2026-12-27,Fenty Beauty,67437446725677,Match Stix Color Adaptive Cheek + Lip Stick — Strawberry Pop,Mini,removed,15.0,,15.0,,True,
+2026-12-27,Fenty Beauty,67437649723437,Glossy Posse IX 4-Piece Lip Set,Default Title,changed,34.3,29.4,49.0,49.0,False,False
+2026-12-27,Fenty Beauty,67437701562413,Blushin' In Diamonds Liquid Blush + Highlighter Duo,Default Title,changed,24.5,21.0,35.0,35.0,True,True
+2026-12-27,Fenty Beauty,67437715652653,Lipz Like RiRi 2-Piece Lip Set + Sharpener,Default Title,changed,18.2,15.6,26.0,26.0,True,True
+2026-12-27,Fenty Beauty,67437722009645,Lil Finish'rs Mini Setting Spray + Blotting Powder Duo,Default Title,changed,20.3,17.4,29.0,29.0,True,True
+2026-12-27,Fenty Beauty,67437730824237,Gloss Bomb Prismatic Lip Luminizer — Moonstone Mischief,Moonstone Mischief,changed,16.8,14.4,24.0,24.0,True,True
+2026-12-27,Fenty Beauty,67437751074861,The Fenty Beauty Lip Vault 10-Piece Lip Gloss + Liner Set,Default Title,changed,112.0,96.0,160.0,160.0,True,True
+2026-12-27,Fenty Beauty,67437844660269,Gloss Bomb Stackz Layered Lip Luminizer — Fu$$y Fusion,Default Title,changed,16.8,14.4,24.0,24.0,True,True
+2026-12-27,Fenty Beauty,67437941817389,Fenty Treatz Hydrating + Strengthening Lip Oil — Cinnamon Sugar,Cinnamon Sugar,changed,17.5,15.0,25.0,25.0,True,True
+2026-12-27,Fenty Beauty,67446596763693,Lil Puddin' Pots Mini Intensive Recovery Lip Mask Set,Default Title,changed,17.5,15.0,25.0,25.0,True,True
+2026-12-27,Fenty Beauty,67446626156589,Quench Kit Mini 3-Piece Hydrating Skincare Set + Bag,Default Title,changed,22.05,18.9,31.5,31.5,True,True
+2026-12-27,Fenty Beauty,67446684876845,Mini Milks Hydrating Body Milk Travel Pouch Trio,Default Title,changed,24.5,21.0,35.0,35.0,True,True
+2026-12-27,Fenty Beauty,67446854123565,Mist N Match Mini Allover Body Mist Trio,Default Title,changed,23.1,19.8,33.0,33.0,True,True
+2026-12-27,Fenty Beauty,67446944071725,Lil Dripp'rz Mini Body Wash Trio,Default Title,changed,23.1,19.8,33.0,33.0,True,True
+2026-12-27,Fenty Beauty,67447255662637,"The Driplets Mini Body Wash, Milk + Mist Set",Default Title,changed,24.5,21.0,35.0,35.0,True,True
+2026-12-27,Fenty Beauty,67447748231213,The Showrunners Reparative Essentials Travel Set,Default Title,changed,41.3,35.4,59.0,59.0,True,True
+2026-12-27,Fenty Beauty,67448077877293,The Hi-Shine Hunniez Micro Hair Oil + Full Size Lip Oil,Default Title,changed,18.2,15.6,26.0,26.0,True,True
+2026-12-27,Fenty Beauty,67448348016685,12 Dayz of Fenty Beauty + Fenty Skin 12-Piece Advent Calendar,Default Title,changed,133.0,114.0,190.0,190.0,False,False
+2026-12-27,Fenty Beauty,67460973035565,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Guava Getaway,Regular / Guava Getaway,changed,32.2,27.6,46.0,46.0,True,True
+2026-12-27,Fenty Beauty,67575316217901,The Bounce Besties Mini Leave-In Conditioner Spray + Full Size Curl-Defining Cream,Default Title,changed,25.9,22.2,37.0,37.0,True,True
