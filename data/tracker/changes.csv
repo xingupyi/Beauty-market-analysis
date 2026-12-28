@@ -14707,253 +14707,1514 @@ date,brand,variant_id,product_title,variant_title,change,price_old,price_new,com
 2026-12-27,Fenty Beauty,67448348016685,12 Dayz of Fenty Beauty + Fenty Skin 12-Piece Advent Calendar,Default Title,changed,133.0,114.0,190.0,190.0,False,False
 2026-12-27,Fenty Beauty,67460973035565,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Guava Getaway,Regular / Guava Getaway,changed,32.2,27.6,46.0,46.0,True,True
 2026-12-27,Fenty Beauty,67575316217901,The Bounce Besties Mini Leave-In Conditioner Spray + Full Size Curl-Defining Cream,Default Title,changed,25.9,22.2,37.0,37.0,True,True
-2026-12-28,ColourPop,21196018384978,Matcha,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,21294947532882,Purple Prose,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,21294953562194,Blue Ya Mind,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,21294969028690,Left on Red,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,29468006252626,Warm Gold,Default Title,removed,9.0,,18.0,,True,
-2026-12-28,ColourPop,31124729102418,Fair 07 C,Default Title,removed,4.5,,9.0,,False,
-2026-12-28,ColourPop,31290912768082,Mighty Morphin',Default Title,removed,7.0,,0.0,,True,
-2026-12-28,ColourPop,31468083642450,Pink Champagne,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,32502312042578,Rainbow Glow,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,32973866532946,Individual,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,32978189451346,In The Clear,Default Title,removed,4.0,,8.0,,True,
-2026-12-28,ColourPop,32982018687058,Moonstone,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,33112882380882,Cloud Spun,Default Title,removed,14.0,,0.0,,True,
-2026-12-28,ColourPop,33125841043538,Strawberry,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,39471158788178,Rays and Shine Cleanser,Default Title,removed,7.5,,15.0,,True,
-2026-12-28,ColourPop,39565050708050,The Lightweight,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,39976257618002,Little One,Default Title,removed,3.5,,7.0,,True,
-2026-12-28,ColourPop,40313206898770,Just One Bite,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40356966826066,Prairie Air,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40356968300626,Swirled,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40356968824914,No Rules,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40357083512914,Sassy Pants,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40357083742290,New to U,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40357087936594,Papaya,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40357089181778,Pretty Toasty,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40375206051922,Cold Girl,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206248530,Juicy Gossip,Default Title,removed,9.0,,0.0,,False,
-2026-12-28,ColourPop,40375206281298,Honey BB,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206314066,Friday Feels,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40375206379602,Walnut Ave,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206412370,Plum Tart,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206445138,Cocktail Party,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206510674,Bare With Me,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206543442,Rain Check,Default Title,removed,4.5,,9.0,,False,
-2026-12-28,ColourPop,40375206576210,Quokka,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206641746,So Into U,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206674514,Hey Bestie,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40375206772818,Walk of Fame,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375206805586,Flex,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40375206838354,Socialite,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40375207002194,Calabasas,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40375207067730,Outer Space,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40375207526482,Same Vibe,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40375207559250,Supernova,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40375207592018,Bliss,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40375207624786,Sweetzer Ave,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40375207690322,Beetle,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40375207723090,Morpho,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40375207854162,Glaze,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40380266348626,Kicker,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40380276605010,Exit,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40380284862546,Honeydude,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40380297412690,Prance,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40380308619346,Sunnyvale,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40380308815954,Joy Ride,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40380309143634,Charmer,Default Title,removed,8.0,,0.0,,False,
-2026-12-28,ColourPop,40380310749266,Brew Haha,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40380311306322,Swerve,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,40387722149970,Pure Madness,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40446530125906,Raspberry Mojito,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40450600206418,20 Carats,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40450600337490,All Me,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40450600403026,Bubblegum,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40450601025618,Coffee Break,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40450602762322,Ditto,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40450604007506,It Girl,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40452777705554,Sugar Cookie,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40457147514962,Laguna Beach,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40457148268626,La Jolla Cove,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40457148366930,Moonstone Beach,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40457148432466,Rincon Point,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40457148694610,Shell Beach,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40457148760146,Manhattan Beach,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40457148989522,Glazey,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40457149644882,Molten Hot,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40457149874258,Ignite,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40477635510354,Angel Energy,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40477637312594,Whole Mood,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40477639802962,Bali Baby,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40477640589394,Cherry Blossom,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40477643112530,Sunset Strip,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40477644226642,TTYL,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40477646225490,Coyote,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,40505503711314,Rock On,Default Title,removed,7.0,,14.0,,False,
-2026-12-28,ColourPop,40509324591186,11:11,Default Title,removed,9.0,,18.0,,True,
-2026-12-28,ColourPop,40509324951634,Girls Night,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40509324984402,Second Date,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40509325017170,Verified,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40509325049938,Baby Bunny,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40509325082706,It’s a Look,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40509325115474,Larchmont Village,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40509325148242,Lucky U,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40509325213778,Adore You,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40509325410386,Precious Metals,Default Title,removed,35.0,,0.0,,True,
-2026-12-28,ColourPop,40509325443154,Cloud 9,Default Title,removed,9.0,,18.0,,False,
-2026-12-28,ColourPop,40509325508690,Hey Boo,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40509325541458,Midnight Hour,Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40509325574226,"Witch, Please",Default Title,removed,4.5,,9.0,,True,
-2026-12-28,ColourPop,40552179662930,Better Together,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40552181694546,Best Besties,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40636422127698,Golden Hour,Default Title,removed,24.0,,0.0,,True,
-2026-12-28,ColourPop,40636424126546,Wild Idea,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40636437659730,Ventura Blvd,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40661992996946,Actin' Up,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40661993488466,Power Trip,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40662096642130,So Cute,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40662097559634,Spinner,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40668858056786,Twilight,Default Title,removed,25.0,,0.0,,True,
-2026-12-28,ColourPop,40668861956178,Bells,Default Title,removed,11.0,,0.0,,True,
-2026-12-28,ColourPop,40668863397970,Team Edward,Default Title,removed,11.0,,0.0,,True,
-2026-12-28,ColourPop,40668866904146,Team Jacob,Default Title,removed,11.0,,0.0,,True,
-2026-12-28,ColourPop,40668867625042,Vampire Skin,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40668868051026,Meadow,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40668875522130,Coven,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40668876013650,Forever,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40668889808978,Like Diamonds,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40668898164818,Twilight x ColourPop,Default Title,removed,99.0,,0.0,,False,
-2026-12-28,ColourPop,40670717313106,Vampy Lips,Default Title,removed,29.0,,0.0,,True,
-2026-12-28,ColourPop,40707719462994,So Elemental,Default Title,removed,14.0,,0.0,,True,
-2026-12-28,ColourPop,40712774615122,Sunlight,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40797678174290,Vacay Mode,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40797678567506,Guava Glaze,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40797679321170,Dolled Up,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40797679681618,Doe,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40797680402514,PSL,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40797680861266,Berry Spritz,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40797682630738,Love That,Default Title,removed,4.0,,8.0,,True,
-2026-12-28,ColourPop,40797685547090,Tease,Default Title,removed,4.0,,8.0,,True,
-2026-12-28,ColourPop,40797687087186,Westwood,Default Title,removed,4.0,,8.0,,True,
-2026-12-28,ColourPop,40797689184338,ETA,Default Title,removed,4.0,,8.0,,True,
-2026-12-28,ColourPop,40797694623826,Slay,Default Title,removed,4.0,,8.0,,True,
-2026-12-28,ColourPop,40835187769426,Enchanted Rose,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,40889742196818,Metronome,Default Title,removed,14.0,,0.0,,True,
-2026-12-28,ColourPop,40899035856978,Hypnosis,Default Title,removed,14.0,,0.0,,True,
-2026-12-28,ColourPop,40899037102162,ElectroBall,Default Title,removed,14.0,,0.0,,True,
-2026-12-28,ColourPop,40899055583314,Hydro Pump,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40899074818130,You're a Catch,Default Title,removed,12.0,,0.0,,False,
-2026-12-28,ColourPop,40899080912978,Evolution,Default Title,removed,27.0,,0.0,,True,
-2026-12-28,ColourPop,40899162996818,Electrifying Dreams,Default Title,removed,38.0,,0.0,,True,
-2026-12-28,ColourPop,40899210707026,Solar Beam,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,40985679003730,Passenger Princess,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40985680347218,Tea Sesh,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40985681494098,Delulu,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,40985687752786,Lychee Jelly,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40985687785554,Baby Panda,Default Title,removed,10.0,,0.0,,False,
-2026-12-28,ColourPop,40985688309842,It’s a Date,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40985688539218,Trending Now,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40985688604754,So Sassy,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40985688703058,Hits Diff,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40985693978706,Flirty Text,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40985694011474,Beverly Drive,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,40985696534610,Brooklyn Charm x ColourPop Necklace,Default Title,removed,12.5,,25.0,,True,
-2026-12-28,ColourPop,41002680287314,THX,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41002681892946,Super Shy,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41002685530194,Angel Face,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41002687037522,IKTR,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41002688839762,Culver City,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41002691035218,She's Cute,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41002700144722,Wildest Dreams,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41002701160530,Royal Flush,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41002723639378,All My BFFs,Default Title,removed,16.0,,0.0,,True,
-2026-12-28,ColourPop,41180197650514,After Hours,Default Title,removed,24.0,,0.0,,True,
-2026-12-28,ColourPop,41180312666194,Next Spot,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,41180468707410,A-Lister,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,41180469493842,Obviously,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,41233128554578,New BFF,Default Title,removed,18.0,,0.0,,True,
-2026-12-28,ColourPop,41233131339858,Lush Pout,Default Title,removed,26.0,,0.0,,True,
-2026-12-28,ColourPop,41233132126290,So Balm,Default Title,removed,51.0,,0.0,,True,
-2026-12-28,ColourPop,41233133469778,Smooches,Default Title,removed,16.0,,0.0,,True,
-2026-12-28,ColourPop,41233133699154,Go-To Lip,Default Title,removed,16.0,,0.0,,True,
-2026-12-28,ColourPop,41233135075410,She’s So Juicy,Default Title,removed,26.0,,0.0,,True,
-2026-12-28,ColourPop,41233137467474,Charmed and Juicy,Default Title,removed,60.0,,0.0,,True,
-2026-12-28,ColourPop,41233137893458,It’s Giving Juicy,Default Title,removed,16.0,,0.0,,False,
-2026-12-28,ColourPop,41233138384978,Juicy Moment,Default Title,removed,16.0,,0.0,,True,
-2026-12-28,ColourPop,41233139007570,Plump Perfect,Default Title,removed,16.0,,0.0,,True,
-2026-12-28,ColourPop,41233149296722,Triple Latte,Default Title,removed,18.0,,0.0,,True,
-2026-12-28,ColourPop,41233155096658,Burgundy Besties,Default Title,removed,23.0,,0.0,,True,
-2026-12-28,ColourPop,41239123329106,100% Juicy,Default Title,removed,70.0,,0.0,,False,
-2026-12-28,ColourPop,41239167270994,Doin' the Most,Default Title,removed,74.0,,0.0,,False,
-2026-12-28,ColourPop,41239265542226,The Ultimate Stunner,Default Title,removed,74.0,,0.0,,False,
-2026-12-28,ColourPop,41239265837138,Bold + Bare,Default Title,removed,64.0,,0.0,,False,
+2026-12-28,ColourPop,22676048583,Bae,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,22676541319,DGAF,Default Title,new,,7.0,,0.0,,False
+2026-12-28,ColourPop,22676602567,Drift,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,22676637191,Empire,Default Title,new,,7.0,,0.0,,False
+2026-12-28,ColourPop,22676916935,Hippo,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,22677227463,Lunch Money,Default Title,new,,9.0,,0.0,,True
+2026-12-28,ColourPop,22677357895,Monster,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,22677771207,Stole the Show,Default Title,new,,9.0,,0.0,,True
+2026-12-28,ColourPop,22677849287,Tassel,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,26652337926,Flexitarian,Default Title,new,,9.0,,0.0,,True
+2026-12-28,ColourPop,29927371340,Sailor,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,30250754444,Moonwalk,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,51280511001,Large Powder Brush,Default Title,new,,12.0,,0.0,,True
+2026-12-28,ColourPop,51280740377,Blush Brush,Default Title,new,,10.0,,0.0,,False
+2026-12-28,ColourPop,51281199129,Angled Face Brush,Default Title,new,,10.0,,0.0,,False
+2026-12-28,ColourPop,51281625113,Stippling Brush,Default Title,new,,9.0,,0.0,,True
+2026-12-28,ColourPop,51282149401,Fan Brush,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,51285491737,Small Fluff Brush,Default Title,new,,8.0,,0.0,,False
+2026-12-28,ColourPop,51287785497,Small Shader Brush,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,51293126681,Medium Shader Brush,Default Title,new,,8.0,,0.0,,False
+2026-12-28,ColourPop,51295027225,Blending Brush,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,51306889241,Tapered Blending Brush,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,51307479065,Pencil Brush,Default Title,new,,7.0,,0.0,,False
+2026-12-28,ColourPop,51310657561,Angled Eye Brush,Default Title,new,,6.0,,0.0,,False
+2026-12-28,ColourPop,926621302809,Medium Dome Brush,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,926627790873,Small Tapered Brush,Default Title,new,,8.0,,0.0,,False
+2026-12-28,ColourPop,926638440473,Small Pencil Brush,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,955428306969,Large Shader Brush,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,1122896511001,Ritz,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,1150034018329,Party of Five,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,1210586824729,A Little Quarky,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,1304316346393,Frog,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,1539745906713,Spellbound,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,1539747643417,Felicity,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,1558740467737,Small Detail Brush,Default Title,new,,8.0,,0.0,,False
+2026-12-28,ColourPop,1671406616601,Ladybird,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,1831016759321,Translucent,Default Title,new,,12.0,,0.0,,True
+2026-12-28,ColourPop,1831016792089,Banana,Default Title,new,,6.0,,12.0,,True
+2026-12-28,ColourPop,12971541069906,Brow Dual Ended Brush,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,15517663985746,Roy G. Biv,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,21114678214738,BFD Oil Cleanser,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,21268201734226,It's My Pleasure,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,21341420879954,Disco Lady,Default Title,new,,10.0,,0.0,,True
+2026-12-28,ColourPop,21394600132690,Crzy,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,21394779930706,Graceland,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,21394796904530,Numero Uno,Default Title,new,,10.0,,0.0,,True
+2026-12-28,ColourPop,21394803818578,The Hills,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,21394815058002,Try Me,Default Title,new,,5.0,,10.0,,False
+2026-12-28,ColourPop,21555057098834,Just My Luck,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,22553049530450,Blue Moon,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,22605133447250,Ice Dream,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,29445449089106,Reveal 10% AHA Serum,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,29548063916114,RAYdiate Vitamin C Serum,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,29836120883282,Grande,Default Title,new,,10.0,,0.0,,True
+2026-12-28,ColourPop,29836570558546,Baby Got Peach,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,30321770528850,Fair 1 N,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30321894654034,Fair 2 W,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30321936269394,Fair 3 W,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30321979686994,Fair 4 N,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322003148882,Light 5 N,Default Title,new,,7.5,,15.0,,False
+2026-12-28,ColourPop,30322027855954,Light 6 W,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322044502098,Light 7 W,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322061836370,Light 8 N,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322083135570,Medium 9 W,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322109415506,Medium 10 N,Default Title,new,,7.5,,15.0,,False
+2026-12-28,ColourPop,30322130878546,Medium 11 N,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322159059026,Medium 12 W,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322278269010,Medium Dark 14 W,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322371330130,Medium Dark 15 W,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322444173394,Medium Dark 16 N,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322733514834,Dark 20 N,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322784763986,Deep Dark 21 W,Default Title,new,,7.5,,15.0,,False
+2026-12-28,ColourPop,30322870550610,Deep Dark 22 N,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30322959810642,Deep Dark 24 N,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,30331838333010,Blending Sponge,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,30487639851090,Blowin' Smoke,Default Title,new,,14.0,,0.0,,False
+2026-12-28,ColourPop,30982251610194,Champagne,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,30982273237074,Golden,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,31103874269266,Fair 05 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124734083154,Fair 10 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124739194962,Fair 15 W,Default Title,new,,4.5,,9.0,,False
+2026-12-28,ColourPop,31124751581266,Fair 20 N,Default Title,new,,4.5,,9.0,,False
+2026-12-28,ColourPop,31124796309586,Light 33 C,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124800241746,Light 40 N,Default Title,new,,4.5,,9.0,,False
+2026-12-28,ColourPop,31124807581778,Light 45 W,Default Title,new,,4.5,,9.0,,False
+2026-12-28,ColourPop,31124813807698,Light 50 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124816756818,Light 60 N,Default Title,new,,4.5,,9.0,,False
+2026-12-28,ColourPop,31124821082194,Medium 83 C,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124824522834,Medium 85 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124836712530,Medium 90 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124845199442,Medium 100 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124912832594,Medium 105 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124941242450,Medium Dark 113 C,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124949598290,Medium Dark 115 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124955660370,Medium Dark 120 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124973453394,Medium Dark 125 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124986429522,Medium Dark 145 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31124996096082,Dark 153 C,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125000912978,Dark 158 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125006385234,Dark 170 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125018181714,Dark 175 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125032304722,Dark 180 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125040595026,Deep Dark 190 W,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125051080786,Deep Dark 200 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125061894226,Deep Dark 205 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125068447826,Deep Dark 210 N,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31125073461330,Deep Dark 220 C,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31143565885522,Waterfall Gentle Tonic,Default Title,new,,7.0,,14.0,,True
+2026-12-28,ColourPop,31181373636690,Going Coconuts,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,31383964057682,Bare Necessities,Default Title,new,,35.0,,0.0,,True
+2026-12-28,ColourPop,31384230920274,Ultimate Brush Roll,Default Title,new,,39.0,,0.0,,False
+2026-12-28,ColourPop,31468225855570,Opaltini,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,31788921094226,Blush Crush,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,31788977356882,Nude Mood,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,31937190789202,Ripple,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,31937284210770,Honeymoon,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,31991237738578,The Full Beat,Default Title,new,,22.0,,0.0,,True
+2026-12-28,ColourPop,32018036457554,Complexion Blending Sponge,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,32018061099090,Silicone Blending Sponge,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,32027207336018,Mini Kabuki Face Brush,Default Title,new,,6.0,,0.0,,True
+2026-12-28,ColourPop,32027233386578,Kabuki Face and Body Brush,Default Title,new,,10.0,,0.0,,True
+2026-12-28,ColourPop,32501532065874,In A Trance,Default Title,new,,14.0,,0.0,,False
+2026-12-28,ColourPop,32620861096018,Avocado + Aloe Double Shot,Default Title,new,,7.0,,14.0,,True
+2026-12-28,ColourPop,32630287401042,Fair 03 C,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32633342132306,Fair 15 W,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32633363890258,Light 33 C,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32633373524050,Light 40 N,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32633449447506,Light 70 W,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642085781586,Medium 80 W,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642095579218,Medium 83 C,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642121007186,Medium 85 N,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642127396946,Medium 95 N,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642187329618,Medium 105 N,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642200272978,Medium 110 W,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642280718418,Medium Dark 130 N,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642566094930,Medium Dark 147 W,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642619080786,Medium Dark 148 N,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642654437458,Dark 153 C,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32642849538130,Dark 173 N,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32643040870482,Deep Dark 190 W,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32643094708306,Deep Dark 200 N,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32643150315602,Deep Dark 210 C,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,32683845615698,Soft Brown,Default Title,new,,9.0,,0.0,,True
+2026-12-28,ColourPop,32744164720722,Warm Gold,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,32888272388178,That's Taupe,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,32981808676946,Sterling Silver,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,32996279910482,Angled Sculpting Brush,Default Title,new,,9.0,,0.0,,True
+2026-12-28,ColourPop,33023435505746,Stone Cold Fox,Default Title,new,,35.0,,0.0,,False
+2026-12-28,ColourPop,33023471485010,Stone Cold,Default Title,new,,39.0,,0.0,,False
+2026-12-28,ColourPop,33031706476626,Cooling Facial Globes,Default Title,new,,8.4,,16.8,,True
+2026-12-28,ColourPop,33109930246226,Fade Into Hue,Default Title,new,,35.0,,0.0,,False
+2026-12-28,ColourPop,33170447433810,Wine and Only,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,33232403890258,Watermelon,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,33243034222674,Wild Child,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,39303726792786,Brow Brush,Default Title,new,,1.5,,3.0,,True
+2026-12-28,ColourPop,39365678039122,Moon Daisy,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39471147515986,Bright Future Vitamin C Tonic,Default Title,new,,7.5,,15.0,,True
+2026-12-28,ColourPop,39488748978258,Coconut,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,39511659642962,Bring The Heat,Default Title,new,,29.0,,0.0,,True
+2026-12-28,ColourPop,39511695949906,Truth or Bare,Default Title,new,,29.0,,0.0,,True
+2026-12-28,ColourPop,39630547157074,Black,Default Title,new,,5.0,,10.0,,True
+2026-12-28,ColourPop,39665622548562,Of Quartz,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,39694252605522,Smoke 'N Roses Brush Roll,Default Title,new,,39.0,,0.0,,False
+2026-12-28,ColourPop,39707020886098,Feelin' Bubbly,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,39730641207378,By The Rosé,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,39740489072722,La Mesa,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39740795846738,Rooftop Cocktails,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39780556505170,Text Me,Default Title,new,,6.0,,12.0,,True
+2026-12-28,ColourPop,39780558241874,Babycakes,Default Title,new,,6.0,,12.0,,True
+2026-12-28,ColourPop,39789792723026,All Amethyst,Default Title,new,,14.0,,0.0,,False
+2026-12-28,ColourPop,39813372837970,Pretty Fresh Complexion Blending Sponge,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,39893257027666,Hunny Pot,Default Title,new,,16.0,,0.0,,True
+2026-12-28,ColourPop,39934361239634,The Griffith,Default Title,new,,3.5,,7.0,,False
+2026-12-28,ColourPop,39974648971346,Ashton,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39975594688594,Good N Plenty,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39975597736018,Chi Chi,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,39975624573010,Grunge,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39975629094994,Little Tings,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975633518674,"Oh, Behave",Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975641186386,Oh Snap,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975643119698,Parker,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975651180626,Primer,Default Title,new,,8.0,,0.0,,False
+2026-12-28,ColourPop,39975674085458,Sassy,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,39975676837970,Songbird,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975685193810,Toasty,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975686144082,Topanga,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,39975686930514,Trust Me,Default Title,new,,8.0,,0.0,,False
+2026-12-28,ColourPop,39975785431122,After Shock,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,39975785824338,At Twilight,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,39975786643538,Brink,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975786709074,Byron Babe,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975786741842,Cami,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975788281938,Cookie,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975790411858,Grunge,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975790641234,Happy Thoughts,Default Title,new,,8.0,,0.0,,False
+2026-12-28,ColourPop,39975790903378,Heart On,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975791984722,I Heart This,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975792574546,Westie,Default Title,new,,8.0,,0.0,,True
+2026-12-28,ColourPop,39975793459282,Ziggie,Default Title,new,,8.0,,0.0,,False
+2026-12-28,ColourPop,39975795261522,Another Round,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39976229830738,BFF,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976229896274,BFF2,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976230027346,BFF3,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976233336914,Bichette,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976233435218,Bossy,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976233664594,Brink,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976235335762,Bumble,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39976250736722,Hoopty,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39976251883602,Love Bug,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976253816914,Bull Chic,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976254505042,CTRL,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976256405586,Heart On,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976257257554,I Heart This,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976257781842,Shot Clock,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976258043986,Oh Snap,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39976259551314,Pitch,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39976260042834,Starship,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39976261288018,TBH,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39978270818386,Beeper,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39979680792658,Chi Chi,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39979681874002,Field Day,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,39979683971154,Cool BFF,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,39979688853586,Pitch,Default Title,new,,4.0,,8.0,,True
+2026-12-28,ColourPop,40057958137938,In the Nude,Default Title,new,,34.0,,0.0,,True
+2026-12-28,ColourPop,40060004663378,Hot in Here,Default Title,new,,34.0,,0.0,,True
+2026-12-28,ColourPop,40152325095506,All Clear Purifying Serum,Default Title,new,,8.0,,16.0,,True
+2026-12-28,ColourPop,40175334719570,Candy Floss,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40278681157714,Gone Metal,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,40278681354322,Feelin' Toasty,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,40278681419858,Blush Baby,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,40278681452626,Deja Brew,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,40278681518162,Ego Boost,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,40278681550930,Selfie Ready,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,40278681583698,A-List Babe,Default Title,new,,7.0,,14.0,,True
+2026-12-28,ColourPop,40278681616466,Dew Over,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,40278682140754,Woo Me,Default Title,new,,6.0,,12.0,,True
+2026-12-28,ColourPop,40278687907922,Sage The Day,Default Title,new,,14.0,,0.0,,False
+2026-12-28,ColourPop,40310456614994,Dream Much,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,40313197658194,Chain Reaction,Default Title,new,,7.0,,0.0,,True
+2026-12-28,ColourPop,40313197756498,Bounce,Default Title,new,,3.5,,7.0,,True
+2026-12-28,ColourPop,40313206276178,Big Ego,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206308946,No Rest For The Vivid,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206341714,Emo Inside,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206374482,Boo-Kay,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206407250,Hallucinogenius,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206440018,Close To You,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206505554,Field of Fairies,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206538322,Shiny Penny,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206571090,Sage Bundle,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206636626,Buzzy,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206669394,Billionaire,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206702162,Brentwood,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206767698,Duckling,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40313206833234,Super Cool,Default Title,new,,4.5,,9.0,,True
+2026-12-28,ColourPop,40357089607762,Just Cruisin',Default Title,new,,12.0,,0.0,,True
 2026-12-28,ColourPop,41239268393042,Vanilla Kisses,Default Title,removed,16.0,,0.0,,False,
-2026-12-28,ColourPop,41239270424658,Sweet Fantasy,Default Title,removed,74.0,,0.0,,False,
-2026-12-28,ColourPop,41239304110162,Get That Glow,Default Title,removed,28.0,,0.0,,True,
-2026-12-28,ColourPop,41239304994898,Blushing Nude,Default Title,removed,24.0,,0.0,,True,
-2026-12-28,ColourPop,41239308402770,Shimmering Golds,Default Title,removed,23.0,,0.0,,True,
-2026-12-28,ColourPop,41239399497810,Matte Nudes,Default Title,removed,23.0,,0.0,,True,
-2026-12-28,ColourPop,41239399759954,Cool Metallics,Default Title,removed,23.0,,0.0,,False,
-2026-12-28,ColourPop,41239400513618,Vibe Shift,Default Title,removed,34.0,,0.0,,True,
-2026-12-28,ColourPop,41239405625426,Stripped Down,Default Title,removed,10.0,,0.0,,False,
-2026-12-28,ColourPop,41239436296274,Sealed with a Kiss,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41239437082706,Heart Lips,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41239439900754,Perfect Duo,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41239442817106,Double the Trouble,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41239446749266,Metallic Neutrals,Default Title,removed,23.0,,0.0,,True,
-2026-12-28,ColourPop,41239447797842,Big Smooch,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41239448256594,Ultimate Lip Combo,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41239448846418,Lip Service,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41239450157138,Got Pink?,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41239452352594,Essential Neutrals,Default Title,removed,23.0,,0.0,,True,
-2026-12-28,ColourPop,41239453728850,Totally Wicked,Default Title,removed,23.0,,0.0,,True,
-2026-12-28,ColourPop,41241615466578,Vanilla Cake,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41241615499346,Caramel Latte,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41241615532114,Strawberry Milk,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41241615564882,Watermelon Sugar,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41241615597650,Chocolate Milkshake,Default Title,removed,5.0,,10.0,,True,
-2026-12-28,ColourPop,41241615630418,Wild Berry,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41241615663186,Mango Sorbet,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41241615695954,Cherry Glaze,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41273436930130,Set It Up,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41273436962898,Lock It In,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41280713392210,Bronze Glow,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41284488167506,Sweet Treats,Default Title,removed,27.0,,0.0,,True,
-2026-12-28,ColourPop,41290359799890,Fruit Basket,Default Title,removed,27.0,,0.0,,True,
-2026-12-28,ColourPop,41290487988306,Pretty in Pastels,Default Title,removed,27.0,,0.0,,True,
-2026-12-28,ColourPop,41290494902354,Get Rich,Default Title,removed,27.0,,0.0,,True,
-2026-12-28,ColourPop,41291784421458,Pink Pony,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41291784454226,Sugar Donut,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41291784486994,Immediately Yes,Default Title,removed,6.0,,12.0,,True,
-2026-12-28,ColourPop,41319695614034,New Moon,Default Title,removed,25.0,,0.0,,True,
-2026-12-28,ColourPop,41319695646802,It's a Wolf Thing,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41319695679570,We Won't Bite,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,41319695712338,The Volturi,Default Title,removed,9.0,,0.0,,True,
-2026-12-28,ColourPop,41319695745106,Runs with Vampires,Default Title,removed,10.0,,0.0,,True,
-2026-12-28,ColourPop,41319695777874,Wolf Girl,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41319695810642,It's Always Been Him,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41319695843410,Vampire Girl,Default Title,removed,12.0,,0.0,,True,
-2026-12-28,ColourPop,41319695876178,"Bella! Where the Hell Have You Been, Loca?",Default Title,removed,16.0,,0.0,,True,
-2026-12-28,ColourPop,41319697743954,You Can't Trust Vampires,Default Title,removed,16.0,,0.0,,True,
-2026-12-28,ColourPop,41319697776722,Twilight New Moon x ColourPop Full Collection,Default Title,removed,125.0,,0.0,,True,
-2026-12-28,ColourPop,41319697809490,Love Triangle,Default Title,removed,32.0,,0.0,,True,
-2026-12-28,ColourPop,41322694541394,Good Shift,Default Title,removed,20.0,,0.0,,True,
-2026-12-28,ColourPop,41322694672466,Pinky Promise,Default Title,removed,16.0,,0.0,,True,
-2026-12-28,ColourPop,41330792202322,Fair 1,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330792235090,Fair 3,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330792300626,Fair 4,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330848038994,Light 6,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330848071762,Light 7,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330848104530,Light 8,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330848137298,Medium 9,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330848170066,Medium 11,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330848202834,Medium 12,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41330848235602,Medium Dark 13,Default Title,removed,7.0,,14.0,,True,
-2026-12-28,ColourPop,41338671431762,Metallic Mood,Default Title,removed,74.0,,0.0,,False,
-2026-12-28,ColourPop,41341704896594,The Lil Box of Lippie Stix,Default Title,removed,34.0,,0.0,,True,
-2026-12-28,ColourPop,41341705060434,The Lil Box of Lippie Pencils,Default Title,removed,29.0,,0.0,,True,
-2026-12-28,ColourPop,41951802753106,NBD,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,41951802851410,It's Giving,Default Title,removed,8.0,,0.0,,True,
-2026-12-28,ColourPop,41951802916946,Five Stars,Default Title,removed,7.0,,0.0,,True,
-2026-12-28,ColourPop,41951802949714,Double Tap,Default Title,removed,3.5,,7.0,,True,
+2026-12-28,ColourPop,41960775286866,Dream Duo,Default Title,changed,12.0,12.0,0.0,0.0,True,False
+2026-12-28,ColourPop,42808461721682,Rose Latte,Default Title,changed,35.0,35.0,,,True,False
+2026-12-28,ColourPop,42927001862226,Doll Energy,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,42927002517586,Warm and Fuzzy,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,42927002681426,Lilac That,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,42927003435090,Too Cool,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,42927003467858,Girls Night,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,42927003500626,Extra Dirty,Default Title,new,,14.0,,0.0,,True
+2026-12-28,ColourPop,42938854113362,New Years 2027 Mystery Box,Default Title,changed,49.0,49.0,,,True,False
+2026-12-28,Morphe,40486710345800,M302 Medium Paddle Packer Eyeshadow Brush,Default Title,changed,9.0,9.0,,,True,False
+2026-12-28,Morphe,40486710509640,M131 Rounded Paddle Concealer Brush,Default Title,changed,11.0,11.0,,,True,False
+2026-12-28,Morphe,40486711132232,Eye Want It All 7-Piece Eye Brush Set,Default Title,changed,28.0,28.0,,,True,False
+2026-12-28,Morphe,40786513297480,Portrait Mode + Eye Want It All Bundle,Default Title,changed,48.8,48.8,,,True,False
+2026-12-28,Morphe,40790360064072,Ultimate Brush Set,Default Title,changed,84.8,84.8,,,True,False
+2026-12-28,Morphe,41074717556808,Dual-Ended Brush Bundle,Default Title,changed,100.0,90.0,,100.0,True,True
+2026-12-28,Morphe,57657165381704,Pistachio Creamy Blends M111 Triangular Cream & Liquid Foundation Brush,Default Title,new,,16.0,,,,True
+2026-12-28,Morphe,57657165676616,Pistachio Creamy Blends M137 Triangular Concealer Brush,Default Title,new,,11.0,,,,True
+2026-12-28,Morphe,57657165971528,Pistachio Creamy Blends M167 Triangular Powder Brush,Default Title,new,,17.0,,,,True
+2026-12-28,Morphe,57657167020104,Pistachio Creamy Blends 5-Piece Cheek & Eye Brush Set,Default Title,new,,30.0,,,,True
+2026-12-28,Morphe,57657167380552,Pistachio Creamy Blends 5-Piece Travel Brush & Tool Set,Default Title,new,,30.0,,,,True
+2026-12-28,Morphe,57657167511624,Pistachio Creamy Blends Powder Puff Trio,Default Title,new,,15.0,,,,True
+2026-12-28,Morphe,57725531652168,Pistachio Creamy Blends Complete Brush & Tool Collection,Default Title,new,,119.0,,,,True
+2026-12-28,Morphe,57725533552712,Pistachio Creamy Blends Triangular Brush Trio,Default Title,new,,44.0,,,,True
+2026-12-28,Morphe,57725537124424,Pistachio Creamy Blends Routine Refresh Bundle,Default Title,new,,45.0,,,,True
+2026-12-28,Morphe,57725538009160,Pistachio Creamy Blends On-The-Go Bundle,Default Title,new,,55.0,,,,True
+2026-12-28,Morphe,57725539352648,Pistachio Instant Coverage Duo,Cream 1w,new,,23.0,,,,True
+2026-12-28,Morphe,57725539385416,Pistachio Instant Coverage Duo,Porcelain 2c,new,,23.0,,,,True
+2026-12-28,Morphe,57725539418184,Pistachio Instant Coverage Duo,Buff 4c,new,,23.0,,,,True
+2026-12-28,Morphe,57725539450952,Pistachio Instant Coverage Duo,Ivory 3n,new,,23.0,,,,True
+2026-12-28,Morphe,57725539483720,Pistachio Instant Coverage Duo,Beige 6n,new,,23.0,,,,True
+2026-12-28,Morphe,57725539516488,Pistachio Instant Coverage Duo,Sand 5w,new,,23.0,,,,True
+2026-12-28,Morphe,57725539549256,Pistachio Instant Coverage Duo,Golden 7w,new,,23.0,,,,False
+2026-12-28,Morphe,57725539582024,Pistachio Instant Coverage Duo,Honey 8w,new,,23.0,,,,True
+2026-12-28,Morphe,57725539614792,Pistachio Instant Coverage Duo,Cashew 9w,new,,23.0,,,,True
+2026-12-28,Morphe,57725539647560,Pistachio Instant Coverage Duo,Toffee 10c,new,,23.0,,,,True
+2026-12-28,Morphe,57725539680328,Pistachio Instant Coverage Duo,Chestnut 11w,new,,23.0,,,,True
+2026-12-28,Morphe,57725539713096,Pistachio Instant Coverage Duo,Espresso 12w,new,,23.0,,,,True
+2026-12-28,Morphe,57725539745864,Pistachio Instant Coverage Duo,Mocha 13w,new,,23.0,,,,True
+2026-12-28,Morphe,57725539778632,Pistachio Instant Coverage Duo,Truffle 14c,new,,23.0,,,,True
+2026-12-28,Morphe,57725539811400,Pistachio Instant Coverage Duo,Blossom 01,new,,23.0,,,,True
+2026-12-28,Morphe,57725539844168,Pistachio Instant Coverage Duo,Peach 02,new,,23.0,,,,True
+2026-12-28,Morphe,57725539876936,Pistachio Instant Coverage Duo,Papaya 03,new,,23.0,,,,True
+2026-12-28,Morphe,57725539909704,Pistachio Instant Coverage Duo,Cinnamon 04,new,,23.0,,,,True
+2026-12-28,Morphe,57725539942472,Pistachio Instant Coverage Duo,Sandstone 7.5n,new,,23.0,,,,True
+2026-12-28,Morphe,57725539975240,Pistachio Instant Coverage Duo,Sable 9.5n,new,,23.0,,,,True
+2026-12-28,Morphe,57725540008008,Pistachio Instant Coverage Duo,Hazelnut 10.5w,new,,23.0,,,,True
+2026-12-28,Morphe,57725540040776,Pistachio Instant Coverage Duo,Clove 11.25n,new,,23.0,,,,True
+2026-12-28,Morphe,57725540073544,Pistachio Instant Coverage Duo,Sienna 11.5c,new,,23.0,,,,True
+2026-12-28,Morphe,57725540106312,Pistachio Instant Coverage Duo,Cocoa 15n,new,,23.0,,,,True
+2026-12-28,Frank Body,42281823699119,Nourishing Face Wash,Default Title,changed,16.0,16.0,,,True,False
+2026-12-28,Kylie Cosmetics,43927612391666,Velvet Lip Kit,Bare,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927613112562,The Bronze Palette,Default Title,changed,25.6,32.0,32.0,,True,True
+2026-12-28,Kylie Cosmetics,43927613767922,Coconut Body Lotion,Default Title,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,43927613997298,Detangling Hair Brush,Default Title,changed,9.6,12.0,12.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614357746,Gloss Drip,underestimated,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614390514,Gloss Drip,besitos,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614423282,Gloss Drip,stop staring,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614456050,Gloss Drip,match my energy,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614587122,Hair Pins,Default Title,changed,5.6,7.0,7.0,14.0,True,True
+2026-12-28,Kylie Cosmetics,43927614750962,High Gloss,yesss girl,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927614783730,High Gloss,posie k,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614816498,High Gloss,slept on,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614849266,High Gloss,crystal,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614882034,High Gloss,always shining,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927614914802,High Gloss,sugar plum,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927614947570,High Gloss,glamour,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927614980338,High Gloss,sweet,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615013106,High Gloss,you are the sun,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615045874,High Gloss,cupid,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615078642,High Gloss,so cute,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615111410,High Gloss,daddys girl,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927615144178,High Gloss,one in a billion,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615176946,High Gloss,partner in crime,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615209714,High Gloss,literally,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615242482,High Gloss,lost angel,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927615275250,High Gloss,i'm the catch,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615308018,High Gloss,damn gina,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927615340786,High Gloss,like,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615373554,High Gloss,23,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615406322,High Gloss,klear,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927615439090,High Gloss,poppin,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615471858,High Gloss,story of us,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615504626,High Gloss,oh you fancy,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927615537394,High Gloss,candy k,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927615570162,High Gloss,my moon and stars,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615602930,High Gloss,diva,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927615635698,High Gloss,koko k,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,43927615668466,High Gloss,snatched,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,43927615701234,High Gloss,glitz,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927616487666,Hooded Bath Towel,White,changed,24.0,30.0,30.0,,False,False
+2026-12-28,Kylie Cosmetics,43927616520434,Hooded Bath Towel,Pink,changed,24.0,30.0,30.0,,False,False
+2026-12-28,Kylie Cosmetics,43927616553202,Hooded Bath Towel,Blue,changed,24.0,30.0,30.0,,False,False
+2026-12-28,Kylie Cosmetics,43927617339634,Kybrow Brush,Default Title,changed,12.8,16.0,16.0,,True,True
+2026-12-28,Kylie Cosmetics,43927617405170,Kybrow Gel,Default Title,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,43927619240178,Gel Eyeliner Pencil,shimmery grey,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619272946,Gel Eyeliner Pencil,matte grey,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619305714,Gel Eyeliner Pencil,shimmery blue,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619338482,Gel Eyeliner Pencil,matte plum,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619371250,Gel Eyeliner Pencil,shimmery purple,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619404018,Gel Eyeliner Pencil,matte green,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619436786,Gel Eyeliner Pencil,shimmery brown,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619469554,Gel Eyeliner Pencil,matte dark brown,changed,14.4,18.0,18.0,,True,True
+2026-12-28,Kylie Cosmetics,43927619502322,Gel Eyeliner Pencil,matte blue,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619535090,Gel Eyeliner Pencil,matte nude,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619567858,Gel Eyeliner Pencil,shimmery bronze,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619600626,Gel Eyeliner Pencil,shimmery black,changed,14.4,18.0,18.0,,True,True
+2026-12-28,Kylie Cosmetics,43927619666162,Gel Eyeliner Pencil,shimmery gold,changed,14.4,18.0,18.0,,False,False
+2026-12-28,Kylie Cosmetics,43927619698930,Gel Eyeliner Pencil,matte brown,changed,14.4,18.0,18.0,,True,True
+2026-12-28,Kylie Cosmetics,43927619797234,Kyliner Brush Tip Liquid Eyeliner Pen,Default Title,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,43927620190450,Lip & Cheek Glow Balm,doin the most,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927620223218,Lip & Cheek Glow Balm,feelings neutral,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927620255986,Lip & Cheek Glow Balm,off the clock,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927620288754,Lip & Cheek Glow Balm,pink me up,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927620714738,Lip Liner,forever and always,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927620747506,Lip Liner,iced latte,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927620780274,Lip Liner,handbag ho,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927620813042,Lip Liner,beau,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927620845810,Lip Liner,hot chai,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927620878578,Lip Liner,coconut,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,43927620911346,Lip Liner,caramel,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,43927620944114,Lip Liner,give me a kiss,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927620976882,Lip Liner,souffle,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621435634,Loofah,Default Title,changed,3.2,4.0,4.0,,True,True
+2026-12-28,Kylie Cosmetics,43927621566706,Makeup Sponge,Default Title,changed,12.0,15.0,15.0,,True,True
+2026-12-28,Kylie Cosmetics,43927621599474,Matte Lip Kit,baddie,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621632242,Matte Lip Kit,brown sugar,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621665010,Matte Lip Kit,leo,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621697778,Matte Lip Kit,show off,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621730546,Matte Lip Kit,posie k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927621763314,Matte Lip Kit,dolce k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927621796082,Matte Lip Kit,clove,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621828850,Matte Lip Kit,bad lil thing,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621861618,Matte Lip Kit,boss,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621894386,Matte Lip Kit,snow way bae,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927621927154,Matte Lip Kit,head over heels,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621959922,Matte Lip Kit,hollyberry,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927621992690,Matte Lip Kit,one wish,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622025458,Matte Lip Kit,exposed,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622058226,Matte Lip Kit,queen,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622090994,Matte Lip Kit,kristen,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622156530,Matte Lip Kit,ginger,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622189298,Matte Lip Kit,candy k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622222066,Matte Lip Kit,22,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622254834,Matte Lip Kit,valentine,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622287602,Matte Lip Kit,angel,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622320370,Matte Lip Kit,autumn,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622353138,Matte Lip Kit,sweater weather,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622385906,Matte Lip Kit,bite me,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622418674,Matte Lip Kit,no sleep,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622484210,Matte Lip Kit,maliboo,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622516978,Matte Lip Kit,mary jo k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622549746,Matte Lip Kit,tipsy,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622582514,Matte Lip Kit,twenty,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622615282,Matte Lip Kit,extraordinary,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622648050,Matte Lip Kit,victoria,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622680818,Matte Lip Kit,true brown k,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622713586,Matte Lip Kit,dirty peach,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622746354,Matte Lip Kit,kylie,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622779122,Matte Lip Kit,Kylie Friday,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622844658,Matte Liquid Lipstick,built to last,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622877426,Matte Liquid Lipstick,candy k,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622910194,Matte Liquid Lipstick,not in the mood,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927622942962,Matte Liquid Lipstick,kristen,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927622975730,Matte Liquid Lipstick,bunny,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927623008498,Matte Liquid Lipstick,queen,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623041266,Matte Liquid Lipstick,koko k,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623074034,Matte Liquid Lipstick,ginger,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927623106802,Matte Liquid Lipstick,allergic to bullsh*t,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623139570,Matte Liquid Lipstick,22,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623172338,Matte Liquid Lipstick,a moment,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623205106,Matte Liquid Lipstick,on brand,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623237874,Matte Liquid Lipstick,clove,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623303410,Matte Liquid Lipstick,commando,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623336178,Matte Liquid Lipstick,maliboo,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623368946,Matte Liquid Lipstick,clap back,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623401714,Matte Liquid Lipstick,twenty,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623434482,Matte Liquid Lipstick,bare,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623467250,Matte Liquid Lipstick,high maintenance,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623500018,Matte Liquid Lipstick,dolce k,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623532786,Matte Liquid Lipstick,autumn,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623565554,Matte Liquid Lipstick,apricot,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623598322,Matte Liquid Lipstick,head over heels,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623631090,Matte Liquid Lipstick,brown sugar,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623663858,Matte Liquid Lipstick,baby girl,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623696626,Matte Liquid Lipstick,call me,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623729394,Matte Liquid Lipstick,khlo$,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927623762162,Matte Liquid Lipstick,angel,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927623794930,Matte Liquid Lipstick,dirty peach,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623827698,Matte Liquid Lipstick,posie k,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927623860466,Matte Liquid Lipstick,almost ready,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927623893234,Matte Liquid Lipstick,another day another nude,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623926002,Matte Liquid Lipstick,love bite,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623958770,Matte Liquid Lipstick,hazel,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927623991538,Matte Liquid Lipstick,boujee,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624024306,Matte Liquid Lipstick,one wish,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624057074,Matte Liquid Lipstick,wish you were here,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624548594,Pencil Sharpener,Default Title,changed,4.8,6.0,6.0,,True,True
+2026-12-28,Kylie Cosmetics,43927624646898,Pressed Blush Powder,pink dreams,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624679666,Pressed Blush Powder,kitten baby,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624712434,Pressed Blush Powder,rosy,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624777970,Pressed Blush Powder,crush,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624810738,Pressed Blush Powder,we're going shopping,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624843506,Pressed Blush Powder,close to perfect,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624876274,Pressed Blush Powder,pink power,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,43927624909042,Pressed Blush Powder,winter kissed,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927624941810,Pressed Blush Powder,baddie on the block,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927624974578,Pressed Bronzing Powder,almond,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625007346,Pressed Bronzing Powder,toasty,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625072882,Pressed Bronzing Powder,khaki,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625105650,Pressed Bronzing Powder,tawny mami,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625138418,Pressed Bronzing Powder,tequila tan,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625695474,Setting Powder,soft pink,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625728242,Setting Powder,deep dark,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625761010,Setting Powder,dark,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625793778,Setting Powder,yellow,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,43927625826546,Setting Powder,beige,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,43927625859314,Setting Powder,translucent - old,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,43927626809586,Vanilla Milk Toner,Default Title,changed,18.4,23.0,23.0,,False,False
+2026-12-28,Kylie Cosmetics,44103761133810,Velvet Lip Kit,Charm,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,44109877149938,Velvet Lip Kit,Party Girl,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,44109902938354,Velvet Lip Kit,Red Velvet,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,44109903692018,Velvet Lip Kit,Posie K,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,44109989216498,Velvet Lip Kit,Say No More,changed,28.0,35.0,35.0,,False,False
+2026-12-28,Kylie Cosmetics,44110031651058,Velvet Lip Kit,Harmony,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,44218204979442,Lip Oil Duo,Default Title,changed,39.0,45.0,50.0,50.0,True,True
+2026-12-28,Kylie Cosmetics,44379326906610,Kylash Volume Mascara,black,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,44379332051186,Mini Kylash Volume Mascara,Default Title,changed,10.4,13.0,13.0,,True,True
+2026-12-28,Kylie Cosmetics,44493630865650,Tinted Butter Balm,Kylie,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44493630898418,Tinted Butter Balm,She's Lovely,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44493630931186,Tinted Butter Balm,Pink Me Up At 8,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44493630963954,Tinted Butter Balm,Moving On,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44493630996722,Tinted Butter Balm,Love That 4 U,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44493631029490,Tinted Butter Balm,That's Tea,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44515514351858,Plumping Gloss,Rosé and Chill,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44515514384626,Plumping Gloss,Not Your Bae,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44515514417394,Plumping Gloss,Bubbly,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44515514450162,Plumping Gloss,Curve Him,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44515514482930,Plumping Gloss,Moody Queen,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44515514515698,Plumping Gloss,On Neutral,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44544332595442,The Classic Matte Palette,Default Title,changed,25.6,32.0,32.0,,False,False
+2026-12-28,Kylie Cosmetics,44577240088818,High Gloss,kylie,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44577388658930,High Gloss,gorgeous girls,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,44577389412594,High Gloss,dolce k,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44577394753778,High Gloss,been about u,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,44577395343602,High Gloss,mary jo k,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44577397801202,High Gloss,mauve mode,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,44607108022514,Gloss Drip,fall in love,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44607108055282,Gloss Drip,playfully pink,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44607108088050,Gloss Drip,sweet like hunny,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,44629419000050,Lip Oil,strawberry,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,44629419032818,Lip Oil,passion fruit,changed,20.0,25.0,25.0,,False,False
+2026-12-28,Kylie Cosmetics,44629419065586,Lip Oil,pomegranate,changed,20.0,25.0,25.0,,False,False
+2026-12-28,Kylie Cosmetics,44652995772658,Concealer Brush 02,Default Title,changed,18.4,23.0,23.0,,True,True
+2026-12-28,Kylie Cosmetics,44652995805426,Power Plush Longwear Concealer,7WN,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652995838194,Power Plush Longwear Concealer,9.5N,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,44652995870962,Power Plush Longwear Concealer,9.5WN,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652995903730,Power Plush Longwear Concealer,10WN,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652995936498,Power Plush Longwear Concealer,6.5N,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,44652995969266,Power Plush Longwear Concealer,5.5WN,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996002034,Power Plush Longwear Concealer,9.5C,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996034802,Power Plush Longwear Concealer,2N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996067570,Power Plush Longwear Concealer,3.5N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996100338,Power Plush Longwear Concealer,8C,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996133106,Power Plush Longwear Concealer,7.5W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996165874,Power Plush Longwear Concealer,4C,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996198642,Power Plush Longwear Concealer,1N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996231410,Power Plush Longwear Concealer,10N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996264178,Power Plush Longwear Concealer,8N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996296946,Power Plush Longwear Concealer,4.5C,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996329714,Power Plush Longwear Concealer,5W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996362482,Power Plush Longwear Concealer,4WN,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996395250,Power Plush Longwear Concealer,2W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996428018,Power Plush Longwear Concealer,7C,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,44652996460786,Power Plush Longwear Concealer,10C,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,44652996493554,Power Plush Longwear Concealer,1C,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996526322,Power Plush Longwear Concealer,1W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996559090,Power Plush Longwear Concealer,6N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996591858,Power Plush Longwear Concealer,5WN,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996624626,Power Plush Longwear Concealer,4W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996657394,Power Plush Longwear Concealer,5N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996690162,Power Plush Longwear Concealer,7W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996722930,Power Plush Longwear Concealer,1.5W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996755698,Power Plush Longwear Concealer,3C,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996788466,Power Plush Longwear Concealer,7.5WN,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996821234,Power Plush Longwear Concealer,9W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996854002,Power Plush Longwear Concealer,2.5N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996886770,Power Plush Longwear Concealer,4.5WN,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996919538,Power Plush Longwear Concealer,6W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996952306,Power Plush Longwear Concealer,2C,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652996985074,Power Plush Longwear Concealer,7N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652997017842,Power Plush Longwear Concealer,9.5W,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652997050610,Power Plush Longwear Concealer,3N,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44652997083378,Power Plush Longwear Concealer,6C,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,44661615689970,Mini Matte Lip Kit,Default Title,changed,16.0,20.0,20.0,,True,True
+2026-12-28,Kylie Cosmetics,44848583606514,Lip & Cheek Glow Balm,comes in cherry,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,44848583639282,Lip & Cheek Glow Balm,moody energy,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,44848583704818,Lip & Cheek Glow Balm,way to glow,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,44848583737586,Lip & Cheek Glow Balm,mellow berry,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,44848583770354,Lip & Cheek Glow Balm,haute pink,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653509362,Precision Pout Lip Liner,smitten,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653542130,Precision Pout Lip Liner,coconut 2.0,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653574898,Precision Pout Lip Liner,lure,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653607666,Precision Pout Lip Liner,cappuccino,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653640434,Precision Pout Lip Liner,stone,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653673202,Precision Pout Lip Liner,comes naturally,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653705970,Precision Pout Lip Liner,cocoa,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653738738,Precision Pout Lip Liner,cinnamon,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653771506,Precision Pout Lip Liner,saturn,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44851653804274,Precision Pout Lip Liner,sultry,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735700210,Foundation Brush 01,Default Title,changed,25.6,32.0,32.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735732978,Power Plush Longwear Foundation,8.5WN,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735765746,Power Plush Longwear Foundation,8W,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735798514,Power Plush Longwear Foundation,10.5N,changed,28.8,36.0,36.0,,False,False
+2026-12-28,Kylie Cosmetics,44854735831282,Power Plush Longwear Foundation,1N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735864050,Power Plush Longwear Foundation,8.5C,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735896818,Power Plush Longwear Foundation,4.5C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735929586,Power Plush Longwear Foundation,6.5N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735962354,Power Plush Longwear Foundation,9.5WN,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854735995122,Power Plush Longwear Foundation,2.5N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736027890,Power Plush Longwear Foundation,1C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736060658,Power Plush Longwear Foundation,9WN,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736093426,Power Plush Longwear Foundation,3N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736126194,Power Plush Longwear Foundation,7.5W,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736158962,Power Plush Longwear Foundation,2.5W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736191730,Power Plush Longwear Foundation,5WN,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736224498,Power Plush Longwear Foundation,6.5W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736257266,Power Plush Longwear Foundation,5N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736290034,Power Plush Longwear Foundation,8WN,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736322802,Power Plush Longwear Foundation,5W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736355570,Power Plush Longwear Foundation,1W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736388338,Power Plush Longwear Foundation,4N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736421106,Power Plush Longwear Foundation,1.5W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736453874,Power Plush Longwear Foundation,3.5W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736486642,Power Plush Longwear Foundation,10N,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736519410,Power Plush Longwear Foundation,9.5W,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736552178,Power Plush Longwear Foundation,7N,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736584946,Power Plush Longwear Foundation,9.5C,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736617714,Power Plush Longwear Foundation,6W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736650482,Power Plush Longwear Foundation,9W,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736683250,Power Plush Longwear Foundation,4.5W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736716018,Power Plush Longwear Foundation,5.5W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736748786,Power Plush Longwear Foundation,2C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736781554,Power Plush Longwear Foundation,2W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736847090,Power Plush Longwear Foundation,3W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736879858,Power Plush Longwear Foundation,3C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736912626,Power Plush Longwear Foundation,10C,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736945394,Power Plush Longwear Foundation,7.5C,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,44854736978162,Power Plush Longwear Foundation,7W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854737010930,Power Plush Longwear Foundation,6C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854737043698,Power Plush Longwear Foundation,4C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,44854764110066,Lip Butter,vanilla caramel,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,44965021810930,Setting Spray,Default Title,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,45096469037298,Power Plush Foundation & Concealer Duo,Default Title,changed,51.48,59.4,66.0,66.0,True,True
+2026-12-28,Kylie Cosmetics,45096488272114,Power Plush Foundation Trio,Default Title,changed,76.44,88.2,98.0,98.0,True,True
+2026-12-28,Kylie Cosmetics,45096495481074,Concealer & Foundation Brush Duo,Default Title,changed,42.9,49.5,55.0,55.0,True,True
+2026-12-28,Kylie Cosmetics,45099881562354,Power Plush Foundation & Brush Duo,Default Title,changed,54.6,63.0,70.0,70.0,True,True
+2026-12-28,Kylie Cosmetics,45099883299058,Power Plush Concealer & Brush Duo,Default Title,changed,39.78,45.9,51.0,51.0,True,True
+2026-12-28,Kylie Cosmetics,45150566383858,Powder Blush Stick,never too much,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,45150566416626,Powder Blush Stick,play for keeps,changed,20.8,26.0,26.0,,False,False
+2026-12-28,Kylie Cosmetics,45150566449394,Powder Blush Stick,make him blush,changed,20.8,26.0,26.0,,False,False
+2026-12-28,Kylie Cosmetics,45150566482162,Powder Blush Stick,meet there,changed,20.8,26.0,26.0,,False,False
+2026-12-28,Kylie Cosmetics,45150566514930,Powder Blush Stick,breakfast in bed,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,45167939322098,Mini Wisp Lash Mascara,Default Title,changed,10.4,13.0,13.0,,True,True
+2026-12-28,Kylie Cosmetics,45167939354866,Wisp Lash Mascara,Default Title,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,45209495372018,Supple Kiss Lip Glaze,lover girl,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,45209495404786,Supple Kiss Lip Glaze,rose bloom,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,45209495437554,Supple Kiss Lip Glaze,like magic,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,45209495470322,Supple Kiss Lip Glaze,lovable,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,45209495503090,Supple Kiss Lip Glaze,nude kiss,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,45209495535858,Supple Kiss Lip Glaze,all yours,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,45256526528754,Lip Butter & Precision Pout Lip Liner Duo,Default Title,new,,36.0,,40.0,,True
+2026-12-28,Kylie Cosmetics,45275805974770,Powder Blush Stick,hey sugar,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46061752615154,Supple Kiss Lip Glaze & Precision Pout Lip Liner Duo,Default Title,new,,36.0,,40.0,,True
+2026-12-28,Kylie Cosmetics,46141202170098,Glow Balm & Lip Butter Duo,Default Title,new,,38.7,,43.0,,True
+2026-12-28,Kylie Cosmetics,46141211771122,Tinted Butter Balm & Precision Pout Lip Liner Duo,Default Title,new,,36.0,,40.0,,True
+2026-12-28,Kylie Cosmetics,46201967902962,Skin Tint Brush 03,Default Title,changed,23.2,29.0,29.0,,True,True
+2026-12-28,Kylie Cosmetics,46202367312114,Face Brush Trio,Default Title,changed,65.52,75.6,84.0,84.0,True,True
+2026-12-28,Kylie Cosmetics,46326964060402,Transformative Lip Tint,pretty plum,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46326964093170,Transformative Lip Tint,always rosy,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46601157050610,Lip & Cheek Blush Tint,all things pink,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46601157083378,Lip & Cheek Blush Tint,summer feeling,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46601157116146,Lip & Cheek Blush Tint,pretty in neutral,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46601157148914,Lip & Cheek Blush Tint,glow away,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46601157181682,Lip & Cheek Blush Tint,she's it,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46601157214450,Lip & Cheek Blush Tint,dazed,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46684126216434,Lip Oil Gift Set,Default Title,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,46721447690482,Lip Oil,chocolate cookie,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,46721447723250,Lip Oil,crème brûlée,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,46721447756018,Lip Oil,hazelnut crème,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,46729513894130,Lip Oil Desserts PR Box,Default Title,changed,75.2,94.0,94.0,,True,True
+2026-12-28,Kylie Cosmetics,46793745891570,Plumping Powder Matte Lip,chocolate teddy,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,46793745924338,Plumping Powder Matte Lip,sweet talk,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,46793745957106,Plumping Powder Matte Lip,unexpected,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,46793745989874,Plumping Powder Matte Lip,nude mood,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,46793746022642,Plumping Powder Matte Lip,craving cherry,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,46793746055410,Plumping Powder Matte Lip,love letter,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,46793746088178,Plumping Powder Matte Lip,special energy,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,46793746120946,Plumping Powder Matte Lip,girl's girl,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,46793752576242,Plumping Lip Liner,toffee,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,46793752609010,Plumping Lip Liner,coconut,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,46793752641778,Plumping Lip Liner,pecan,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,46793752674546,Plumping Lip Liner,iced latte,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,46793752707314,Plumping Lip Liner,risky rose,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,46793752740082,Plumping Lip Liner,kylie,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,46827698487538,Plumping Gloss & Lip Liner Duo,Default Title,changed,31.2,36.0,40.0,40.0,True,True
+2026-12-28,Kylie Cosmetics,46827712315634,Plumping Powder Matte Lip & Lip Liner Duo,Default Title,changed,31.98,36.9,41.0,41.0,True,True
+2026-12-28,Kylie Cosmetics,46923087806706,Transformative Lip Tint,black cherry,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,46923324260594,Gloss Drip,soft spoken,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,46923324293362,Gloss Drip,cranberry craze,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,46923324326130,Gloss Drip,wine kisses,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,46923336319218,Precision Pout Lip Liner,maple,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,46923336351986,Precision Pout Lip Liner,mauve muse,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,47015816921330,Natural Blur Powder Foundation,2N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015816954098,Natural Blur Powder Foundation,1C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015816986866,Natural Blur Powder Foundation,2WN,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817019634,Natural Blur Powder Foundation,8W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817052402,Natural Blur Powder Foundation,9N,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817085170,Natural Blur Powder Foundation,6N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817117938,Natural Blur Powder Foundation,1N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817150706,Natural Blur Powder Foundation,2C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817183474,Natural Blur Powder Foundation,9C,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817216242,Natural Blur Powder Foundation,3W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817249010,Natural Blur Powder Foundation,8C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817281778,Natural Blur Powder Foundation,8WN,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817314546,Natural Blur Powder Foundation,1W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817347314,Natural Blur Powder Foundation,5C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817380082,Natural Blur Powder Foundation,7W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817412850,Natural Blur Powder Foundation,9WN,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817445618,Natural Blur Powder Foundation,5N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817478386,Natural Blur Powder Foundation,8N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817511154,Natural Blur Powder Foundation,10.5N,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817543922,Natural Blur Powder Foundation,3WN,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817576690,Natural Blur Powder Foundation,6W,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817609458,Natural Blur Powder Foundation,3C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817642226,Natural Blur Powder Foundation,7C,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817674994,Natural Blur Powder Foundation,5WN,changed,30.4,38.0,38.0,,False,False
+2026-12-28,Kylie Cosmetics,47015817707762,Natural Blur Powder Foundation,4C,changed,30.4,38.0,38.0,,False,False
+2026-12-28,Kylie Cosmetics,47015817740530,Natural Blur Powder Foundation,10N,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817773298,Natural Blur Powder Foundation,4WN,changed,30.4,38.0,38.0,,False,False
+2026-12-28,Kylie Cosmetics,47015817806066,Natural Blur Powder Foundation,6WN,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817838834,Natural Blur Powder Foundation,10WN,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,47015817871602,Natural Blur Powder Foundation,3N,changed,30.4,38.0,38.0,,True,True
+2026-12-28,Kylie Cosmetics,47129303449842,Natural Blur Powder Foundation & Power Plush Concealer Duo,Default Title,changed,51.48,59.4,66.0,66.0,True,True
+2026-12-28,Kylie Cosmetics,47211955454194,Cosmic Kylie Jenner 2.0 Eau de Parfum,100ml,changed,68.0,85.0,85.0,,True,True
+2026-12-28,Kylie Cosmetics,47211955486962,Cosmic Kylie Jenner 2.0 Eau de Parfum,50ml,changed,52.0,65.0,65.0,,False,False
+2026-12-28,Kylie Cosmetics,47211955519730,Cosmic Kylie Jenner 2.0 Eau de Parfum,30ml,changed,44.0,55.0,55.0,,True,True
+2026-12-28,Kylie Cosmetics,47211955552498,Cosmic Kylie Jenner 2.0 Eau de Parfum Pen Spray,Default Title,changed,23.2,29.0,29.0,,True,True
+2026-12-28,Kylie Cosmetics,47212184305906,Cosmic Kylie Jenner 2.0 30ml & Pen Spray Duo,Default Title,changed,65.52,75.6,84.0,84.0,True,True
+2026-12-28,Kylie Cosmetics,47212195152114,Cosmic Kylie Jenner 2.0 100ml & Pen Spray Duo,Default Title,changed,88.92,102.6,114.0,114.0,True,True
+2026-12-28,Kylie Cosmetics,47264276054258,Lip Butter,toasted marshmallow,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47402663706866,Tinted Butter Balm,Honey,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47402663739634,Tinted Butter Balm,Mocha Kiss,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47402663772402,Tinted Butter Balm,Angel Cake,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47402663805170,Tinted Butter Balm,Spiced,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47484619981042,Hybrid Blush,pink please,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47484620013810,Hybrid Blush,petal,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47484620046578,Hybrid Blush,slow jam,changed,17.6,22.0,22.0,,False,False
+2026-12-28,Kylie Cosmetics,47484620079346,Hybrid Blush,summer sorbet,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47484620112114,Hybrid Blush,cheeky mood,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47484620144882,Hybrid Blush,winter kissed 2.0,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47484620177650,Hybrid Blush,ladybug,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47484620210418,Hybrid Blush,sienna,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47542075392242,Hybrid Blush & Lip Butter Duo,Default Title,new,,38.7,,43.0,,True
+2026-12-28,Kylie Cosmetics,47551460147442,Glossy Lip Kit,dolce k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,47551460180210,Glossy Lip Kit,coconut 2.0,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,47551460212978,Glossy Lip Kit,comes naturally,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,47551460245746,Glossy Lip Kit,espresso,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,47551460278514,Glossy Lip Kit,candy pink,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,47551460311282,Glossy Lip Kit,kylie,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,47551520047346,Dewy Balm Stick,solar glow,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,47551520080114,Dewy Balm Stick,lunar sky,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,47551520112882,Dewy Balm Stick,peach sun,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,47551520145650,Dewy Balm Stick,rose dusk,changed,22.4,28.0,28.0,,False,False
+2026-12-28,Kylie Cosmetics,47627690639602,Supple Kiss Lip Glaze,sunburst,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47627690672370,Supple Kiss Lip Glaze,pink ice,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47627690705138,Supple Kiss Lip Glaze,moonstruck,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,47627690737906,Supple Kiss Lip Glaze,rosy ray,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47644866576626,Glossy Lip Kit & Hybrid Blush Duo,Default Title,changed,44.46,51.3,57.0,57.0,True,True
+2026-12-28,Kylie Cosmetics,47729141547250,Lip Butter,peach mango,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,47779210985714,Kylash Volume Mascara,true brown,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,47823905063154,Lip Oil,watermelon,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,47856869507314,Eyeshadow Crease Blending Brush 08,Default Title,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47856870686962,Eyeshadow Shader Brush 06,Default Title,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47856871801074,Eyeshadow Packing Brush 09,Default Title,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47856874815730,Eyeshadow All-Over Blending Brush 07,Default Title,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,47856899588338,Eyeshadow Brush Bundle,Default Title,changed,68.64,79.2,88.0,88.0,True,True
+2026-12-28,Kylie Cosmetics,47856917905650,Blush Duo Gift Set,Default Title,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,47857760567538,Tinted Butter Balm Trio Gift Set,Default Title,changed,32.0,40.0,40.0,,True,True
+2026-12-28,Kylie Cosmetics,47857856512242,Lip Butter Duo Gift Set,Default Title,changed,25.6,32.0,32.0,,True,True
+2026-12-28,Kylie Cosmetics,47857878630642,Lip Liner & Lip Oil Duo Gift Set,Default Title,changed,25.6,32.0,32.0,,True,True
+2026-12-28,Kylie Cosmetics,47858272895218,Makeup Brush Collection,Default Title,changed,153.66,177.3,197.0,197.0,True,True
+2026-12-28,Kylie Cosmetics,47886120648946,Matte Lip Kit,koko k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,47893552595186,Vanilla Dew Hair & Body Mist,236ml,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,47893552627954,Caramel Cloud Hair & Body Mist,236ml,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,47893552660722,Sweet Éclair Hair & Body Mist,236ml,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,47893557706994,Hair & Body Mist Trio,Default Title,changed,65.52,75.6,84.0,84.0,True,True
+2026-12-28,Kylie Cosmetics,47980086395122,Blush Brush 04,Default Title,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,47980353257714,Hybrid Blush & Brush Duo,Default Title,changed,36.66,42.3,47.0,47.0,True,True
+2026-12-28,Kylie Cosmetics,47980353454322,Pressed Blush Powder & Brush Duo,Default Title,changed,36.66,42.3,47.0,47.0,True,True
+2026-12-28,Kylie Cosmetics,48003570696434,The King Kylie Eyeshadow Palette,Default Title,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,48003575578866,King Kylie Loose Powder Highlighter,Default Title,changed,20.8,26.0,26.0,,True,True
+2026-12-28,Kylie Cosmetics,48003594092786,King Kylie Matte Lip Kit,kylie jenner lips,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,48003594125554,King Kylie Matte Lip Kit,true brown k,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,48003594158322,King Kylie Matte Lip Kit,dead of knight,changed,28.8,36.0,36.0,,True,True
+2026-12-28,Kylie Cosmetics,48003594191090,King Kylie Matte Lip Kit,a decade,changed,28.8,36.0,36.0,,False,False
+2026-12-28,Kylie Cosmetics,48003595272434,King Kylie Supple Kiss Lip Glaze,like,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,48003595305202,King Kylie Supple Kiss Lip Glaze,she's back,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,48003595337970,King Kylie Supple Kiss Lip Glaze,literally,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,48018059231474,King Kylie Palette + Matte Lip Kit Duo,Default Title,changed,55.38,63.9,71.0,71.0,True,True
+2026-12-28,Kylie Cosmetics,48399747481842,Matte Lip Kit,bare,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,48402678644978,Gel Eyeliner Pencil,matte black,changed,14.4,18.0,18.0,,True,True
+2026-12-28,Kylie Cosmetics,48679513751794,Matte Lip Kit,better not pout,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,48685504168178,Lip Oil,coconut,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,48694627729650,Lip Butter,pomegranate,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,48702435492082,Lip Sculpt & Diffuse Brush 10,Default Title,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,48713522086130,Lip Butter Bundle,Default Title,new,,113.4,,126.0,,True
+2026-12-28,Kylie Cosmetics,48741122834674,Precision Pout Lip Liner,moody nude,changed,15.2,19.0,19.0,,False,False
+2026-12-28,Kylie Cosmetics,48741122867442,Precision Pout Lip Liner,cool nude,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,48741122900210,Precision Pout Lip Liner,chill brown,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,48741122932978,Precision Pout Lip Liner,something greige,changed,15.2,19.0,19.0,,True,True
+2026-12-28,Kylie Cosmetics,48741204066546,Lip Butter,butter cake,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,48767494717682,Kylie Lips Pink Travel Case,Default Title,changed,21.6,27.0,27.0,,True,True
+2026-12-28,Kylie Cosmetics,48844296650994,Matte Liquid Lipstick,mary jo k,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,48947267076338,Vanilla Dew Hair & Body Mist,100ml,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,48947290767602,Caramel Cloud Hair & Body Mist,100ml,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,48947647185138,Sweet Éclair Hair & Body Mist,100ml,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,49065521021170,Coconut Water Lip Stain,pink taffy,changed,19.2,24.0,24.0,,False,False
+2026-12-28,Kylie Cosmetics,49065521053938,Coconut Water Lip Stain,cherry burst,changed,19.2,24.0,24.0,,True,True
+2026-12-28,Kylie Cosmetics,49065521086706,Coconut Water Lip Stain,sugar cone,changed,19.2,24.0,24.0,,True,True
+2026-12-28,Kylie Cosmetics,49065521119474,Coconut Water Lip Stain,butterscotch,changed,19.2,24.0,24.0,,True,True
+2026-12-28,Kylie Cosmetics,49065521152242,Coconut Water Lip Stain,blossom,changed,19.2,24.0,24.0,,True,True
+2026-12-28,Kylie Cosmetics,49065531605234,Cloud Balm,tinted,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,49065531638002,Cloud Balm,clear,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Kylie Cosmetics,49159890338034,Coconut Water Lip Stain & Precision Pout Lip Liner Duo,Default Title,new,,38.7,,43.0,,True
+2026-12-28,Kylie Cosmetics,49159916093682,Cloud Balm Duo,Default Title,changed,32.76,37.8,42.0,42.0,True,True
+2026-12-28,Kylie Cosmetics,49159922122994,Coconut Water Lip Stain Bundle,Default Title,changed,93.6,108.0,120.0,120.0,True,True
+2026-12-28,Kylie Cosmetics,49459113984242,Plumping Matte Lip Kit,dolce k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,49459114017010,Plumping Matte Lip Kit,candy k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,49459114049778,Plumping Matte Lip Kit,true brown k,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,49459114082546,Plumping Matte Lip Kit,kylie,changed,28.0,35.0,35.0,,True,True
+2026-12-28,Kylie Cosmetics,49617363534066,Lip Butter,watermelon,changed,16.8,21.0,21.0,,True,True
+2026-12-28,Kylie Cosmetics,49655064133874,Precise Sculpting Complexion Brush 05,Default Title,changed,20.0,25.0,25.0,,True,True
+2026-12-28,Kylie Cosmetics,49655092805874,Supple Glaze Hydrating Primer,Default Title,changed,23.2,29.0,29.0,,True,True
+2026-12-28,Kylie Cosmetics,49659589361906,Natural Blur Brightening Powder,deep peach,changed,19.2,24.0,24.0,,True,True
+2026-12-28,Kylie Cosmetics,49659589394674,Natural Blur Brightening Powder,translucent,changed,19.2,24.0,24.0,,True,True
+2026-12-28,Kylie Cosmetics,49659589427442,Natural Blur Brightening Powder,soft pink,changed,19.2,24.0,24.0,,True,True
+2026-12-28,Kylie Cosmetics,49659589460210,Natural Blur Brightening Powder,banana yellow,changed,19.2,24.0,24.0,,True,True
+2026-12-28,Kylie Cosmetics,49667608936690,Complexion Essentials Trio,Default Title,changed,60.84,70.2,78.0,78.0,True,True
+2026-12-28,Kylie Cosmetics,49667622568178,Brightening Powder & Brush Duo,Default Title,changed,38.22,44.1,49.0,49.0,True,True
+2026-12-28,Kylie Cosmetics,49919436128498,Pressed Bronzing Powder,tanned and gorgeous,changed,17.6,22.0,22.0,,True,True
+2026-12-28,Kylie Cosmetics,50020903649522,Lip Liner & Lip Butter Duo Gift Set,Default Title,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,50020919476466,Hybrid Blush & Supple Kiss Duo Gift Set,Default Title,changed,24.0,30.0,30.0,,True,False
+2026-12-28,Kylie Cosmetics,50020935074034,Kylash Volume Mascara Duo Gift Set,Default Title,changed,27.2,34.0,34.0,,True,True
+2026-12-28,Kylie Cosmetics,67601035690226,Setting Powder,translucent,changed,22.4,28.0,28.0,,True,True
+2026-12-28,Kylie Cosmetics,70040952865010,Lip Butter,peaches n cream,changed,16.8,21.0,21.0,,False,False
+2026-12-28,Fenty Beauty,35110453837869,CLF 3-Piece Makeup Bag,Default Title,new,,45.0,,,,True
+2026-12-28,Fenty Beauty,35110454460461,Hydra Vizor Refill Invisible Moisturizer Broad Spectrum Spf 30 Sunscreen with Niacinamide + Kalahari Melon,US,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110454493229,Hydra Vizor Refill Invisible Moisturizer SPF 30 with Niacinamide + Kalahari Melon — EU,EU,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110454722605,Hydra Vizor Invisible Moisturizer Broad Spectrum SPF 30 Sunscreen with Niacinamide + Kalahari Melon,Standard / US,new,,45.0,,,,True
+2026-12-28,Fenty Beauty,35110454755373,Hydra Vizor Invisible Moisturizer SPF 30 with Niacinamide + Kalahari Melon — EU,EU,new,,45.0,,,,True
+2026-12-28,Fenty Beauty,35110455377965,Stunna Lip Paint Longwear Fluid Lip Color — Underdawg,Underdawg,new,,29.0,,,,False
+2026-12-28,Fenty Beauty,35110457737261,Gloss Bomb Universal Lip Luminizer — Glass Slipper,Glass Slipper / Standard,new,,23.0,,0.0,,True
+2026-12-28,Fenty Beauty,35110457901101,Killawatt Freestyle Highlighter — Ruby Richez,RUBY RICHEZ,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,35110457966637,Slip Shine Sheer Shiny Lipstick — Quartz Candy,QUARTZ CANDY,new,,26.0,,,,False
+2026-12-28,Fenty Beauty,35110457999405,Slip Shine Sheer Shiny Lipstick — Retro Rose,RETRO ROSE,new,,26.0,,,,False
+2026-12-28,Fenty Beauty,35110458032173,Slip Shine Sheer Shiny Lipstick — Vamps Who Brunch,VAMPS WHO BRUNCH,new,,26.0,,,,False
+2026-12-28,Fenty Beauty,35110458097709,Slip Shine Sheer Shiny Lipstick — Cookies & Cocoa,COOKIES & COCOA,new,,26.0,,,,False
+2026-12-28,Fenty Beauty,35110458130477,Slip Shine Sheer Shiny Lipstick — Bubble Rum,BUBBLE RUM,new,,26.0,,,,False
+2026-12-28,Fenty Beauty,35110458228781,Slip Shine Sheer Shiny Lipstick — Goji Gang,GOJI GANG,new,,26.0,,,,False
+2026-12-28,Fenty Beauty,35110458294317,Slip Shine Sheer Shiny Lipstick — Glazed,GLAZED,new,,26.0,,,,False
+2026-12-28,Fenty Beauty,35110458425389,Cheeks Out Freestyle Cream Bronzer — Toffee Tease,TOFFEE TEASE,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,35110458490925,Cheeks Out Freestyle Cream Bronzer — Chocolate,CHOCOLATE,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,35110458523693,Cheeks Out Freestyle Cream Bronzer — Teddy,TEDDY,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,35110458556461,Cheeks Out Freestyle Cream Bronzer — Hunnie Glaze,HUNNIE GLAZE,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,35110458589229,Cheeks Out Freestyle Cream Bronzer — Macchiato,MACCHIATO,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,35110458621997,Cheeks Out Freestyle Cream Bronzer — Butta Biscuit,BUTTA BISCUIT,new,,36.0,,,,False
+2026-12-28,Fenty Beauty,35110458654765,Cheeks Out Freestyle Cream Bronzer — Amber,Amber,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,35110458720301,Face Shaping Brush 125,Default Title,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,35110458851373,Gloss Bomb Universal Lip Luminizer — Hot Chocolit,Hot Chocolit / Standard,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,35110458884141,Gloss Bomb Universal Lip Luminizer — $weet Mouth,$weet Mouth / Standard,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,35110458949677,Cheeks Out Freestyle Cream Blush — Drama Cla$$,DRAMA CLA$$,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,35110458982445,Cheeks Out Freestyle Cream Blush — Daiquiri Dip,DAIQUIRI DIP,new,,28.0,,,,False
+2026-12-28,Fenty Beauty,35110459015213,Cheeks Out Freestyle Cream Blush — Fuego Flush,FUEGO FLUSH,new,,28.0,,,,False
+2026-12-28,Fenty Beauty,35110459047981,Cheeks Out Freestyle Cream Blush — Rosé Latte,Rosé Latte,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,35110459146285,Cheeks Out Freestyle Cream Blush — Cool Berry,COOL BERRY,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,35110459211821,Cheeks Out Freestyle Cream Blush — Summertime Wine,SUMMERTIME WINE,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,35110459244589,Cheeks Out Freestyle Cream Blush — Strawberry Drip,STRAWBERRY DRIP,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,35110459342893,Cheeks Out Freestyle Cream Blush — Petal Poppin,PETAL POPPIN,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,35110459670573,Plush Eyeshadow Brush 240,Default Title,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,35110459703341,Precise Definition Eyeshadow Brush 220,Default Title,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,35110459736109,Precision Blending Brush 230,Default Title,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,35110459834413,Flypencil Longwear Pencil Eyeliner — Puppy Eyez,PUPPY EYEZ,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110459867181,Flypencil Longwear Pencil Eyeliner — Bad Bride,BAD BRIDE,new,,16.1,,23.0,,True
+2026-12-28,Fenty Beauty,35110459899949,Flypencil Longwear Pencil Eyeliner — Grillz,GRILLZ,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110459998253,Flypencil Longwear Pencil Eyeliner — Cherry Punk,CHERRY PUNK,new,,16.1,,23.0,,True
+2026-12-28,Fenty Beauty,35110460096557,Flypencil Longwear Pencil Eyeliner — Bank Tank,BANK TANK,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110460194861,Flypencil Longwear Pencil Eyeliner — Sea About It,SEA ABOUT IT,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110460260397,Flypencil Longwear Pencil Eyeliner — Purple Stuff,PURPLE STUFF,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110460325933,Flypencil Longwear Pencil Eyeliner — Navy Or Die,NAVY OR DIE,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110460358701,Flypencil Longwear Pencil Eyeliner — Space Cookie,SPACE COOKIE,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110460424237,Flypencil Longwear Pencil Eyeliner — Purp-A-Trader,PURP-A-TRADER,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110460457005,Flypencil Longwear Pencil Eyeliner — In Big Truffle,IN BIG TRUFFLE,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110460489773,Flypencil Longwear Pencil Eyeliner — Bachelor Pad,BACHELOR PAD,new,,16.1,,23.0,,True
+2026-12-28,Fenty Beauty,35110460522541,Flypencil Longwear Pencil Eyeliner — Cuz I'm Black,Cuz I'm Black,new,,16.1,,23.0,,False
+2026-12-28,Fenty Beauty,35110462488621,Brow MVP Ultra Fine Brow Pencil & Styler — Deep Black,DEEP BLACK,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110462521389,Brow MVP Ultra Fine Brow Pencil & Styler — Soft Black,SOFT BLACK,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110462947373,Kabuki-Buff Foundation Brush 115,Default Title,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,35110462980141,Brow MVP Ultra Fine Brow Pencil & Styler — Medium Brown,MEDIUM BROWN,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110463012909,Brow MVP Ultra Fine Brow Pencil & Styler — Light Brown,LIGHT BROWN,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110463045677,Brow MVP Ultra Fine Brow Pencil & Styler — Ash Brown,ASH BROWN,new,,25.0,,,,False
+2026-12-28,Fenty Beauty,35110463078445,Brow MVP Ultra Fine Brow Pencil & Styler — Dark Auburn,DARK AUBURN,new,,25.0,,,,False
+2026-12-28,Fenty Beauty,35110463111213,Brow MVP Ultra Fine Brow Pencil & Styler — True Red,TRUE RED,new,,25.0,,,,False
+2026-12-28,Fenty Beauty,35110463143981,Brow MVP Ultra Fine Brow Pencil & Styler — Auburn,AUBURN,new,,25.0,,,,False
+2026-12-28,Fenty Beauty,35110463176749,Brow MVP Ultra Fine Brow Pencil & Styler — Soft Red,SOFT RED,new,,25.0,,,,False
+2026-12-28,Fenty Beauty,35110463242285,Brow MVP Ultra Fine Brow Pencil & Styler — Dark Ash Blonde,DARK ASH BLONDE,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110463275053,Brow MVP Ultra Fine Brow Pencil & Styler — Medium Blonde,MEDIUM BLONDE,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110463307821,Brow MVP Ultra Fine Brow Pencil & Styler — Light Blonde,LIGHT BLONDE,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110463373357,Brow MVP Ultra Fine Brow Pencil & Styler — Black-Brown,BLACK-BROWN,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110463406125,Brow MVP Ultra Fine Brow Pencil & Styler — Dark Brown,DARK BROWN,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,35110466912301,Lil Precision Makeup Sponge Duo 105,Default Title,new,,18.0,,,,True
+2026-12-28,Fenty Beauty,35110466977837,Sculpting Bronzer Brush 195,Default Title,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,35110467272749,Sun Stalk'r Instant Warmth Bronzer — Coco Naughty,Coco Naughty,new,,39.0,,,,False
+2026-12-28,Fenty Beauty,35110467403821,Sun Stalk'r Instant Warmth Bronzer — Private Island,Private Island,new,,39.0,,,,True
+2026-12-28,Fenty Beauty,35110467469357,Sun Stalk'r Instant Warmth Bronzer — Inda Sun,Inda Sun,new,,39.0,,,,True
+2026-12-28,Fenty Beauty,35110468157485,Precision Concealer Brush 180,Default Title,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,35110468485165,Killawatt Freestyle Highlighter — Afternoon Snack/Mo' Hunny,Afternoon Snack/Mo' Hunny,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110468550701,Killawatt Freestyle Highlighter — Wattabrat,Wattabrat,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110472548397,Stunna Lip Paint Longwear Fluid Lip Color — Unlocked,Unlocked,new,,29.0,,,,False
+2026-12-28,Fenty Beauty,35110472646701,Stunna Lip Paint Longwear Fluid Lip Color — Unveil,Unveil / Mini,new,,18.0,,,,True
+2026-12-28,Fenty Beauty,35110472679469,Stunna Lip Paint Longwear Fluid Lip Color — Uncuffed,Uncuffed / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,35110472712237,Gloss Bomb Universal Lip Luminizer — Fu$$y,Fu$$y / Standard,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,35110473236525,Flyliner Longwear Liquid Eyeliner — Cuz I'm Black,Cuz I'm Black,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,35110473891885,Cheek-Hugging Bronzer Brush 190,Default Title,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,35110473924653,Powder Puff Setting Brush 170,Default Title,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,35110475300909,Precision Makeup Sponge 100,Default Title,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,35110478577709,Cheek-Hugging Highlight Brush 120,Default Title,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,35110478610477,Full-Bodied Foundation Brush 110,Default Title,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,35110478774317,Gloss Bomb Universal Lip Luminizer — Fenty Glow,Fenty Glow / Standard,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,35110478807085,Killawatt Freestyle Highlighter — Ginger Binge/Moscow Mule,Ginger Binge/Moscow Mule,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110478872621,Killawatt Freestyle Highlighter — Mean Money/Hu$tla Baby,Mean Money/Hu$tla Baby,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110478905389,Killawatt Freestyle Highlighter — Girl Next Door/Chic Phreak,Girl Next Door/Chic Phreak,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110478938157,Killawatt Freestyle Highlighter — Lightning Dust/Fire Crystal,Lightning Dust/Fire Crystal,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110479167533,Killawatt Freestyle Highlighter — Trophy Wife,Trophy Wife,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35110479790125,Stunna Lip Paint Longwear Fluid Lip Color — Uncensored,Uncensored / Mini,new,,18.0,,,,True
+2026-12-28,Fenty Beauty,35110480085037,Invisimatte Blotting Paper Refill,Default Title,new,,7.5,,10.0,,True
+2026-12-28,Fenty Beauty,35178859135021,Pro Filt'r Instant Retouch Concealer — #100,#100,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178859167789,Pro Filt'r Instant Retouch Concealer — #105,#105,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178859200557,Pro Filt'r Instant Retouch Concealer — #110,#110,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178859266093,Pro Filt'r Instant Retouch Concealer — #120,#120,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178859298861,Pro Filt'r Instant Retouch Concealer — #130,#130,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178859855917,Pro Filt'r Instant Retouch Concealer — #140,#140,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178859888685,Pro Filt'r Instant Retouch Concealer — #145,#145,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178859921453,Pro Filt'r Instant Retouch Concealer — #150,#150,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178859954221,Pro Filt'r Instant Retouch Concealer — #160,#160,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860019757,Pro Filt'r Instant Retouch Concealer — #170,#170,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860052525,Pro Filt'r Instant Retouch Concealer — #180,#180,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860085293,Pro Filt'r Instant Retouch Concealer — #185,#185,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860118061,Pro Filt'r Instant Retouch Concealer — #190,#190,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860150829,Pro Filt'r Instant Retouch Concealer — #200,#200,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860183597,Pro Filt'r Instant Retouch Concealer — #210,#210,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860216365,Pro Filt'r Instant Retouch Concealer — #220,#220,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860249133,Pro Filt'r Instant Retouch Concealer — #230,#230,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860314669,Pro Filt'r Instant Retouch Concealer — #235,#235,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860347437,Pro Filt'r Instant Retouch Concealer — #240,#240,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860380205,Pro Filt'r Instant Retouch Concealer — #250,#250,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860412973,Pro Filt'r Instant Retouch Concealer — #255,#255,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860445741,Pro Filt'r Instant Retouch Concealer — #260,#260,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860478509,Pro Filt'r Instant Retouch Concealer — #270,#270,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860511277,Pro Filt'r Instant Retouch Concealer — #280,#280,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860544045,Pro Filt'r Instant Retouch Concealer — #290,#290,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860642349,Pro Filt'r Instant Retouch Concealer — #310,#310,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860675117,Pro Filt'r Instant Retouch Concealer — #320,#320,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860740653,Pro Filt'r Instant Retouch Concealer — #330,#330,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860773421,Pro Filt'r Instant Retouch Concealer — #340,#340,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178860806189,Pro Filt'r Instant Retouch Concealer — #345,#345,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860838957,Pro Filt'r Instant Retouch Concealer — #350,#350,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860871725,Pro Filt'r Instant Retouch Concealer — #360,#360,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860904493,Pro Filt'r Instant Retouch Concealer — #370,#370,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860937261,Pro Filt'r Instant Retouch Concealer — #380,#380,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178860970029,Pro Filt'r Instant Retouch Concealer — #385,#385,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861002797,Pro Filt'r Instant Retouch Concealer — #390,#390,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861068333,Pro Filt'r Instant Retouch Concealer — #400,#400,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861133869,Pro Filt'r Instant Retouch Concealer — #410,#410,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861166637,Pro Filt'r Instant Retouch Concealer — #420,#420,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861330477,Pro Filt'r Instant Retouch Concealer — #430,#430,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861363245,Pro Filt'r Instant Retouch Concealer — #440,#440,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178861396013,Pro Filt'r Instant Retouch Concealer — #445,#445,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178861428781,Pro Filt'r Instant Retouch Concealer — #450,#450,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861461549,Pro Filt'r Instant Retouch Concealer — #460,#460,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861494317,Pro Filt'r Instant Retouch Concealer — #470,#470,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861559853,Pro Filt'r Instant Retouch Concealer — #480,#480,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178861625389,Pro Filt'r Instant Retouch Concealer — #490,#490,new,,15.0,,30.0,,False
+2026-12-28,Fenty Beauty,35178861658157,Pro Filt'r Instant Retouch Concealer — #495,#495,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178861690925,Pro Filt'r Instant Retouch Concealer — #498,#498,new,,15.0,,30.0,,True
+2026-12-28,Fenty Beauty,35178862444589,Pro Filt'r Soft Matte Longwear Foundation — #100,#100 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178862608429,Pro Filt'r Soft Matte Longwear Foundation — #110,#110 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178862641197,Pro Filt'r Soft Matte Longwear Foundation — #120,#120 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178862673965,Pro Filt'r Soft Matte Longwear Foundation — #130,#130 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178862739501,Pro Filt'r Soft Matte Longwear Foundation — #140,#140 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178862805037,Pro Filt'r Soft Matte Longwear Foundation — #150,#150 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863067181,Pro Filt'r Soft Matte Longwear Foundation — #160,#160 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863099949,Pro Filt'r Soft Matte Longwear Foundation — #170,#170 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863165485,Pro Filt'r Soft Matte Longwear Foundation — #185,#185 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863198253,Pro Filt'r Soft Matte Longwear Foundation — #190,#190 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863263789,Pro Filt'r Soft Matte Longwear Foundation — #200,#200 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863296557,Pro Filt'r Soft Matte Longwear Foundation — #210,#210 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863329325,Pro Filt'r Soft Matte Longwear Foundation — #220,#220 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863394861,Pro Filt'r Soft Matte Longwear Foundation — #230,#230 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863460397,Pro Filt'r Soft Matte Longwear Foundation — #235,#235 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,35178863493165,Pro Filt'r Soft Matte Longwear Foundation — #240,#240 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863558701,Pro Filt'r Soft Matte Longwear Foundation — #250,#250 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863624237,Pro Filt'r Soft Matte Longwear Foundation — #260,#260 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863755309,Pro Filt'r Soft Matte Longwear Foundation — #280,#280 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863788077,Pro Filt'r Soft Matte Longwear Foundation — #290,#290 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863820845,Pro Filt'r Soft Matte Longwear Foundation — #300,#300 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863853613,Pro Filt'r Soft Matte Longwear Foundation — #310,#310 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178863951917,Pro Filt'r Soft Matte Longwear Foundation — #330,#330 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178864050221,Pro Filt'r Soft Matte Longwear Foundation — #345,#345 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,35178864082989,Pro Filt'r Soft Matte Longwear Foundation — #350,#350 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178864115757,Pro Filt'r Soft Matte Longwear Foundation — #360,#360 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,35178864246829,Pro Filt'r Soft Matte Longwear Foundation — #370,#370 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178864377901,Pro Filt'r Soft Matte Longwear Foundation — #385,#385 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178864410669,Pro Filt'r Soft Matte Longwear Foundation — #390,#390 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178864443437,Pro Filt'r Soft Matte Longwear Foundation — #400,#400 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178864476205,Pro Filt'r Soft Matte Longwear Foundation — #410,#410 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,35178864508973,Pro Filt'r Soft Matte Longwear Foundation — #420,#420 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,35178864705581,Pro Filt'r Soft Matte Longwear Foundation — #430,#430 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178864771117,Pro Filt'r Soft Matte Longwear Foundation — #440,#440 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178865000493,Pro Filt'r Soft Matte Longwear Foundation — #445,#445 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,35178865098797,Pro Filt'r Soft Matte Longwear Foundation — #450,#450 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178865295405,Pro Filt'r Soft Matte Longwear Foundation — #470,#470 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178865360941,Pro Filt'r Soft Matte Longwear Foundation — #480,#480 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,35178865459245,Pro Filt'r Soft Matte Longwear Foundation — #490,#490 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178865524781,Pro Filt'r Soft Matte Longwear Foundation — #495,#495 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178865623085,Pro Filt'r Soft Matte Longwear Foundation — #498,#498 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,35178865688621,Pro Filt'r Soft Matte Powder Foundation — #100,#100,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178866049069,Pro Filt'r Soft Matte Powder Foundation — #110,#110,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178866212909,Pro Filt'r Soft Matte Powder Foundation — #130,#130,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178866245677,Pro Filt'r Soft Matte Powder Foundation — #140,#140,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178866507821,Pro Filt'r Soft Matte Powder Foundation — #180,#180,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178866901037,Pro Filt'r Soft Matte Powder Foundation — #235,#235,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178866966573,Pro Filt'r Soft Matte Powder Foundation — #250,#250,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178866999341,Pro Filt'r Soft Matte Powder Foundation — #255,#255,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178867064877,Pro Filt'r Soft Matte Powder Foundation — #270,#270,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178867097645,Pro Filt'r Soft Matte Powder Foundation — #280,#280,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178867523629,Pro Filt'r Soft Matte Powder Foundation — #370,#370,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178867654701,Pro Filt'r Soft Matte Powder Foundation — #390,#390,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178867687469,Pro Filt'r Soft Matte Powder Foundation — #400,#400,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178867720237,Pro Filt'r Soft Matte Powder Foundation — #410,#410,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178867818541,Pro Filt'r Soft Matte Powder Foundation — #440,#440,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178867949613,Pro Filt'r Soft Matte Powder Foundation — #450,#450,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178868441133,Pro Filt'r Soft Matte Powder Foundation — #460,#460,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178868998189,Pro Filt'r Soft Matte Powder Foundation — #470,#470,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178869030957,Pro Filt'r Soft Matte Powder Foundation — #480,#480,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,35178869063725,Pro Filt'r Soft Matte Powder Foundation — #490,#490,new,,20.0,,40.0,,True
+2026-12-28,Fenty Beauty,35178869162029,Pro Filt'r Soft Matte Powder Foundation — #498,#498,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,39315694256173,Donate To The Clara Lionel Foundation,$1 USD,new,,1.0,,,,True
+2026-12-28,Fenty Beauty,39315694288941,Donate To The Clara Lionel Foundation,$5 USD,new,,5.0,,,,True
+2026-12-28,Fenty Beauty,39315694321709,Donate To The Clara Lionel Foundation,$10 USD,new,,10.0,,,,True
+2026-12-28,Fenty Beauty,39315694354477,Donate To The Clara Lionel Foundation,$25 USD,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,39315694387245,Donate To The Clara Lionel Foundation,$50 USD,new,,50.0,,,,True
+2026-12-28,Fenty Beauty,39315694420013,Donate To The Clara Lionel Foundation,$75 USD,new,,75.0,,,,True
+2026-12-28,Fenty Beauty,39315694452781,Donate To The Clara Lionel Foundation,$100 USD,new,,100.0,,,,True
+2026-12-28,Fenty Beauty,39315694485549,Donate To The Clara Lionel Foundation,$150 USD,new,,150.0,,,,True
+2026-12-28,Fenty Beauty,39315694518317,Donate To The Clara Lionel Foundation,$200 USD,new,,200.0,,,,True
+2026-12-28,Fenty Beauty,39315694551085,Donate To The Clara Lionel Foundation,$250 USD,new,,250.0,,,,True
+2026-12-28,Fenty Beauty,39315694583853,Donate To The Clara Lionel Foundation,$300 USD,new,,300.0,,,,True
+2026-12-28,Fenty Beauty,39329802518573,Fat Water Niacinamide Pore-Refining Toner Serum with Barbados Cherry,Standard,new,,38.0,,,,True
+2026-12-28,Fenty Beauty,39329804746797,Instant Reset Brightening Overnight Recovery Gel-Cream with Niacinamide + Kalahari Melon Oil,Standard,new,,48.0,,,,True
+2026-12-28,Fenty Beauty,39355630387245,Eaze Drop Lightweight Blurring Skin Tint — 1,1,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630420013,Eaze Drop Lightweight Blurring Skin Tint — 4,4,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630452781,Eaze Drop Lightweight Blurring Skin Tint — 16,16,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630485549,Eaze Drop Lightweight Blurring Skin Tint — 24,24,new,,41.0,,,,False
+2026-12-28,Fenty Beauty,39355630518317,Eaze Drop Lightweight Blurring Skin Tint — 14,14,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630551085,Eaze Drop Lightweight Blurring Skin Tint — 5,5,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630583853,Eaze Drop Lightweight Blurring Skin Tint — 17,17,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630616621,Eaze Drop Lightweight Blurring Skin Tint — 22,22,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630649389,Eaze Drop Lightweight Blurring Skin Tint — 11,11,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630682157,Eaze Drop Lightweight Blurring Skin Tint — 15,15,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630714925,Eaze Drop Lightweight Blurring Skin Tint — 25,25,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630747693,Eaze Drop Lightweight Blurring Skin Tint — 10,10,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630780461,Eaze Drop Lightweight Blurring Skin Tint — 19,19,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630813229,Eaze Drop Lightweight Blurring Skin Tint — 13,13,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630845997,Eaze Drop Lightweight Blurring Skin Tint — 20,20,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630878765,Eaze Drop Lightweight Blurring Skin Tint — 23,23,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630911533,Eaze Drop Lightweight Blurring Skin Tint — 8,8,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630944301,Eaze Drop Lightweight Blurring Skin Tint — 12,12,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355630977069,Eaze Drop Lightweight Blurring Skin Tint — 6,6,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355631009837,Eaze Drop Lightweight Blurring Skin Tint — 18,18,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355631042605,Eaze Drop Lightweight Blurring Skin Tint — 3,3,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355631075373,Eaze Drop Lightweight Blurring Skin Tint — 21,21,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355631108141,Eaze Drop Lightweight Blurring Skin Tint — 2,2,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355631140909,Eaze Drop Lightweight Blurring Skin Tint — 7,7,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39355631173677,Eaze Drop Lightweight Blurring Skin Tint — 9,9,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,39374694055981,Sun Stalk'r Instant Warmth Bronzer — Thick Mint,Thick Mint,new,,39.0,,,,True
+2026-12-28,Fenty Beauty,39409205542957,Face & Body Kabuki Brush 160,Default Title,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,39448095064109,Gloss Bomb Heat Universal Lip Luminizer + Plumper — Hot Cherry,Hot Cherry / Standard,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,39594417848365,Flyliner Longwear Liquid Eyeliner — In Big Truffle,In Big Truffle,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,39594583228461,Gloss Bomb Heat Universal Lip Luminizer + Plumper — Fu$$Y Heat,Fu$$Y Heat / Standard,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,39594585161773,Gloss Bomb Heat Universal Lip Luminizer + Plumper — Hot Chocolit Heat,Hot Chocolit Heat,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,39594588274733,Gloss Bomb Heat Universal Lip Luminizer + Plumper — Fenty Glow Heat,Fenty Glow Heat,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,39765590114349,Pre-Show Glow Instant Retexturizing 10% AHA Treatment + Reusable Applicator,Default Title,new,,42.0,,,,False
+2026-12-28,Fenty Beauty,39765591359533,Pre-Show Glow Instant Retexturizing 10% AHA Treatment Refill,Default Title,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,40094904516653,Gloss Bomb Heat Universal Lip Luminizer + Plumper — Lemon Lava,Lemon Lava,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,40188762554413,Fenty Icon The Case Semi-Matte Refillable Lipstick — Metallic Nude,Metallic Nude,new,,8.4,,,,True
+2026-12-28,Fenty Beauty,40188763144237,Fenty Icon The Case Semi-Matte Refillable Lipstick — Matte Black,Matte Black,new,,8.4,,12.0,,True
+2026-12-28,Fenty Beauty,40240683024429,Cookies N Clean Whipped Clay Pore Detox Face Mask With Salicylic Acid + Charcoal,Default Title,new,,39.0,,,,True
+2026-12-28,Fenty Beauty,40383201968173,Poutsicle Hydrating Lip Stain — Mai Type,Mai Type,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,40383208849453,Poutsicle Hydrating Lip Stain — Zesty Bestie,Zesty Bestie,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,40390335397933,Poutsicle Hydrating Lip Stain — Strawberry Sangria,Strawberry Sangria,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,40390347423789,Poutsicle Hydrating Lip Stain — Berry Banger,Berry Banger,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,40612835655725,Fat Water Hydrating Milky Toner Essence with Hyaluronic Acid + Tamarind,Default Title,new,,38.0,,,,True
+2026-12-28,Fenty Beauty,40612859412525,The Fenty Skin Soap Dish,Default Title,new,,10.0,,,,True
+2026-12-28,Fenty Beauty,40839958036525,Pro Filt'r Soft Matte Longwear Foundation — #125,#125 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,40839994834989,Pro Filt'r Soft Matte Longwear Foundation — #175,#175 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,40840035762221,Pro Filt'r Soft Matte Longwear Foundation — #225,#225 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,40840130527277,Pro Filt'r Soft Matte Longwear Foundation — #265,#265 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,40840133214253,Pro Filt'r Soft Matte Longwear Foundation — #295,#295 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,40840140619821,Pro Filt'r Soft Matte Longwear Foundation — #315,#315 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,40840149139501,Pro Filt'r Soft Matte Longwear Foundation — #335,#335 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,40840156348461,Pro Filt'r Soft Matte Longwear Foundation — #425,#425 / Standard,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,40840159821869,Pro Filt'r Soft Matte Longwear Foundation — #485,#485 / Standard,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,40840302526509,Gloss Bomb Ice Cooling Lip Luminizer — Cold Heart'd,Cold Heart'd,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,40848524673069,Match Stix Contour Skinstick — Soft Amber,Soft Amber,new,,33.0,,,,True
+2026-12-28,Fenty Beauty,41052688613421,Fenty Icon The Case Semi-Matte Refillable Lipstick — Navy Edition,Navy Edition,new,,8.4,,12.0,,True
+2026-12-28,Fenty Beauty,41303670226989,Match Stix Shimmer Skinstick — Sinamon,Sinamon,new,,32.0,,,,False
+2026-12-28,Fenty Beauty,41395962773549,Fenty Icon Velvet Liquid Lipstick — RiRi,RiRi,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41396089192493,Fenty Icon Velvet Liquid Lipstick — The MVP,The MVP,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41396109017133,Fenty Icon Velvet Liquid Lipstick — H.B.I.C.,H.B.I.C.,new,,29.0,,29.0,,True
+2026-12-28,Fenty Beauty,41396167835693,Fenty Icon Velvet Liquid Lipstick — Bread Winn'r,Bread Winn'r,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41453469368365,Fenty Icon Velvet Liquid Lipstick — C-Suite'Heart,C-Suite'Heart,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41467308376109,Match Stix Shimmer Skinstick — Champagne Heist,CHAMPAGNE HEIST,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,41467435778093,Match Stix Shimmer Skinstick — Yacht Lyfe,Yacht Lyfe,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,41467442200621,Match Stix Shimmer Skinstick — Starstruck,Starstruck,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,41471038390317,Match Stix Shimmer Skinstick — Confetti,Confetti,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,41471054544941,Match Stix Shimmer Skinstick — I Scream,I Scream,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,41471065260077,Match Stix Shimmer Skinstick — Crown'd,Crown'd,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,41471067127853,Match Stix Shimmer Skinstick — Truffle Spark,Truffle Spark,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,41471068799021,Match Stix Contour Skinstick — Amber,Amber,new,,33.0,,,,True
+2026-12-28,Fenty Beauty,41471078268973,Match Stix Contour Skinstick — Truffle,Truffle,new,,33.0,,,,True
+2026-12-28,Fenty Beauty,41471081545773,Match Stix Contour Skinstick — Espresso,Espresso,new,,33.0,,,,True
+2026-12-28,Fenty Beauty,41471083544621,Match Stix Contour Skinstick — Ebony,Ebony,new,,33.0,,,,True
+2026-12-28,Fenty Beauty,41471088295981,Match Stix Contour Skinstick — Caviar,CAVIAR,new,,33.0,,,,True
+2026-12-28,Fenty Beauty,41471097405485,Match Stix Contour Skinstick — Amber Suede,Amber Suede,new,,33.0,,,,True
+2026-12-28,Fenty Beauty,41471180832813,Match Stix Contour Skinstick — Suedish,Suedish,new,,33.0,,,,True
+2026-12-28,Fenty Beauty,41471194267693,Match Stix Correcting Skinstick — Rose Quartz,Rose Quartz,new,,32.0,,,,False
+2026-12-28,Fenty Beauty,41471203344429,Match Stix Correcting Skinstick — Banana,Banana,new,,32.0,,,,False
+2026-12-28,Fenty Beauty,41475996942381,Match Stix Correcting Skinstick — Peach,Peach,new,,32.0,,,,False
+2026-12-28,Fenty Beauty,41508071047213,Showstopp'r Football Sponge,Default Title,new,,16.0,,,,False
+2026-12-28,Fenty Beauty,41508209557549,Showstopp'r Undereye Sticker,Default Title,new,,12.0,,,,True
+2026-12-28,Fenty Beauty,41524070645805,Gloss Bomb Heat Universal Lip Luminizer + Plumper — Glass Slipper,Glass Slipper,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41531397472301,Hella Thicc Volumizing Mascara — Cuz I'm Black,Cuz I'm Black / Standard,new,,22.0,,,,True
+2026-12-28,Fenty Beauty,41531440529453,Fenty Skin Travel-Size Start'r Set with Mineral SPF - AU/NZ,AU/NZ,new,,46.0,,,,True
+2026-12-28,Fenty Beauty,41542172573741,Fenty Skin Travel-Size Start'r Set with Mineral SPF: Dry Skin Edition - EU,EU,new,,49.0,,,,False
+2026-12-28,Fenty Beauty,41547263836205,Hydra Vizor Broad Spectrum Mineral SPF 30 Sunscreen Moisturizer,US / Standard,new,,45.0,,,,True
+2026-12-28,Fenty Beauty,41547291328557,Hydra Vizor Broad Spectrum Mineral SPF 30 Sunscreen Moisturizer - EU,EU,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41547304271917,Hydra Vizor Broad Spectrum Mineral SPF 15 Sunscreen Moisturizer,AU/NZ,new,,45.0,,,,True
+2026-12-28,Fenty Beauty,41547412635693,Hydra Vizor Broad Spectrum Mineral SPF 30 Sunscreen Moisturizer Refill - EU,EU,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41547427446829,Hydra Vizor Broad Spectrum Mineral SPF 15 Sunscreen Moisturizer Refill,AU/NZ,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41547524735021,Hydra Vizor Mini Mineral SPF 30 Sunscreen Moisturizer - EU,EU,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41547542265901,Hydra Vizor Mini Mineral SPF 15 Sunscreen Moisturizer,AU/NZ,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41572595531821,Blemish Defeat'r BHA Spot-Targeting Gel,Default Title,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,41588749238317,Gloss Bomb Universal Lip Luminizer — RiRi,RiRi / Standard,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41593197297709,Match Stix Color Adaptive Cheek + Lip Stick — Strawberry Pop,Regular,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,41601292435501,Cheeks Out Freestyle Cream Blush — Riri,Riri,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,41601320681517,Cheeks Out Freestyle Cream Blush — Pinky Promise,Pinky Promise,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,41601323925549,Cheeks Out Freestyle Cream Blush — Peach Face,Peach Face,new,,28.0,,,,False
+2026-12-28,Fenty Beauty,41601324810285,Cheeks Out Freestyle Cream Blush — Raisin Standardz,Raisin Standardz,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,41601327431725,Cheeks Out Freestyle Cream Blush — Big Melons,Big Melons,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,41602109374509,Gloss Bomb Universal Lip Luminizer — Hot Chocolit Fantasy,HOT CHOCOLIT FANTASY,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41602208923693,Eaze Drop Blur + Smooth Tint Stick — 1,1,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41602242740269,Eaze Drop Blur + Smooth Tint Stick — 2,2,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41602256437293,Eaze Drop Blur + Smooth Tint Stick — 3,3,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41602262794285,Eaze Drop Blur + Smooth Tint Stick — 4,4,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41602274459693,Eaze Drop Blur + Smooth Tint Stick — 5,5,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41602290548781,Eaze Drop Blur + Smooth Tint Stick — 6,6,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41602294087725,Eaze Drop Blur + Smooth Tint Stick — 7,7,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41611726848045,Gloss Bomb Cream Silky-Color Peptide Gloss — Fenty Glow,Fenty Glow,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41611735760941,Gloss Bomb Cream Silky-Color Peptide Gloss — Fruit Snackz,Fruit Snackz,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41611742347309,Gloss Bomb Cream Silky-Color Peptide Gloss — Cookie Jar,Cookie Jar,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41611744509997,Gloss Bomb Cream Silky-Color Peptide Gloss — Mauve Wive$,Mauve Wive$,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41611745067053,Gloss Bomb Cream Silky-Color Peptide Gloss — Honey Waffles,Honey Waffles,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41630200037421,Eaze Drop Blur + Smooth Tint Stick — 8,8,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630201348141,Eaze Drop Blur + Smooth Tint Stick — 9,9,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630202855469,Eaze Drop Blur + Smooth Tint Stick — 10,10,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630299553837,Eaze Drop Blur + Smooth Tint Stick — 11,11,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630300373037,Eaze Drop Blur + Smooth Tint Stick — 12,12,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630306664493,Eaze Drop Blur + Smooth Tint Stick — 13,13,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630309580845,Eaze Drop Blur + Smooth Tint Stick — 14,14,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630310826029,Eaze Drop Blur + Smooth Tint Stick — 15,15,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630311874605,Eaze Drop Blur + Smooth Tint Stick — 16,16,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630312661037,Eaze Drop Blur + Smooth Tint Stick — 17,17,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630313742381,Eaze Drop Blur + Smooth Tint Stick — 18,18,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630321934381,Eaze Drop Blur + Smooth Tint Stick — 19,19,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630322393133,Eaze Drop Blur + Smooth Tint Stick — 20,20,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630326554669,Eaze Drop Blur + Smooth Tint Stick — 21,21,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630328324141,Eaze Drop Blur + Smooth Tint Stick — 22,22,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630329503789,Eaze Drop Blur + Smooth Tint Stick — 23,23,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630330159149,Eaze Drop Blur + Smooth Tint Stick — 24,24,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41630330683437,Eaze Drop Blur + Smooth Tint Stick — 25,25,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41650131107885,Shadowstix Longwear Eyeshadow Stick — Sip & Sparkle,Sip & Sparkle,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41650169249837,Shadowstix Longwear Eyeshadow Stick — Bellini Ba$h,Bellini Ba$h,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41650177146925,Shadowstix Longwear Eyeshadow Stick — Fizzy Frosé,Fizzy Frosé,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41650198511661,Shadowstix Longwear Eyeshadow Stick — Candy Rapper,Candy Rapper,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41650216665133,Shadowstix Longwear Eyeshadow Stick — Get On Taupe,Get On Taupe,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658894778413,Shadowstix Longwear Eyeshadow Stick — Gold Hoopz,Gold Hoopz,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658896187437,Shadowstix Longwear Eyeshadow Stick — Copp'd That,Copp'd That,new,,26.0,,,,False
+2026-12-28,Fenty Beauty,41658906083373,Shadowstix Longwear Eyeshadow Stick — U Ain't Reddy,U Ain't Reddy,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658907164717,Shadowstix Longwear Eyeshadow Stick — Amber,Amber,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658907230253,Shadowstix Longwear Eyeshadow Stick — Tira'Miss You,Tira'Miss You,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658907721773,Shadowstix Longwear Eyeshadow Stick — Cumin Get It,Cumin Get It,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658909032493,Shadowstix Longwear Eyeshadow Stick — Shroom Mate,Shroom Mate,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658910015533,Shadowstix Longwear Eyeshadow Stick — Nut All Men,Nut All Men,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658910277677,Shadowstix Longwear Eyeshadow Stick — In Big Truffle,In Big Truffle,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658910375981,Shadowstix Longwear Eyeshadow Stick — Brownie Badd'r,Brownie Badd'r,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41658911195181,Shadowstix Longwear Eyeshadow Stick — Cuz I'm Black,Cuz I'm Black,new,,26.0,,,,True
+2026-12-28,Fenty Beauty,41669436702765,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Fenty Fresh,Fenty Fresh / Standard,new,,46.0,,,,True
+2026-12-28,Fenty Beauty,41669453283373,Hydra’Reset Intensive Recovery Glycerin Hand Mask,Regular,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,41669483823149,Fenty Eau de Parfum,Standard,new,,140.0,,,,False
+2026-12-28,Fenty Beauty,41680730652717,Fenty Icon Velvet Liquid Lipstick — Noodz & Dudez,Noodz & Dudez,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41680844718125,Fenty Icon Velvet Liquid Lipstick — Pow'r Thirsty,Pow'r Thirsty,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41680845602861,Fenty Icon Velvet Liquid Lipstick — Truth Fairy,Truth Fairy,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41680854417453,Fenty Icon Velvet Liquid Lipstick — Fiyaproof,Fiyaproof,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41680856449069,Fenty Icon Velvet Liquid Lipstick — Wicked Whine,Wicked Whine,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,41697042137133,CLF Makeup Bag,Default Title,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,41711132409901,Gloss Bomb Universal Lip Luminizer — Champ Stamp Fantasy,Champ Stamp Fantasy,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41739387240493,LED Compact Mirror,Default Title,new,,35.0,,,,False
+2026-12-28,Fenty Beauty,41747890733101,LED Vanity Mirror,Default Title,new,,65.0,,,,True
+2026-12-28,Fenty Beauty,41747898040365,Gloss Bomb Universal Lip Luminizer — CLF Candy Soda,Candy Soda,new,,23.0,,,,False
+2026-12-28,Fenty Beauty,41959388348461,Gloss Bomb Universal Lip Luminizer — Fuchsia Flex,Fuschia Flex,new,,23.0,,,,True
+2026-12-28,Fenty Beauty,41959388545069,We're Even Hydrating Longwear Concealer — 100C,100C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959391166509,We're Even Hydrating Longwear Concealer — 110W,110W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959392804909,We're Even Hydrating Longwear Concealer — 120N,120N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959393656877,We're Even Hydrating Longwear Concealer — 125C,125C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959393820717,We're Even Hydrating Longwear Concealer — 130W,130W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959393853485,We're Even Hydrating Longwear Concealer — 140N,140N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959393886253,We're Even Hydrating Longwear Concealer — 150N,150N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959393919021,We're Even Hydrating Longwear Concealer — 160W,160W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959393951789,We're Even Hydrating Longwear Concealer — 170C,170C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959393984557,We're Even Hydrating Longwear Concealer — 175W,175W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394017325,We're Even Hydrating Longwear Concealer — 185C,185C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394050093,We're Even Hydrating Longwear Concealer — 190W,190W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394082861,We're Even Hydrating Longwear Concealer — 200C,200C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394115629,We're Even Hydrating Longwear Concealer — 210W,210W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394148397,We're Even Hydrating Longwear Concealer — 220W,220W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394181165,We're Even Hydrating Longwear Concealer — 225N,225N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394213933,We're Even Hydrating Longwear Concealer — 230W,230W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394246701,We're Even Hydrating Longwear Concealer — 235W,235W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394279469,We're Even Hydrating Longwear Concealer — 240N,240N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394312237,We're Even Hydrating Longwear Concealer — 250W,250W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394377773,We're Even Hydrating Longwear Concealer — 260N,260N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394410541,We're Even Hydrating Longwear Concealer — 265W,265W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394541613,We're Even Hydrating Longwear Concealer — 280C,280C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394574381,We're Even Hydrating Longwear Concealer — 290W,290W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394607149,We're Even Hydrating Longwear Concealer — 295W,295W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394639917,We're Even Hydrating Longwear Concealer — 300N,300N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394672685,We're Even Hydrating Longwear Concealer — 310W,310W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394705453,We're Even Hydrating Longwear Concealer — 315W,315W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394738221,We're Even Hydrating Longwear Concealer — 330W,330W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394770989,We're Even Hydrating Longwear Concealer — 335W,335W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394803757,We're Even Hydrating Longwear Concealer — 345C,345C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394836525,We're Even Hydrating Longwear Concealer — 350C,350C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394869293,We're Even Hydrating Longwear Concealer — 360W,360W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394902061,We're Even Hydrating Longwear Concealer — 370N,370N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394934829,We're Even Hydrating Longwear Concealer — 385W,385W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959394967597,We're Even Hydrating Longwear Concealer — 390C,390C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395000365,We're Even Hydrating Longwear Concealer — 400N,400N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395033133,We're Even Hydrating Longwear Concealer — 410W,410W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395065901,We're Even Hydrating Longwear Concealer — 420W,420W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395098669,We're Even Hydrating Longwear Concealer — 425W,425W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395131437,We're Even Hydrating Longwear Concealer — 430W,430W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395262509,We're Even Hydrating Longwear Concealer — 440W,440W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395295277,We're Even Hydrating Longwear Concealer — 445N,445N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395328045,We're Even Hydrating Longwear Concealer — 450N,450N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959395688493,We're Even Hydrating Longwear Concealer — 470W,470W / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959398408237,We're Even Hydrating Longwear Concealer — 480N,480N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959400538157,We're Even Hydrating Longwear Concealer — 485C,485C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959400570925,We're Even Hydrating Longwear Concealer — 490N,490N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959400603693,We're Even Hydrating Longwear Concealer — 495C,495C / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,41959400636461,We're Even Hydrating Longwear Concealer — 498N,498N / Standard,new,,34.0,,34.0,,True
+2026-12-28,Fenty Beauty,42012234743853,Fenty Treatz Hydrating + Strengthening Lip Oil — Barbados Cherry,Barbados Cherry,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,42012235464749,Fenty Treatz Hydrating + Strengthening Lip Oil — Kalahari Melon,Kalahari Melon,new,,25.0,,,,False
+2026-12-28,Fenty Beauty,42015345606701,Plush Puddin' Intensive Recovery Lip Mask — Kalahari Melon,Kalahari Melon,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42015346458669,Plush Puddin' Intensive Recovery Lip Mask — Vanilla,Vanilla,new,,24.0,,,,False
+2026-12-28,Fenty Beauty,42078266556461,Cookies N Clean Whipped Clay Intensive Pore + Blackhead Face Scrub,Default Title,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,42078266654765,Demi'glow Light-Diffusing Highlighter — Pretty Purlz,Pretty Purlz,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,42078266687533,Demi'glow Light-Diffusing Highlighter — Prosecco,Prosecco,new,,20.0,,40.0,,True
+2026-12-28,Fenty Beauty,42078266785837,Demi'glow Light-Diffusing Highlighter — Tutu Much,Tutu Much,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,42078266818605,Demi'glow Light-Diffusing Highlighter — Loo$e Change,Loo$e Change,new,,20.0,,40.0,,True
+2026-12-28,Fenty Beauty,42078266949677,Demi'glow Light-Diffusing Highlighter — Rich Hunnie,Rich Hunnie,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,42078267015213,Demi'glow Light-Diffusing Highlighter — Trophies in Truffle,Trophies in Truffle,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,42078267047981,Demi'glow Light-Diffusing Highlighter — That'$ Rich,That'$ Rich,new,,20.0,,40.0,,True
+2026-12-28,Fenty Beauty,42078267080749,Demi'glow Light-Diffusing Highlighter — Java Jitt'rs,Java Jitt'rs,new,,20.0,,40.0,,False
+2026-12-28,Fenty Beauty,42078267146285,Foundation Brush 145,Default Title,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,42078267211821,Soft'lit Naturally Luminous Longwear Foundation — 100,100,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267244589,Soft'lit Naturally Luminous Longwear Foundation — 110,110,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267277357,Soft'lit Naturally Luminous Longwear Foundation — 120,120,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267310125,Soft'lit Naturally Luminous Longwear Foundation — 125,125,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267375661,Soft'lit Naturally Luminous Longwear Foundation — 130,130,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267408429,Soft'lit Naturally Luminous Longwear Foundation — 140,140,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267441197,Soft'lit Naturally Luminous Longwear Foundation — 150,150,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267473965,Soft'lit Naturally Luminous Longwear Foundation — 160,160,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267506733,Soft'lit Naturally Luminous Longwear Foundation — 170,170,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267539501,Soft'lit Naturally Luminous Longwear Foundation — 175,175,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267572269,Soft'lit Naturally Luminous Longwear Foundation — 185,185,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267605037,Soft'lit Naturally Luminous Longwear Foundation — 190,190,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267637805,Soft'lit Naturally Luminous Longwear Foundation — 200,200,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267703341,Soft'lit Naturally Luminous Longwear Foundation — 210,210,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267736109,Soft'lit Naturally Luminous Longwear Foundation — 220,220,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267801645,Soft'lit Naturally Luminous Longwear Foundation — 225,225,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267867181,Soft'lit Naturally Luminous Longwear Foundation — 230,230,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267899949,Soft'lit Naturally Luminous Longwear Foundation — 235,235,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267932717,Soft'lit Naturally Luminous Longwear Foundation — 240,240,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078267998253,Soft'lit Naturally Luminous Longwear Foundation — 250,250,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268063789,Soft'lit Naturally Luminous Longwear Foundation — 260,260,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268096557,Soft'lit Naturally Luminous Longwear Foundation — 265,265,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268129325,Soft'lit Naturally Luminous Longwear Foundation — 280,280,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268162093,Soft'lit Naturally Luminous Longwear Foundation — 290,290,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268194861,Soft'lit Naturally Luminous Longwear Foundation — 295,295,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268227629,Soft'lit Naturally Luminous Longwear Foundation — 300,300,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268293165,Soft'lit Naturally Luminous Longwear Foundation — 310,310,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268325933,Soft'lit Naturally Luminous Longwear Foundation — 315,315,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268358701,Soft'lit Naturally Luminous Longwear Foundation — 330,330,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268391469,Soft'lit Naturally Luminous Longwear Foundation — 335,335,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268424237,Soft'lit Naturally Luminous Longwear Foundation — 345,345,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268457005,Soft'lit Naturally Luminous Longwear Foundation — 350,350,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268489773,Soft'lit Naturally Luminous Longwear Foundation — 360,360,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268522541,Soft'lit Naturally Luminous Longwear Foundation — 370,370,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268555309,Soft'lit Naturally Luminous Longwear Foundation — 385,385,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268588077,Soft'lit Naturally Luminous Longwear Foundation — 390,390,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268620845,Soft'lit Naturally Luminous Longwear Foundation — 400,400,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268653613,Soft'lit Naturally Luminous Longwear Foundation — 410,410,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268719149,Soft'lit Naturally Luminous Longwear Foundation — 420,420,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268751917,Soft'lit Naturally Luminous Longwear Foundation — 425,425,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268784685,Soft'lit Naturally Luminous Longwear Foundation — 430,430,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268817453,Soft'lit Naturally Luminous Longwear Foundation — 440,440,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268850221,Soft'lit Naturally Luminous Longwear Foundation — 445,445,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268882989,Soft'lit Naturally Luminous Longwear Foundation — 450,450,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268915757,Soft'lit Naturally Luminous Longwear Foundation — 470,470,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268948525,Soft'lit Naturally Luminous Longwear Foundation — 480,480,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078268981293,Soft'lit Naturally Luminous Longwear Foundation — 485,485,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078269046829,Soft'lit Naturally Luminous Longwear Foundation — 490,490,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078269079597,Soft'lit Naturally Luminous Longwear Foundation — 495,495,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42078269145133,Soft'lit Naturally Luminous Longwear Foundation — 498,498,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42102929686573,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Fenty Fresh Shimmering,Fenty Fresh Shimmering / Standard,new,,46.0,,,,True
+2026-12-28,Fenty Beauty,42113726447661,The Richer One Moisture Repair Deep Conditioner,Default Title,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,42113727004717,The Gelly Type Strong Hold Gel,Default Title,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,42113727135789,The Controlling Type Hair-Thickening Edge Control Gel,Default Title,new,,19.0,,,,False
+2026-12-28,Fenty Beauty,42113727332397,The Side Stick 3-in-1 Edge Styling Tool,Default Title,new,,19.0,,,,True
+2026-12-28,Fenty Beauty,42113727430701,The Protection Posse Instant Damage Repair Treatment + Heat Protectant Set,Default Title,new,,25.0,,,,False
+2026-12-28,Fenty Beauty,42113727561773,The Mini Maintenance Crew Universal Start'r Kit,Default Title,new,,49.0,,,,True
+2026-12-28,Fenty Beauty,42113727692845,Hydra Vizor Refillable Case,Default Title,new,,5.0,,,,True
+2026-12-28,Fenty Beauty,42113727823917,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 1,1,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113727954989,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 2,2,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113727987757,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 3,3,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728086061,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 4,4,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728249901,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 5,5,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728380973,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 6,6,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728446509,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 7,7,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728512045,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 8,8,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728610349,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 9,9,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728741421,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill — 10,10,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728806957,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 1,1,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113728872493,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 2,2,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113729134637,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 3,3,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113729298477,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 4,4,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113729364013,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 5,5,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113729560621,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 6,6,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113729626157,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 7,7,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113729658925,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 8,8,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113729691693,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 9,9,new,,44.0,,,,True
+2026-12-28,Fenty Beauty,42113729855533,Hydra Vizor Huez Tinted Moisturizer Broad Spectrum Mineral SPF 30 Sunscreen Refill (EU) — 10,10,new,,44.0,,,,False
+2026-12-28,Fenty Beauty,42128109142061,Gloss Bomb Stix High-Shine Gloss Stick — Blaz'd Donut,Blaz'd Donut,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109174829,Gloss Bomb Stix High-Shine Gloss Stick — Two'Lip Kiss,Two'Lip Kiss,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109207597,Gloss Bomb Stix High-Shine Gloss Stick — Fenty Glow,Fenty Glow,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109240365,Gloss Bomb Stix High-Shine Gloss Stick — Is it Fu$$y,Is it Fu$$y,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109273133,Gloss Bomb Stix High-Shine Gloss Stick — High'Biscus,High'Biscus,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109305901,Gloss Bomb Stix High-Shine Gloss Stick — RiRi,RiRi,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109338669,Gloss Bomb Stix High-Shine Gloss Stick — Sorta Selfi$h,Sorta Selfi$h,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109371437,Gloss Bomb Stix High-Shine Gloss Stick — Sp'ice Cold,Sp'ice cold,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109404205,Gloss Bomb Stix High-Shine Gloss Stick — Hot Chocolit,Hot Chocolit,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109436973,Gloss Bomb Stix High-Shine Gloss Stick — The MVP,The MVP,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109469741,Gloss Bomb Stix High-Shine Gloss Stick — Black'r Berry,Black'r Berry,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,42128109502509,Trace'd Out Longwear Waterproof Pencil Lip Liner — The MVP,The MVP,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109535277,Trace'd Out Longwear Waterproof Pencil Lip Liner — RiRi,RiRi,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109568045,Trace'd Out Longwear Waterproof Pencil Lip Liner — Rubbabandz,Rubbabandz,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109600813,Trace'd Out Longwear Waterproof Pencil Lip Liner — Satin Panty,Satin Panty,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109633581,Trace'd Out Longwear Waterproof Pencil Lip Liner — Brown'd Out,Brown'd Out,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109666349,Trace'd Out Longwear Waterproof Pencil Lip Liner — Coal Blooded,Coal Blooded,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109699117,Trace'd Out Longwear Waterproof Pencil Lip Liner — Thugz Blush Too,Thugz Blush Too,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109731885,Trace'd Out Longwear Waterproof Pencil Lip Liner — Extra Thigh,Extra Thigh,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109764653,Trace'd Out Longwear Waterproof Pencil Lip Liner — I Woodn't,I Woodn't,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42128109797421,Trace'd Out Longwear Waterproof Pencil Lip Liner — Pnut Butta,Pnut Butta,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42234864336941,Fenty Treatz Hydrating + Strengthening Lip Oil — Black Cherry,Black Cherry,new,,25.0,,,,False
+2026-12-28,Fenty Beauty,42234865418285,Fenty Treatz Hydrating + Strengthening Lip Oil — Dragon Fruit,Dragon Fruit,new,,25.0,,,,True
+2026-12-28,Fenty Beauty,42234865877037,Plush Puddin' Intensive Recovery Lip Mask — Barbados Cherry,Barbados Cherry,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,42234881179693,Glitty Lid Shimmer Liquid Eyeliner — Bronze All Ova Collection: Boozy Bronze,Boozy Bronze,new,,24.0,,,,False
+2026-12-28,Fenty Beauty,42234881212461,Glitty Lid Shimmer Liquid Eyeliner — Bronze All Ova Collection: Ritzy Rose,Ritzy Rose,new,,24.0,,,,False
+2026-12-28,Fenty Beauty,42396560326701,Hydra Vizor Huez SPF 30 Refillable Tinted Moisturizer Set,Default Title,new,,49.0,,,,True
+2026-12-28,Fenty Beauty,42599826423853,Fenty Eau de Parfum,Mini,new,,95.0,,,,True
+2026-12-28,Fenty Beauty,42825794125869,Fenty Cheeks Suede Powder Blush — Petal Poppin’,Petal Poppin’,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,42825794322477,Fenty Cheeks Suede Powder Blush — Sundress Szn,Sundress Szn,new,,28.0,,,,False
+2026-12-28,Fenty Beauty,42825794486317,Fenty Cheeks Suede Powder Blush — Lolly Poppy,Lolly Poppy,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,42825794551853,Fenty Cheeks Suede Powder Blush — Summertime Wine,Summertime Wine,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,42825794617389,Fenty Cheeks Suede Powder Blush — Bakin’ Cakez,Bakin’ Cakez,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,42825794682925,Fenty Cheeks Suede Powder Blush — Daiquiri Dip,Daiquiri Dip,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,42825794748461,Fenty Cheeks Suede Powder Blush — Wattabrat,Wattabrat,new,,28.0,,,,False
+2026-12-28,Fenty Beauty,42825794813997,Fenty Cheeks Suede Powder Blush — Drama Clas$$,Drama Clas$$,new,,28.0,,,,True
+2026-12-28,Fenty Beauty,42825795043373,Blush Brush 155,Default Title,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,42825795141677,Fenty Parfum Solid Fragrance,Default Title,new,,68.0,,,,False
+2026-12-28,Fenty Beauty,42855461290029,Fenty Eau De Parfum Travel Set + Refills,Full Set,new,,95.0,,,,True
+2026-12-28,Fenty Beauty,42855461322797,Fenty Eau De Parfum Travel Set + Refills,Refill Set,new,,85.0,,,,True
+2026-12-28,Fenty Beauty,42904345542701,Fenty Eau de Parfum 75ML + Scented Ceramic Gift Set,Default Title,new,,140.0,,,,False
+2026-12-28,Fenty Beauty,42907921481773,Hella Thicc Volumizing Mascara — Cuz I'm Black,Cuz I'm Black / Mini,new,,13.0,,,,True
+2026-12-28,Fenty Beauty,42945672675373,We're Even Hydrating Longwear Concealer — 100C,100C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945700626477,We're Even Hydrating Longwear Concealer — 110W,110W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945724645421,We're Even Hydrating Longwear Concealer — 120N,120N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945737818157,We're Even Hydrating Longwear Concealer — 125C,125C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945751449645,We're Even Hydrating Longwear Concealer — 130W,130W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945762000941,We're Even Hydrating Longwear Concealer — 140N,140N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945764753453,We're Even Hydrating Longwear Concealer — 150N,150N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945769701421,We're Even Hydrating Longwear Concealer — 160W,160W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945789034541,We're Even Hydrating Longwear Concealer — 170C,170C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945796702253,We're Even Hydrating Longwear Concealer — 175W,175W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945798897709,We're Even Hydrating Longwear Concealer — 185C,185C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945802141741,We're Even Hydrating Longwear Concealer — 190W,190W / Mini,new,,16.0,,16.0,,False
+2026-12-28,Fenty Beauty,42945806729261,We're Even Hydrating Longwear Concealer — 200C,200C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42945822064685,We're Even Hydrating Longwear Concealer — 210W,210W / Mini,new,,16.0,,16.0,,False
+2026-12-28,Fenty Beauty,42945825833005,We're Even Hydrating Longwear Concealer — 220W,220W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946507604013,We're Even Hydrating Longwear Concealer — 225N,225N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946518843437,We're Even Hydrating Longwear Concealer — 230W,230W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946519171117,We're Even Hydrating Longwear Concealer — 235W,235W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946520514605,We're Even Hydrating Longwear Concealer — 240N,240N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946520907821,We're Even Hydrating Longwear Concealer — 250W,250W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946520973357,We're Even Hydrating Longwear Concealer — 260N,260N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946521202733,We're Even Hydrating Longwear Concealer — 265W,265W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946521301037,We're Even Hydrating Longwear Concealer — 280C,280C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946521825325,We're Even Hydrating Longwear Concealer — 290W,290W / Mini,new,,16.0,,16.0,,False
+2026-12-28,Fenty Beauty,42946521989165,We're Even Hydrating Longwear Concealer — 295W,295W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946522873901,We're Even Hydrating Longwear Concealer — 300N,300N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946523103277,We're Even Hydrating Longwear Concealer — 310W,310W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946523168813,We're Even Hydrating Longwear Concealer — 315W,315W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946530672685,We're Even Hydrating Longwear Concealer — 330W,330W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946530705453,We're Even Hydrating Longwear Concealer — 335W,335W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946530869293,We're Even Hydrating Longwear Concealer — 345C,345C / Mini,new,,16.0,,16.0,,False
+2026-12-28,Fenty Beauty,42946531131437,We're Even Hydrating Longwear Concealer — 350C,350C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946531229741,We're Even Hydrating Longwear Concealer — 360W,360W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946531328045,We're Even Hydrating Longwear Concealer — 370N,370N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946531524653,We're Even Hydrating Longwear Concealer — 385W,385W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946532048941,We're Even Hydrating Longwear Concealer — 390C,390C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946532311085,We're Even Hydrating Longwear Concealer — 400N,400N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946532933677,We're Even Hydrating Longwear Concealer — 410W,410W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946533425197,We're Even Hydrating Longwear Concealer — 420W,420W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946533818413,We're Even Hydrating Longwear Concealer — 425W,425W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946533883949,We're Even Hydrating Longwear Concealer — 430W,430W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946534408237,We're Even Hydrating Longwear Concealer — 440W,440W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946534735917,We're Even Hydrating Longwear Concealer — 445N,445N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946536144941,We're Even Hydrating Longwear Concealer — 450N,450N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946537652269,We're Even Hydrating Longwear Concealer — 470W,470W / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946537881645,We're Even Hydrating Longwear Concealer — 480N,480N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946537979949,We're Even Hydrating Longwear Concealer — 485C,485C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946538471469,We're Even Hydrating Longwear Concealer — 490N,490N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946538537005,We're Even Hydrating Longwear Concealer — 495C,495C / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42946538766381,We're Even Hydrating Longwear Concealer — 498N,498N / Mini,new,,16.0,,16.0,,True
+2026-12-28,Fenty Beauty,42985090973741,The Homecurl Curl-Defining Cream,Standard,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,42985108045869,The Comeback Kid Instant Damage Repair Treatment Bond Builder,Standard,new,,38.0,,,,True
+2026-12-28,Fenty Beauty,42985113288749,The Protective Type Frizz-Smoothing Heat Protectant Styling Cream,Standard,new,,31.0,,,,True
+2026-12-28,Fenty Beauty,43010317385773,Hydra’Reset Intensive Recovery Glycerin Hand Mask,Mini,new,,14.0,,,,False
+2026-12-28,Fenty Beauty,43010325315629,Instant Reset Brightening Overnight Recovery Gel-Cream with Niacinamide + Kalahari Melon Oil,Mini,new,,30.0,,,,True
+2026-12-28,Fenty Beauty,43010327216173,Instant Reset Brightening Overnight Recovery Gel-Cream with Niacinamide + Kalahari Melon Oil,Refill,new,,41.0,,,,True
+2026-12-28,Fenty Beauty,43042385494061,The Homecurl Curl-Defining Cream,Mini,new,,18.0,,,,True
+2026-12-28,Fenty Beauty,43042385559597,The Protective Type Frizz-Smoothing Heat Protectant Styling Cream,Mini,new,,17.0,,,,True
+2026-12-28,Fenty Beauty,43042385625133,The Comeback Kid Instant Damage Repair Treatment Bond Builder,Mini,new,,19.0,,,,True
+2026-12-28,Fenty Beauty,43052725960749,Fenty Eau de Parfum Small + Travel Spray Gift Set,10ml + 30ml,changed,59.4,59.4,99.0,99.0,True,False
+2026-12-28,Fenty Beauty,43160415273005,Butta Drop Hydrating Body Milk — Fenty Fresh,Fenty Fresh / Standard,new,,36.0,,,,True
+2026-12-28,Fenty Beauty,43160415305773,Butta Drop Hydrating Body Milk — Fenty Fresh,Fenty Fresh / Value Size Refill,new,,60.0,,,,True
+2026-12-28,Fenty Beauty,43181769818157,Fenty Eau de Parfum,Travel,new,,39.0,,,,True
+2026-12-28,Fenty Beauty,43184235413549,Fat Water Niacinamide Pore-Refining Toner Serum with Barbados Cherry,Mini,new,,18.0,,,,True
+2026-12-28,Fenty Beauty,43269264670765,Stunna Lip Paint Longwear Fluid Lip Color — Unveil,Unveil / Standard,new,,29.0,,,,False
+2026-12-28,Fenty Beauty,43269267914797,Stunna Lip Paint Longwear Fluid Lip Color — Uncuffed,Uncuffed / Standard,new,,29.0,,,,True
+2026-12-28,Fenty Beauty,43269268865069,Stunna Lip Paint Longwear Fluid Lip Color — Uncensored,Uncensored / Standard,new,,29.0,,,,False
+2026-12-28,Fenty Beauty,43329772126253,Set it Down Superfine Blurring Setting Powder — Butter,Butter,changed,39.0,39.0,,,True,False
+2026-12-28,Fenty Beauty,43439662170157,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Fenty Fresh,Fenty Fresh / Mini,new,,24.0,,,,True
+2026-12-28,Fenty Beauty,43439668985901,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Fenty Fresh,Fenty Fresh / Refill,new,,40.0,,,,True
+2026-12-28,Fenty Beauty,43439710306349,Butta Drop Whipped Oil Body Cream with Tropical Oils + Shea Butter — Fenty Fresh Shimmering,Fenty Fresh Shimmering / Refill,new,,40.0,,,,False
+2026-12-28,Fenty Beauty,43441181425709,Pro Filt'r Soft Matte Longwear Foundation — #100,#100 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441189847085,Pro Filt'r Soft Matte Longwear Foundation — #110,#110 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441192501293,Pro Filt'r Soft Matte Longwear Foundation — #120,#120 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441194270765,Pro Filt'r Soft Matte Longwear Foundation — #125,#125 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441197252653,Pro Filt'r Soft Matte Longwear Foundation — #130,#130 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441198596141,Pro Filt'r Soft Matte Longwear Foundation — #140,#140 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441201053741,Pro Filt'r Soft Matte Longwear Foundation — #150,#150 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441201545261,Pro Filt'r Soft Matte Longwear Foundation — #160,#160 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441203347501,Pro Filt'r Soft Matte Longwear Foundation — #170,#170 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441204232237,Pro Filt'r Soft Matte Longwear Foundation — #175,#175 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441204822061,Pro Filt'r Soft Matte Longwear Foundation — #185,#185 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441205346349,Pro Filt'r Soft Matte Longwear Foundation — #190,#190 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441205674029,Pro Filt'r Soft Matte Longwear Foundation — #200,#200 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441212882989,Pro Filt'r Soft Matte Longwear Foundation — #210,#210 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441213734957,Pro Filt'r Soft Matte Longwear Foundation — #220,#220 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441216749613,Pro Filt'r Soft Matte Longwear Foundation — #225,#225 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441218584621,Pro Filt'r Soft Matte Longwear Foundation — #230,#230 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441220485165,Pro Filt'r Soft Matte Longwear Foundation — #235,#235 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441221533741,Pro Filt'r Soft Matte Longwear Foundation — #240,#240 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43441225170989,Pro Filt'r Soft Matte Longwear Foundation — #250,#250 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451656077357,Pro Filt'r Soft Matte Longwear Foundation — #260,#260 / Mini,new,,18.0,,,,True
+2026-12-28,Fenty Beauty,43451656798253,Pro Filt'r Soft Matte Longwear Foundation — #265,#265 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451658240045,Pro Filt'r Soft Matte Longwear Foundation — #280,#280 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451660697645,Pro Filt'r Soft Matte Longwear Foundation — #290,#290 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451672854573,Pro Filt'r Soft Matte Longwear Foundation — #295,#295 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451674165293,Pro Filt'r Soft Matte Longwear Foundation — #300,#300 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451694940205,Pro Filt'r Soft Matte Longwear Foundation — #310,#310 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451699462189,Pro Filt'r Soft Matte Longwear Foundation — #315,#315 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451762606125,Pro Filt'r Soft Matte Longwear Foundation — #330,#330 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451765227565,Pro Filt'r Soft Matte Longwear Foundation — #335,#335 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451765915693,Pro Filt'r Soft Matte Longwear Foundation — #345,#345 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451768700973,Pro Filt'r Soft Matte Longwear Foundation — #350,#350 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451810938925,Pro Filt'r Soft Matte Longwear Foundation — #360,#360 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451812970541,Pro Filt'r Soft Matte Longwear Foundation — #370,#370 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451817066541,Pro Filt'r Soft Matte Longwear Foundation — #385,#385 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451820638253,Pro Filt'r Soft Matte Longwear Foundation — #390,#390 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451820965933,Pro Filt'r Soft Matte Longwear Foundation — #400,#400 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451821293613,Pro Filt'r Soft Matte Longwear Foundation — #410,#410 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451821686829,Pro Filt'r Soft Matte Longwear Foundation — #420,#420 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451822899245,Pro Filt'r Soft Matte Longwear Foundation — #425,#425 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451823947821,Pro Filt'r Soft Matte Longwear Foundation — #430,#430 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451825258541,Pro Filt'r Soft Matte Longwear Foundation — #440,#440 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451826176045,Pro Filt'r Soft Matte Longwear Foundation — #445,#445 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451828371501,Pro Filt'r Soft Matte Longwear Foundation — #450,#450 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451830140973,Pro Filt'r Soft Matte Longwear Foundation — #470,#470 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451831189549,Pro Filt'r Soft Matte Longwear Foundation — #480,#480 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451833221165,Pro Filt'r Soft Matte Longwear Foundation — #485,#485 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451834630189,Pro Filt'r Soft Matte Longwear Foundation — #490,#490 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451835547693,Pro Filt'r Soft Matte Longwear Foundation — #495,#495 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43451835744301,Pro Filt'r Soft Matte Longwear Foundation — #498,#498 / Mini,new,,18.0,,,,False
+2026-12-28,Fenty Beauty,43967667306541,The Rich One Moisture Repair Conditioner,Standard,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,43967667339309,The Rich One Moisture Repair Conditioner,Mini,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,43967668813869,The Rich One Moisture Repair Shampoo,Standard,new,,32.0,,,,True
+2026-12-28,Fenty Beauty,43967668846637,The Rich One Moisture Repair Shampoo,Mini,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,44008574943277,Gloss Bomb Heat Universal Lip Luminizer + Plumper — Fu$$Y Heat,Fu$$Y Heat / Mini,new,,17.0,,,,True
+2026-12-28,Fenty Beauty,44008575860781,Gloss Bomb Heat Universal Lip Luminizer + Plumper — Hot Cherry,Hot Cherry / Mini,new,,17.0,,,,True
+2026-12-28,Fenty Beauty,44010714300461,Gloss Bomb Universal Lip Luminizer — Glass Slipper,Glass Slipper / Mini,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,44010718724141,Gloss Bomb Universal Lip Luminizer — RiRi,RiRi / Mini,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,44010724917293,Gloss Bomb Universal Lip Luminizer — Fenty Glow,Fenty Glow / Mini,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,44010726621229,Gloss Bomb Universal Lip Luminizer — Hot Chocolit,Hot Chocolit / Mini,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,44010734616621,Gloss Bomb Universal Lip Luminizer — Fu$$y,Fu$$y / Mini,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,44010737565741,Gloss Bomb Universal Lip Luminizer — $weet Mouth,$weet Mouth / Mini,new,,16.0,,,,True
+2026-12-28,Fenty Beauty,44060251160621,Invisimatte Instant Setting + Blotting Powder,Standard,new,,39.0,,,,True
+2026-12-28,Fenty Beauty,44060251193389,Invisimatte Instant Setting + Blotting Powder,Mini,new,,20.0,,,,True
+2026-12-28,Fenty Beauty,44491111399469,The Comeback Kid Instant Damage Repair Treatment Bond Builder,Jumbo,new,,56.0,,,,True
+2026-12-28,Fenty Beauty,66931615367213,Invisimatte Instant Setting + Blotting Powder,Refill,new,,27.0,,,,True
+2026-12-28,Fenty Beauty,66965967274029,Pro Filt'r Fluid Flex Foundation Shade Sample —506W,506W,changed,4.0,4.0,,,True,False
+2026-12-28,Fenty Beauty,67237665177645,Fenty Parfum Body Crème,Standard,new,,86.0,,,,False
+2026-12-28,Fenty Beauty,67237665210413,Fenty Parfum Body Crème,Mini,new,,34.0,,,,True
+2026-12-28,Fenty Beauty,67437446725677,Match Stix Color Adaptive Cheek + Lip Stick — Strawberry Pop,Mini,new,,15.0,,15.0,,True
